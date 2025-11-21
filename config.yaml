@@ -1,0 +1,51 @@
+# OpenAI Configuration
+openai:
+  embedding_model: "text-embedding-ada-002"
+  model: "gpt-4o"
+  api_key: "***"
+  base_url: "***"
+
+# GLM Configuration
+glm:
+  model: "glm-4-plus"
+  api_key: ""
+  base_url: "https://open.bigmodel.cn/api/paas/v4"
+  embedding_model: "embedding-3"
+
+# Deepseek Configuration
+deepseek:
+  model: "deepseek-chat"
+  api_key: ""
+  base_url: "https://api.deepseek.com"
+
+# Gemini Configuration
+gemini:
+  model: "gemini-1.5-flash-latest"  # Try gemini-1.5-flash-latest or gemini-1.5-pro-latest if this doesn't work
+  api_key: "AIzaSyASroCuso_Mh81tjQBJK4T1HvEoq4k1-nQ"
+  embedding_model: "models/embedding-001"
+  embedding_output_dimensionality: 768  # Options: 768, 1536, or 3072
+
+# Model Parameters
+model_params:
+  openai_embedding_dim: 1536
+  glm_embedding_dim: 2048
+  gemini_embedding_dim: 768
+  max_token_size: 8192
+
+# Hugging Face Local Embedding Configuration
+huggingface:
+  embedding_model: "sentence-transformers/all-mpnet-base-v2"
+  embedding_dim: 768
+  device: "cpu"  # set to "cuda" or "cuda:0" when GPU is available
+  batch_size: 64
+  normalize_embeddings: true
+
+# HiRAG Configuration
+hirag:
+  working_dir: "law_test"
+  enable_llm_cache: true
+  enable_hierachical_mode: true
+  embedding_batch_num: 6
+  embedding_func_max_async: 8
+  enable_naive_rag: false
+  embedding_backend: "huggingface"  # options: "openai", "glm", "huggingface"

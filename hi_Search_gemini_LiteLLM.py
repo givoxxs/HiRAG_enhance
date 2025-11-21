@@ -202,24 +202,16 @@ HIRAG_EMBEDDING_BATCH_NUM = _hirag_cfg.get("embedding_batch_num", 6)
 HIRAG_EMBEDDING_FUNC_MAX_ASYNC = _hirag_cfg.get("embedding_func_max_async", 8)
 HIRAG_ENABLE_NAIVE_RAG = _hirag_cfg.get("enable_naive_rag", True)
 
-# tạo folder law_test và đảm bảo sạch sẽ nếu đã tồn tại
-# import os
-# import shutil
-
-# if os.path.exists(HIRAG_WORKING_DIR):
-#     shutil.rmtree(HIRAG_WORKING_DIR) # Remove the directory if it exists
-# os.makedirs(HIRAG_WORKING_DIR) # Then create it fresh
-
 graph_func = HiRAG(
-    working_dir=HIRAG_WORKING_DIR,
-    enable_llm_cache=HIRAG_ENABLE_LLM_CACHE,
+    working_dir=CONFIG['hirag']['working_dir'],
+    enable_llm_cache=CONFIG['hirag']['enable_llm_cache'],
     embedding_func=Local_Vietnamese_Embedding,
     best_model_func=gemini_model_if_cache,
     cheap_model_func=gemini_model_if_cache,
-    enable_hierachical_mode=HIRAG_ENABLE_HIERACHICAL_MODE,
-    embedding_batch_num=HIRAG_EMBEDDING_BATCH_NUM,
-    embedding_func_max_async=HIRAG_EMBEDDING_FUNC_MAX_ASYNC,
-    enable_naive_rag=HIRAG_ENABLE_NAIVE_RAG,
+    enable_hierachical_mode=CONFIG['hirag']['enable_hierachical_mode'],
+    embedding_batch_num=CONFIG['hirag']['embedding_batch_num'],
+    embedding_func_max_async=CONFIG['hirag']['embedding_func_max_async'],
+    enable_naive_rag=CONFIG['hirag']['enable_naive_rag'],
 )
 
 # Import nest_asyncio to allow nested event loops in environments like Colab

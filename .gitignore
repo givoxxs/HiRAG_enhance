@@ -19,7 +19,6 @@ case/work_dir_hi_small
 case/work_dir_base_small
 multi_hop_rag_test_hi
 multi_hop_rag_test
-config.yaml
 web3_test
 ### Python ###
 # Byte-compiled / optimized / DLL files
