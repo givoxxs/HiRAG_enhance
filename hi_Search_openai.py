@@ -3,10 +3,16 @@ import logging
 import numpy as np
 import yaml
 from hirag import HiRAG, QueryParam
-from openai import AsyncOpenAI, OpenAI
+from openai import AsyncOpenAI, OpenAI, RateLimitError, APIConnectionError
 from dataclasses import dataclass
 from hirag.base import BaseKVStorage
 from hirag._utils import compute_args_hash
+from tenacity import (
+    retry,
+    stop_after_attempt,
+    wait_exponential,
+    retry_if_exception_type,
+)
 
 # Load configuration from YAML file
 with open('config.yaml', 'r') as file:
@@ -61,6 +67,11 @@ async def GLM_embedding(texts: list[str]) -> np.ndarray:
     final_embedding = [d.embedding for d in embedding.data]
     return np.array(final_embedding)
 
+@retry(
+    stop=stop_after_attempt(5),
+    wait=wait_exponential(multiplier=1, min=4, max=10),
+    retry=retry_if_exception_type((RateLimitError, APIConnectionError)),
+)
 async def OPENAI_model_if_cache(
     prompt, system_prompt=None, history_messages=[], **kwargs
 ) -> str:
@@ -105,10 +116,22 @@ graph_func = HiRAG(working_dir=config['hirag']['working_dir'],
                       embedding_func_max_async=config['hirag']['embedding_func_max_async'],
                       enable_naive_rag=config['hirag']['enable_naive_rag'])
 
-# comment this if the working directory has already been indexed
-with open("your .txt file path") as f:
-    graph_func.insert(f.read())
+# # comment this if the working directory has already been indexed
+# with open("./nghiquyet18.txt", "r", encoding="utf-16") as f:
+#     graph_func.insert(f.read())
 
 
-print("Perform hi search:")
-print(graph_func.query("What are the top themes in this story?", param=QueryParam(mode="hi")))
+# print("Perform hi search:")
+# print(graph_func.query("What are the top themes in this story?", param=QueryParam(mode="hi")))
+
+
+print("Perform hi search with OpenAI:")
+print("Nhập câu hỏi (gõ 'exit' để thoát):")
+while True:
+    user_query = input("> ").strip()
+    if user_query.lower() == "exit":
+        break
+    if not user_query:
+        continue
+    answer = graph_func.query(user_query, param=QueryParam(mode="hi"))
+    print(answer)

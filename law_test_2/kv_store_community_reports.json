@@ -1,0 +1,1203 @@
+{
+  "7": {
+    "report_string": "# Hà Nội and Vietnam's Political Infrastructure\n\nThe community is centered around Hà Nội, the capital of Vietnam, which serves as the focal point for major political and governmental activities. Key entities include the Communist Party of Vietnam, the Central Executive Committee, and the Sixth Conference of the 12th Central Executive Committee, all of which play significant roles in shaping the country's political landscape. These entities are interconnected, with relations built through political reforms and organizational strategies outlined by the party's guidelines.\n\n## Central Role of Hà Nội\n\nHà Nội is not only the capital city of Vietnam but also the epicenter of the country's key political and governmental functions. It hosts critical operations of entities such as the government, National Assembly, and politburo, reflecting its strategic importance in policy-making and political activities. As such, Hà Nội's political atmosphere significantly influences national governance and administrative processes, making it a pivotal location for political dynamics in Vietnam.\n\n## Influence of the Communist Party of Vietnam\n\nThe Communist Party of Vietnam, known as Đảng Cộng Sản Việt Nam, is the ruling political entity that guides Vietnam's political and economic strategies. Its central role in the country's governance is underscored by its operations in Hà Nội, linking the capital directly to national policy direction and organizational reforms. This entity's leadership is crucial for decision-making processes that shape the overall governance of Vietnam, highlighting its significant impact on the community.\n\n## The Central Executive Committee's Guidance in Political Reforms\n\nThe Central Executive Committee (Ban Chấp Hành Trung Ương) plays a leading role in guiding political organizations in Vietnam. Operating from Hà Nội, this committee is responsible for driving reform efforts and implementing the resolutions and strategic directions outlined by the Communist Party. Its involvement in major conferences, such as the Sixth Conference of the 12th term, further showcases its pivotal contribution to organizational and political reforms.\n\n## Significance of the Sixth Conference\n\nThe Sixth Conference of the 12th Central Executive Committee is an event of national importance held in Hà Nội, focusing on significant discussions regarding reforms in political organization and governance in Vietnam. It underscores the collaborative efforts among various political entities to address and implement major organizational reforms, setting agendas that affect nationwide policies and strategies.\n\n## Party Guidelines and Organizational Reforms\n\nChủ trương, or the guidelines from the Communist Party, influence reorganizational efforts across Vietnam. These policies are crucial in shaping the strategic direction of various political organizations, demonstrating the party's central role in leadership and structural changes within the country. The influence of these guidelines extends to how reforms are implemented, showcasing their importance in the broader political context.",
+    "report_json": {
+      "title": "Hà Nội and Vietnam's Political Infrastructure",
+      "summary": "The community is centered around Hà Nội, the capital of Vietnam, which serves as the focal point for major political and governmental activities. Key entities include the Communist Party of Vietnam, the Central Executive Committee, and the Sixth Conference of the 12th Central Executive Committee, all of which play significant roles in shaping the country's political landscape. These entities are interconnected, with relations built through political reforms and organizational strategies outlined by the party's guidelines.",
+      "rating": 8.5,
+      "rating_explanation": "The impact severity rating is high due to Hà Nội's central role in Vietnam's political and administrative operations, which have significant national and potentially international implications.",
+      "findings": [
+        {
+          "summary": "Central Role of Hà Nội",
+          "explanation": "Hà Nội is not only the capital city of Vietnam but also the epicenter of the country's key political and governmental functions. It hosts critical operations of entities such as the government, National Assembly, and politburo, reflecting its strategic importance in policy-making and political activities. As such, Hà Nội's political atmosphere significantly influences national governance and administrative processes, making it a pivotal location for political dynamics in Vietnam."
+        },
+        {
+          "summary": "Influence of the Communist Party of Vietnam",
+          "explanation": "The Communist Party of Vietnam, known as Đảng Cộng Sản Việt Nam, is the ruling political entity that guides Vietnam's political and economic strategies. Its central role in the country's governance is underscored by its operations in Hà Nội, linking the capital directly to national policy direction and organizational reforms. This entity's leadership is crucial for decision-making processes that shape the overall governance of Vietnam, highlighting its significant impact on the community."
+        },
+        {
+          "summary": "The Central Executive Committee's Guidance in Political Reforms",
+          "explanation": "The Central Executive Committee (Ban Chấp Hành Trung Ương) plays a leading role in guiding political organizations in Vietnam. Operating from Hà Nội, this committee is responsible for driving reform efforts and implementing the resolutions and strategic directions outlined by the Communist Party. Its involvement in major conferences, such as the Sixth Conference of the 12th term, further showcases its pivotal contribution to organizational and political reforms."
+        },
+        {
+          "summary": "Significance of the Sixth Conference",
+          "explanation": "The Sixth Conference of the 12th Central Executive Committee is an event of national importance held in Hà Nội, focusing on significant discussions regarding reforms in political organization and governance in Vietnam. It underscores the collaborative efforts among various political entities to address and implement major organizational reforms, setting agendas that affect nationwide policies and strategies."
+        },
+        {
+          "summary": "Party Guidelines and Organizational Reforms",
+          "explanation": "Chủ trương, or the guidelines from the Communist Party, influence reorganizational efforts across Vietnam. These policies are crucial in shaping the strategic direction of various political organizations, demonstrating the party's central role in leadership and structural changes within the country. The influence of these guidelines extends to how reforms are implemented, showcasing their importance in the broader political context."
+        }
+      ]
+    },
+    "level": 1,
+    "title": "Cluster 7",
+    "edges": [
+      [
+        "\"HÀ NỘI\"",
+        "\"ĐẢNG CỘNG SẢN VIỆT NAM\""
+      ],
+      [
+        "\"HÀ NỘI\"",
+        "\"NGUYỄN PHÚ TRỌNG\""
+      ],
+      [
+        "\"BAN CHẤP HÀNH TRUNG ƯƠNG\"",
+        "\"ĐẢNG CỘNG SẢN VIỆT NAM\""
+      ],
+      [
+        "\"BAN CHẤP HÀNH TRUNG ƯƠNG\"",
+        "\"HÀ NỘI\""
+      ],
+      [
+        "\"HÀ NỘI\"",
+        "\"NHÀ NƯỚC\""
+      ],
+      [
+        "\"NHÀ NƯỚC\"",
+        "\"ĐẢNG CỘNG SẢN VIỆT NAM\""
+      ],
+      [
+        "\"HÀ NỘI\"",
+        "\"HỘI NGHỊ LẦN THỨ SÁU BAN CHẤP HÀNH TRUNG ƯƠNG KHOÁ XII\""
+      ],
+      [
+        "\"HÀ NỘI\"",
+        "\"QUỐC HỘI\""
+      ],
+      [
+        "\"BỘ CHÍNH TRỊ\"",
+        "\"HÀ NỘI\""
+      ],
+      [
+        "\"CHÍNH PHỦ\"",
+        "\"HÀ NỘI\""
+      ],
+      [
+        "\"HÀ NỘI\"",
+        "\"HỆ THỐNG CHÍNH TRỊ\""
+      ],
+      [
+        "\"CHỦ TRƯƠNG\"",
+        "\"ĐẢNG CỘNG SẢN VIỆT NAM\""
+      ]
+    ],
+    "nodes": [
+      "\"HỘI NGHỊ LẦN THỨ SÁU BAN CHẤP HÀNH TRUNG ƯƠNG KHOÁ XII\"",
+      "\"ĐẢNG CỘNG SẢN VIỆT NAM\"",
+      "\"CHỦ TRƯƠNG\"",
+      "\"HÀ NỘI\"",
+      "\"BAN CHẤP HÀNH TRUNG ƯƠNG\""
+    ],
+    "chunk_ids": [
+      "",
+      "chunk-7eaa9690e60b32400760078feee0540b",
+      "chunk-fb44a4fc72400bb5a94c11cf1de4225a"
+    ],
+    "occurrence": 0.42857142857142855,
+    "sub_communities": []
+  },
+  "12": {
+    "report_string": "# Vietnam's Political System and Reform Dynamics\n\nThe core of Vietnam's political community consists of the Communist Party of Vietnam (Đảng) and the Vietnamese State (Nhà nước), which play intertwined roles in governance and reform. The Đảng takes a central leadership role in the restructuring of the political system, supported by Nhà nước, which manages the governance and administration aspects primarily in the capital, Hà Nội. Other entities, such as state-owned enterprises (Doanh nghiệp nhà nước), the people (Nhân dân), and opposing forces (Các thế lực thù địch), add complexity to the community's dynamics.\n\n## Leadership Role of the Đảng\n\nThe Đảng, or Communist Party of Vietnam, serves as the primary entity in providing leadership and direction for various reforms within Vietnam's political and organizational structures. Holding a significant leadership position, the Đảng's involvement is crucial in structuring the country's entire political system. This role includes directing organizational reforms and setting policies, showcasing the centrality of the Party in governance.\n\n## Nhà nước's Administrative Function\n\nNhà nước, the Vietnamese State, is tasked with the governance and administration of the country, playing a supportive yet crucial role in implementing laws and policies. It manages the administrative aspects predominantly from Hanoi, the capital, ensuring compliance with legal frameworks and enhancing organizational efficiency to bolster the political structure.\n\n## Đảng and Nhà nước's Intertwined Functions\n\nA significant relationship exists between the Đảng and Nhà nước, where both entities are emphasized for their intertwined leadership and management roles. Together, they guide reforms and restructuring efforts to enhance the political system's efficiency and effectiveness. This partnership is essential for maintaining the party-state structure in Vietnam, which is inherently designed to support centralized governance.\n\n## Mặt trận Tổ quốc's Influence\n\nMặt trận Tổ quốc, a socio-political organization, engages with Đảng in activities of overlapping functions and roles, exerting influence on both the Party and State activities. Its involvement highlights the multiple layers of engagement within Vietnam's political framework, serving as a bridge between the Party and broader civil society activities.\n\n## Đảng's Counteraction to Hostile Forces\n\nThe Đảng actively works to prevent disruptive activities by groups considered hostile forces. This vigilance highlights the Party's focus on maintaining political order and the integrity of its governance structures. Such efforts underscore the challenges faced by the Party in ensuring stability amid perceived threats to the current political and social order.\n\n## Nhân dân's Role in Governance\n\nNhân dân, or the people, are emphasized for their role in governance, with the Đảng promoting unity and consensus among them. This reflects the Party's recognition of the importance of public participation and ownership in political processes, which are vital for ensuring the legitimacy and success of reforms and policy implementations.",
+    "report_json": {
+      "title": "Vietnam's Political System and Reform Dynamics",
+      "summary": "The core of Vietnam's political community consists of the Communist Party of Vietnam (Đảng) and the Vietnamese State (Nhà nước), which play intertwined roles in governance and reform. The Đảng takes a central leadership role in the restructuring of the political system, supported by Nhà nước, which manages the governance and administration aspects primarily in the capital, Hà Nội. Other entities, such as state-owned enterprises (Doanh nghiệp nhà nước), the people (Nhân dân), and opposing forces (Các thế lực thù địch), add complexity to the community's dynamics.",
+      "rating": 8.5,
+      "rating_explanation": "The impact severity rating is high due to the central roles of Đảng and Nhà nước in guiding significant political and organizational reforms in Vietnam.",
+      "findings": [
+        {
+          "summary": "Leadership Role of the Đảng",
+          "explanation": "The Đảng, or Communist Party of Vietnam, serves as the primary entity in providing leadership and direction for various reforms within Vietnam's political and organizational structures. Holding a significant leadership position, the Đảng's involvement is crucial in structuring the country's entire political system. This role includes directing organizational reforms and setting policies, showcasing the centrality of the Party in governance."
+        },
+        {
+          "summary": "Nhà nước's Administrative Function",
+          "explanation": "Nhà nước, the Vietnamese State, is tasked with the governance and administration of the country, playing a supportive yet crucial role in implementing laws and policies. It manages the administrative aspects predominantly from Hanoi, the capital, ensuring compliance with legal frameworks and enhancing organizational efficiency to bolster the political structure."
+        },
+        {
+          "summary": "Đảng and Nhà nước's Intertwined Functions",
+          "explanation": "A significant relationship exists between the Đảng and Nhà nước, where both entities are emphasized for their intertwined leadership and management roles. Together, they guide reforms and restructuring efforts to enhance the political system's efficiency and effectiveness. This partnership is essential for maintaining the party-state structure in Vietnam, which is inherently designed to support centralized governance."
+        },
+        {
+          "summary": "Mặt trận Tổ quốc's Influence",
+          "explanation": "Mặt trận Tổ quốc, a socio-political organization, engages with Đảng in activities of overlapping functions and roles, exerting influence on both the Party and State activities. Its involvement highlights the multiple layers of engagement within Vietnam's political framework, serving as a bridge between the Party and broader civil society activities."
+        },
+        {
+          "summary": "Đảng's Counteraction to Hostile Forces",
+          "explanation": "The Đảng actively works to prevent disruptive activities by groups considered hostile forces. This vigilance highlights the Party's focus on maintaining political order and the integrity of its governance structures. Such efforts underscore the challenges faced by the Party in ensuring stability amid perceived threats to the current political and social order."
+        },
+        {
+          "summary": "Nhân dân's Role in Governance",
+          "explanation": "Nhân dân, or the people, are emphasized for their role in governance, with the Đảng promoting unity and consensus among them. This reflects the Party's recognition of the importance of public participation and ownership in political processes, which are vital for ensuring the legitimacy and success of reforms and policy implementations."
+        }
+      ]
+    },
+    "level": 1,
+    "title": "Cluster 12",
+    "edges": [
+      [
+        "\"DOANH NGHIỆP NHÀ NƯỚC\"",
+        "\"ĐẢNG\""
+      ],
+      [
+        "\"MẶT TRẬN TỔ QUỐC\"",
+        "\"NHÀ NƯỚC\""
+      ],
+      [
+        "\"HÀ NỘI\"",
+        "\"NHÀ NƯỚC\""
+      ],
+      [
+        "\"MẶT TRẬN TỔ QUỐC\"",
+        "\"ĐẢNG\""
+      ],
+      [
+        "\"NHÀ NƯỚC\"",
+        "\"ĐẢNG CỘNG SẢN VIỆT NAM\""
+      ],
+      [
+        "\"TRUNG ƯƠNG\"",
+        "\"ĐẢNG\""
+      ],
+      [
+        "\"CÁC THẾ LỰC THÙ ĐỊCH\"",
+        "\"ĐẢNG\""
+      ],
+      [
+        "\"NGHỊ QUYẾT\"",
+        "\"ĐẢNG\""
+      ],
+      [
+        "\"NHÀ NƯỚC\"",
+        "\"TRUNG ƯƠNG\""
+      ],
+      [
+        "\"NHÀ NƯỚC\"",
+        "\"ĐẢNG\""
+      ],
+      [
+        "\"NHÂN DÂN\"",
+        "\"ĐẢNG\""
+      ],
+      [
+        "\"HỆ THỐNG CHÍNH TRỊ\"",
+        "\"NHÀ NƯỚC\""
+      ],
+      [
+        "\"HỆ THỐNG CHÍNH TRỊ\"",
+        "\"ĐẢNG\""
+      ],
+      [
+        "\"ĐẢNG\"",
+        "\"ĐỔI MỚI\""
+      ]
+    ],
+    "nodes": [
+      "\"ĐỔI MỚI\"",
+      "\"NHÂN DÂN\"",
+      "\"DOANH NGHIỆP NHÀ NƯỚC\"",
+      "\"CÁC THẾ LỰC THÙ ĐỊCH\"",
+      "\"ĐẢNG\"",
+      "\"NHÀ NƯỚC\""
+    ],
+    "chunk_ids": [
+      "chunk-8d1f3e818cf56b412d05f0d952399e9e",
+      "chunk-41f282a5b7160575486035716a1bbd7f",
+      "chunk-fb44a4fc72400bb5a94c11cf1de4225a",
+      "chunk-ff8c1fcbba5ffe49deb537743b4301ac",
+      "chunk-7eaa9690e60b32400760078feee0540b",
+      "chunk-7b3b52450b40227f193ac7983c66366a"
+    ],
+    "occurrence": 0.8571428571428571,
+    "sub_communities": []
+  },
+  "6": {
+    "report_string": "# Nghị quyết and Communist Party of Vietnam\n\nThis community centers around the Nghị quyết, a series of resolutions crucial to the political and administrative reforms initiated by the Communist Party of Vietnam. Key entities include Nguyễn Phú Trọng, the General Secretary of the Party, and various provincial and central Party organizations responsible for implementing these resolutions. Hà Nội and the Central Committee also play significant roles in this interconnected system of governance and reform.\n\n## Nghị quyết as a Driver of Reform\n\nNghị quyết refers to a series of resolutions issued by the Communist Party of Vietnam, which are fundamental in guiding political and administrative reforms across various levels of the Party. These resolutions require careful and widespread implementation to be effective, making them a cornerstone of governance and policy in Vietnam. The resolutions' influence permeates all levels of the Party, demanding compliance and action from different organizational bodies.\n\n## Role of Nguyễn Phú Trọng\n\nNguyễn Phú Trọng plays a pivotal role in this community as the General Secretary of the Communist Party of Vietnam. As a principal figure, he is involved in significant decision-making processes that affect the entire political landscape. His leadership is crucial in endorsing and facilitating the implementation of the Nghị quyết, further enlarging his impact within this network of entities.\n\n## Involvement of Various Party Organizations\n\nVarious levels and bodies of the Communist Party, such as the provincial and city Party authorities, along with central Party committees and boards, are actively involved in executing the mandates of the Nghị quyết. These organizations are tasked with organizing learning and creating specific plans for implementation, ensuring the resolutions are put into practice effectively at their respective levels.\n\n## Coordination by Ban Tổ chức Trung ương\n\nThe Ban Tổ chức Trung ương plays a vital role in coordinating efforts related to the Nghị quyết. This body is responsible for tracking, evaluating, and suggesting summaries regarding the resolution's implementation, which is crucial for maintaining consistency and effectiveness of reforms. Their involvement ensures that there is a centralized approach to these essential governance transformations.\n\n## Hà Nội as a Political Hub\n\nHà Nội, as the political capital of Vietnam, is where Nguyễn Phú Trọng leads many activities that further the aims of the Nghị quyết. The city serves as a vital geographical and administrative node, where major political events and implementations regarding the Nghị quyết take place. Its status strengthens the influence of the resolutions, emphasizing the city's strategic importance in the national political framework.",
+    "report_json": {
+      "title": "Nghị quyết and Communist Party of Vietnam",
+      "summary": "This community centers around the Nghị quyết, a series of resolutions crucial to the political and administrative reforms initiated by the Communist Party of Vietnam. Key entities include Nguyễn Phú Trọng, the General Secretary of the Party, and various provincial and central Party organizations responsible for implementing these resolutions. Hà Nội and the Central Committee also play significant roles in this interconnected system of governance and reform.",
+      "rating": 8.5,
+      "rating_explanation": "The high impact severity rating is justified by the centrality of the Nghị quyết in guiding critical governance reforms and the significant roles played by influential figures and organizations within the Party.",
+      "findings": [
+        {
+          "summary": "Nghị quyết as a Driver of Reform",
+          "explanation": "Nghị quyết refers to a series of resolutions issued by the Communist Party of Vietnam, which are fundamental in guiding political and administrative reforms across various levels of the Party. These resolutions require careful and widespread implementation to be effective, making them a cornerstone of governance and policy in Vietnam. The resolutions' influence permeates all levels of the Party, demanding compliance and action from different organizational bodies."
+        },
+        {
+          "summary": "Role of Nguyễn Phú Trọng",
+          "explanation": "Nguyễn Phú Trọng plays a pivotal role in this community as the General Secretary of the Communist Party of Vietnam. As a principal figure, he is involved in significant decision-making processes that affect the entire political landscape. His leadership is crucial in endorsing and facilitating the implementation of the Nghị quyết, further enlarging his impact within this network of entities."
+        },
+        {
+          "summary": "Involvement of Various Party Organizations",
+          "explanation": "Various levels and bodies of the Communist Party, such as the provincial and city Party authorities, along with central Party committees and boards, are actively involved in executing the mandates of the Nghị quyết. These organizations are tasked with organizing learning and creating specific plans for implementation, ensuring the resolutions are put into practice effectively at their respective levels."
+        },
+        {
+          "summary": "Coordination by Ban Tổ chức Trung ương",
+          "explanation": "The Ban Tổ chức Trung ương plays a vital role in coordinating efforts related to the Nghị quyết. This body is responsible for tracking, evaluating, and suggesting summaries regarding the resolution's implementation, which is crucial for maintaining consistency and effectiveness of reforms. Their involvement ensures that there is a centralized approach to these essential governance transformations."
+        },
+        {
+          "summary": "Hà Nội as a Political Hub",
+          "explanation": "Hà Nội, as the political capital of Vietnam, is where Nguyễn Phú Trọng leads many activities that further the aims of the Nghị quyết. The city serves as a vital geographical and administrative node, where major political events and implementations regarding the Nghị quyết take place. Its status strengthens the influence of the resolutions, emphasizing the city's strategic importance in the national political framework."
+        }
+      ]
+    },
+    "level": 1,
+    "title": "Cluster 6",
+    "edges": [
+      [
+        "\"HÀ NỘI\"",
+        "\"NGUYỄN PHÚ TRỌNG\""
+      ],
+      [
+        "\"NGHỊ QUYẾT\"",
+        "\"NGUYỄN PHÚ TRỌNG\""
+      ],
+      [
+        "\"NGHỊ QUYẾT\"",
+        "\"ĐẢNG\""
+      ],
+      [
+        "\"CÁC TỈNH UỶ, THÀNH UỶ, CÁC BAN ĐẢNG, ĐẢNG ĐOÀN, BAN CÁN SỰ ĐẢNG, ĐẢNG UỶ TRỰC THUỘC TRUNG ƯƠNG\"",
+        "\"NGHỊ QUYẾT\""
+      ],
+      [
+        "\"BAN TỔ CHỨC TRUNG ƯƠNG\"",
+        "\"NGHỊ QUYẾT\""
+      ]
+    ],
+    "nodes": [
+      "\"NGUYỄN PHÚ TRỌNG\"",
+      "\"NGHỊ QUYẾT\"",
+      "\"CÁC TỈNH UỶ, THÀNH UỶ, CÁC BAN ĐẢNG, ĐẢNG ĐOÀN, BAN CÁN SỰ ĐẢNG, ĐẢNG UỶ TRỰC THUỘC TRUNG ƯƠNG\""
+    ],
+    "chunk_ids": [
+      "chunk-4c4ae356fca013c1178e0b6f88bbbcb8",
+      "chunk-7eaa9690e60b32400760078feee0540b"
+    ],
+    "occurrence": 0.2857142857142857,
+    "sub_communities": []
+  },
+  "11": {
+    "report_string": "# Vietnam Central Governance and Organizational Reforms\n\nThis community encompasses the central aspects of governance in Vietnam, focusing on clave entities such as Trung ương, Đảng uỷ Công an Trung ương, and Quân uỷ Trung ương. The central governance system is engaged in various restructuring efforts to enhance operational efficiency and align with political and military missions.\n\n## Central Role of Trung ương\n\nTrung ương is vital, serving as the hub of governance where key decisions and policies are formulated and implemented. It sets strategic directions for organizational functions, fostering unified leadership and oversight across Vietnam's political and administrative systems. This centralization enhances the coherence and operational efficiency of governance, crucial for policy consistency and national stability.\n\n## Đảng uỷ Công an Trung ương's Alignment with National Security\n\nThe Đảng uỷ Công an Trung ương operates within Trung ương's framework, emphasizing national security and the reorganization of police forces to meet political and military missions. This alignment reflects the prioritization of a robust security apparatus, which is instrumental in maintaining internal stability and managing security challenges.\n\n## Judicial Reform Steering under Trung ương's Directive\n\nThe Central Judicial Reform Steering Committee, now reorganized under the Central Internal Affairs Commission, signifies Trung ương's commitment to judicial reform. By streamlining oversight and restructuring organizations, Trung ương aims to improve judicial efficiency and adapt to evolving legal needs, reinforcing the rule of law and governance accountability.\n\n## Disbandment and Reorganization of Regional Steering Committees\n\nTrung ương has dissolved the regional steering committees focused on Tây Bắc, Tây Nguyên, and Tây Nam Bộ. This step indicates an effort to centralize command and control, potentially optimizing resource allocation and strategic focus by eliminating regional bureaucratic layers and enhancing centralized policy implementation.\n\n## Healthcare Provision for Government Officials\n\nHealthcare centers for government officials are undergoing restructuring under Trung ương's leadership, potentially merging with medical facilities. This decision underscores the government's intention to optimize resource use and improve healthcare efficiency, ensuring that government officials receive high-standard medical care.\n\n## Military and Police Modernization Initiatives\n\nUnder the joint leadership of Quân uỷ Trung ương and Đảng uỷ Công an Trung ương, there is an initiative focused on modernizing the armed forces and police. By enhancing military and police capabilities, Vietnam is aiming for excellence in revolutionary and regular operational standards, which is crucial for national defense and security.",
+    "report_json": {
+      "title": "Vietnam Central Governance and Organizational Reforms",
+      "summary": "This community encompasses the central aspects of governance in Vietnam, focusing on clave entities such as Trung ương, Đảng uỷ Công an Trung ương, and Quân uỷ Trung ương. The central governance system is engaged in various restructuring efforts to enhance operational efficiency and align with political and military missions.",
+      "rating": 8.5,
+      "rating_explanation": "The impact severity rating is high due to the significance of central governance and ongoing reforms affecting national security and military modernization.",
+      "findings": [
+        {
+          "summary": "Central Role of Trung ương",
+          "explanation": "Trung ương is vital, serving as the hub of governance where key decisions and policies are formulated and implemented. It sets strategic directions for organizational functions, fostering unified leadership and oversight across Vietnam's political and administrative systems. This centralization enhances the coherence and operational efficiency of governance, crucial for policy consistency and national stability."
+        },
+        {
+          "summary": "Đảng uỷ Công an Trung ương's Alignment with National Security",
+          "explanation": "The Đảng uỷ Công an Trung ương operates within Trung ương's framework, emphasizing national security and the reorganization of police forces to meet political and military missions. This alignment reflects the prioritization of a robust security apparatus, which is instrumental in maintaining internal stability and managing security challenges."
+        },
+        {
+          "summary": "Judicial Reform Steering under Trung ương's Directive",
+          "explanation": "The Central Judicial Reform Steering Committee, now reorganized under the Central Internal Affairs Commission, signifies Trung ương's commitment to judicial reform. By streamlining oversight and restructuring organizations, Trung ương aims to improve judicial efficiency and adapt to evolving legal needs, reinforcing the rule of law and governance accountability."
+        },
+        {
+          "summary": "Disbandment and Reorganization of Regional Steering Committees",
+          "explanation": "Trung ương has dissolved the regional steering committees focused on Tây Bắc, Tây Nguyên, and Tây Nam Bộ. This step indicates an effort to centralize command and control, potentially optimizing resource allocation and strategic focus by eliminating regional bureaucratic layers and enhancing centralized policy implementation."
+        },
+        {
+          "summary": "Healthcare Provision for Government Officials",
+          "explanation": "Healthcare centers for government officials are undergoing restructuring under Trung ương's leadership, potentially merging with medical facilities. This decision underscores the government's intention to optimize resource use and improve healthcare efficiency, ensuring that government officials receive high-standard medical care."
+        },
+        {
+          "summary": "Military and Police Modernization Initiatives",
+          "explanation": "Under the joint leadership of Quân uỷ Trung ương and Đảng uỷ Công an Trung ương, there is an initiative focused on modernizing the armed forces and police. By enhancing military and police capabilities, Vietnam is aiming for excellence in revolutionary and regular operational standards, which is crucial for national defense and security."
+        }
+      ]
+    },
+    "level": 1,
+    "title": "Cluster 11",
+    "edges": [
+      [
+        "\"TRUNG ƯƠNG\"",
+        "\"ĐẢNG\""
+      ],
+      [
+        "\"TRUNG TÂM CHĂM SÓC SỨC KHỎE CÁN BỘ\"",
+        "\"TRUNG ƯƠNG\""
+      ],
+      [
+        "\"QUÂN UỶ TRUNG ƯƠNG\"",
+        "\"ĐẢNG UỶ CÔNG AN TRUNG ƯƠNG\""
+      ],
+      [
+        "\"NHÀ NƯỚC\"",
+        "\"TRUNG ƯƠNG\""
+      ],
+      [
+        "\"BAN CHỈ ĐẠO CẢI CÁCH TƯ PHÁP TRUNG ƯƠNG\"",
+        "\"TRUNG ƯƠNG\""
+      ],
+      [
+        "\"TRUNG ƯƠNG\"",
+        "\"ĐẢNG UỶ CÔNG AN TRUNG ƯƠNG\""
+      ],
+      [
+        "\"BAN CHỈ ĐẠO TÂY BẮC, TÂY NGUYÊN, TÂY NAM BỘ\"",
+        "\"TRUNG ƯƠNG\""
+      ]
+    ],
+    "nodes": [
+      "\"ĐẢNG UỶ CÔNG AN TRUNG ƯƠNG\"",
+      "\"TRUNG TÂM CHĂM SÓC SỨC KHỎE CÁN BỘ\"",
+      "\"QUÂN UỶ TRUNG ƯƠNG\"",
+      "\"TRUNG ƯƠNG\"",
+      "\"BAN CHỈ ĐẠO TÂY BẮC, TÂY NGUYÊN, TÂY NAM BỘ\"",
+      "\"BAN CHỈ ĐẠO CẢI CÁCH TƯ PHÁP TRUNG ƯƠNG\""
+    ],
+    "chunk_ids": [
+      "chunk-8d1f3e818cf56b412d05f0d952399e9e",
+      "chunk-41f282a5b7160575486035716a1bbd7f",
+      "chunk-ff8c1fcbba5ffe49deb537743b4301ac",
+      "chunk-7b3b52450b40227f193ac7983c66366a",
+      "chunk-3d0137abee3d0cc49881d0fc1866e913"
+    ],
+    "occurrence": 0.7142857142857143,
+    "sub_communities": []
+  },
+  "5": {
+    "report_string": "# Vietnam's Central Political Organizations: Bộ Chính trị, Ban Tổ chức Trung ương, and Ban Bí thư\n\nThe community is composed of key political bodies in Vietnam, primarily focusing on the central governance and policy implementation. The primary entities include Bộ Chính trị, Ban Tổ chức Trung ương, and Ban Bí thư, which are interconnected through their roles in leadership and execution of political resolutions. Bộ Chính trị is the dominant policymaking committee operating in Hà Nội and overseeing the national political system, while Ban Tổ chức Trung ương coordinates and monitors the implementation of resolutions in concert with the Secretariat Ban Bí thư.\n\n## Bộ Chính trị's Leadership Role in Vietnam\n\nBộ Chính trị, also known as the Politburo, is the executive committee of the Communist Party of Vietnam. It functions as the principal policymaking body and is intricately involved in strategic decision-making and overseeing the country's political system. Operating out of Hà Nội, the political center of Vietnam, Bộ Chính trị guides the national strategy and directly leads the operation of the political system at the central level. Its decisions and leadership are crucial to the political direction and stability of the nation.\n\n## Functions of Ban Tổ chức Trung ương\n\nBan Tổ chức Trung ương is a central organization that plays a vital role in coordinating and overseeing the implementation of resolutions, known as nghị quyết in Vietnam. This organization assists Bộ Chính trị by tracking, evaluating, and proposing summaries regarding the policy implementation processes. Its collaborative efforts with Ban Bí thư ensure that there is effective monitoring and encouragement for implementing nghị quyết, which are pivotal for maintaining the political coherence and success of these initiatives.\n\n## Ban Bí thư's Operational Responsibilities\n\nThe Ban Bí thư, or the Secretariat, is responsible for the daily operations and coordination activities of the Communist Party of Vietnam. It collaborates with Ban Tổ chức Trung ương to ensure the regular monitoring and urging of nghị quyết implementations. This organizational relationship is crucial for maintaining the operational momentum of policy initiatives and ensuring that political resolutions are executed efficiently across the various levels of governance in Vietnam.\n\n## Interconnectedness of Central Political Organizations\n\nThe interlinking relationships between Bộ Chính trị, Ban Tổ chức Trung ương, and Ban Bí thư highlight a cohesive structure essential for coordinating governance efforts in Vietnam. These organizations work in tandem to implement policy resolutions effectively at the national level. The collaboration involves providing leadership, coordinating across different entities, monitoring policy implementation, and aligning the broader political strategies with on-ground administrative activities. This interconnectedness underlines their collective impact on the political landscape.\n\n## Strategic Policymaking and National Impact\n\nThe strategic importance of these organizations underscores their immense impact on Vietnam's national policies and political stability. Bộ Chính trị's supervisory role over the political system, combined with Ban Tổ chức Trung ương's coordinating efforts and Ban Bí thư's operational oversight, forms a comprehensive governance system. This system ensures that policymaking is not only strategically sound but also operationally executable, thereby maintaining the political continuity necessary for Vietnam's development goals.",
+    "report_json": {
+      "title": "Vietnam's Central Political Organizations: Bộ Chính trị, Ban Tổ chức Trung ương, and Ban Bí thư",
+      "summary": "The community is composed of key political bodies in Vietnam, primarily focusing on the central governance and policy implementation. The primary entities include Bộ Chính trị, Ban Tổ chức Trung ương, and Ban Bí thư, which are interconnected through their roles in leadership and execution of political resolutions. Bộ Chính trị is the dominant policymaking committee operating in Hà Nội and overseeing the national political system, while Ban Tổ chức Trung ương coordinates and monitors the implementation of resolutions in concert with the Secretariat Ban Bí thư.",
+      "rating": 9.0,
+      "rating_explanation": "The impact severity rating is high due to the significant influence these entities have on national policies and governance within Vietnam.",
+      "findings": [
+        {
+          "summary": "Bộ Chính trị's Leadership Role in Vietnam",
+          "explanation": "Bộ Chính trị, also known as the Politburo, is the executive committee of the Communist Party of Vietnam. It functions as the principal policymaking body and is intricately involved in strategic decision-making and overseeing the country's political system. Operating out of Hà Nội, the political center of Vietnam, Bộ Chính trị guides the national strategy and directly leads the operation of the political system at the central level. Its decisions and leadership are crucial to the political direction and stability of the nation."
+        },
+        {
+          "summary": "Functions of Ban Tổ chức Trung ương",
+          "explanation": "Ban Tổ chức Trung ương is a central organization that plays a vital role in coordinating and overseeing the implementation of resolutions, known as nghị quyết in Vietnam. This organization assists Bộ Chính trị by tracking, evaluating, and proposing summaries regarding the policy implementation processes. Its collaborative efforts with Ban Bí thư ensure that there is effective monitoring and encouragement for implementing nghị quyết, which are pivotal for maintaining the political coherence and success of these initiatives."
+        },
+        {
+          "summary": "Ban Bí thư's Operational Responsibilities",
+          "explanation": "The Ban Bí thư, or the Secretariat, is responsible for the daily operations and coordination activities of the Communist Party of Vietnam. It collaborates with Ban Tổ chức Trung ương to ensure the regular monitoring and urging of nghị quyết implementations. This organizational relationship is crucial for maintaining the operational momentum of policy initiatives and ensuring that political resolutions are executed efficiently across the various levels of governance in Vietnam."
+        },
+        {
+          "summary": "Interconnectedness of Central Political Organizations",
+          "explanation": "The interlinking relationships between Bộ Chính trị, Ban Tổ chức Trung ương, and Ban Bí thư highlight a cohesive structure essential for coordinating governance efforts in Vietnam. These organizations work in tandem to implement policy resolutions effectively at the national level. The collaboration involves providing leadership, coordinating across different entities, monitoring policy implementation, and aligning the broader political strategies with on-ground administrative activities. This interconnectedness underlines their collective impact on the political landscape."
+        },
+        {
+          "summary": "Strategic Policymaking and National Impact",
+          "explanation": "The strategic importance of these organizations underscores their immense impact on Vietnam's national policies and political stability. Bộ Chính trị's supervisory role over the political system, combined with Ban Tổ chức Trung ương's coordinating efforts and Ban Bí thư's operational oversight, forms a comprehensive governance system. This system ensures that policymaking is not only strategically sound but also operationally executable, thereby maintaining the political continuity necessary for Vietnam's development goals."
+        }
+      ]
+    },
+    "level": 1,
+    "title": "Cluster 5",
+    "edges": [
+      [
+        "\"BỘ CHÍNH TRỊ\"",
+        "\"HÀ NỘI\""
+      ],
+      [
+        "\"BAN BÍ THƯ\"",
+        "\"BAN TỔ CHỨC TRUNG ƯƠNG\""
+      ],
+      [
+        "\"BAN TỔ CHỨC TRUNG ƯƠNG\"",
+        "\"NGHỊ QUYẾT\""
+      ],
+      [
+        "\"BAN TỔ CHỨC TRUNG ƯƠNG\"",
+        "\"BỘ CHÍNH TRỊ\""
+      ],
+      [
+        "\"BỘ CHÍNH TRỊ\"",
+        "\"HỆ THỐNG CHÍNH TRỊ\""
+      ]
+    ],
+    "nodes": [
+      "\"BAN TỔ CHỨC TRUNG ƯƠNG\"",
+      "\"BỘ CHÍNH TRỊ\"",
+      "\"BAN BÍ THƯ\""
+    ],
+    "chunk_ids": [
+      "chunk-4c4ae356fca013c1178e0b6f88bbbcb8",
+      "chunk-7b3b52450b40227f193ac7983c66366a"
+    ],
+    "occurrence": 0.2857142857142857,
+    "sub_communities": []
+  },
+  "9": {
+    "report_string": "# Vietnam National Assembly and Its Committees\n\nThe community centers around the National Assembly of Vietnam, known as Quốc hội, and its associated entities and roles, including Hội đồng Dân tộc, Văn phòng Quốc hội, and standing members referred to as Uỷ viên thường trực. These entities play significant roles in legislative functions, ethnic affairs, and administrative operations, all centrally coordinated in Hanoi. The relationships between these entities highlight a structured and interdependent framework aimed at enhancing the legislative and operational efficiency of the National Assembly.\n\n## Central Role of the Quốc hội\n\nQuốc hội, the National Assembly of Vietnam, is the central entity within this community, responsible for legislative duties and coordination with various committees and roles. Operating centrally in Hà Nội, it not only carries out legislative functions but also aims to enhance its structure and functionality. This includes increasing the proportion of specialized deputies to improve the assembly's overall effectiveness. The centralization of these operations in Hà Nội underscores both the political and logistical significance of the capital city in Vietnam's legislative processes.\n\n## Hội đồng Dân tộc's Focus on Ethnic Affairs\n\nThe Hội đồng Dân tộc, under the jurisdiction of the National Assembly, focuses primarily on ethnic affairs and policy development. As a dedicated committee, it ensures that ethnic considerations are integrated into legislative processes, emphasizing Vietnam's commitment to cultural diversity and inclusion. This role is critical for maintaining harmony and addressing the needs of various ethnic groups within the legislative framework.\n\n## Văn phòng Quốc hội's Administrative Contributions\n\nVăn phòng Quốc hội serves as the administrative arm of the National Assembly, tasked with streamlining operations to boost overall effectiveness. By focusing on enhancing operational efficiencies, this office supports the National Assembly's legislative functions. The integration of administrative reorganization within the National Assembly's structure highlights the ongoing efforts to improve governance outcomes and legislative productivity.\n\n## Coordination with Chính phủ\n\nThe relationship between Quốc hội and Chính phủ (the Government) illustrates the coordinated interaction between legislative and executive functions in Vietnam. This coordination is crucial for the seamless implementation of policies and laws, highlighting the interconnectedness of different branches of government to maintain political stability and effective governance.\n\n## Significance of Uỷ viên thường trực\n\nUỷ viên thường trực, or standing members, play an integral role within various committees or councils under the National Assembly. These members are tasked with maintaining consistent participation and oversight, contributing to legislative activities. Their presence ensures continuity and thorough analysis of legislative matters, reinforcing the robustness and reliability of the legislative process in Vietnam.",
+    "report_json": {
+      "title": "Vietnam National Assembly and Its Committees",
+      "summary": "The community centers around the National Assembly of Vietnam, known as Quốc hội, and its associated entities and roles, including Hội đồng Dân tộc, Văn phòng Quốc hội, and standing members referred to as Uỷ viên thường trực. These entities play significant roles in legislative functions, ethnic affairs, and administrative operations, all centrally coordinated in Hanoi. The relationships between these entities highlight a structured and interdependent framework aimed at enhancing the legislative and operational efficiency of the National Assembly.",
+      "rating": 7.0,
+      "rating_explanation": "The National Assembly of Vietnam holds substantial authority and responsibilities in legislative functions, necessitating a high impact rating.",
+      "findings": [
+        {
+          "summary": "Central Role of the Quốc hội",
+          "explanation": "Quốc hội, the National Assembly of Vietnam, is the central entity within this community, responsible for legislative duties and coordination with various committees and roles. Operating centrally in Hà Nội, it not only carries out legislative functions but also aims to enhance its structure and functionality. This includes increasing the proportion of specialized deputies to improve the assembly's overall effectiveness. The centralization of these operations in Hà Nội underscores both the political and logistical significance of the capital city in Vietnam's legislative processes."
+        },
+        {
+          "summary": "Hội đồng Dân tộc's Focus on Ethnic Affairs",
+          "explanation": "The Hội đồng Dân tộc, under the jurisdiction of the National Assembly, focuses primarily on ethnic affairs and policy development. As a dedicated committee, it ensures that ethnic considerations are integrated into legislative processes, emphasizing Vietnam's commitment to cultural diversity and inclusion. This role is critical for maintaining harmony and addressing the needs of various ethnic groups within the legislative framework."
+        },
+        {
+          "summary": "Văn phòng Quốc hội's Administrative Contributions",
+          "explanation": "Văn phòng Quốc hội serves as the administrative arm of the National Assembly, tasked with streamlining operations to boost overall effectiveness. By focusing on enhancing operational efficiencies, this office supports the National Assembly's legislative functions. The integration of administrative reorganization within the National Assembly's structure highlights the ongoing efforts to improve governance outcomes and legislative productivity."
+        },
+        {
+          "summary": "Coordination with Chính phủ",
+          "explanation": "The relationship between Quốc hội and Chính phủ (the Government) illustrates the coordinated interaction between legislative and executive functions in Vietnam. This coordination is crucial for the seamless implementation of policies and laws, highlighting the interconnectedness of different branches of government to maintain political stability and effective governance."
+        },
+        {
+          "summary": "Significance of Uỷ viên thường trực",
+          "explanation": "Uỷ viên thường trực, or standing members, play an integral role within various committees or councils under the National Assembly. These members are tasked with maintaining consistent participation and oversight, contributing to legislative activities. Their presence ensures continuity and thorough analysis of legislative matters, reinforcing the robustness and reliability of the legislative process in Vietnam."
+        }
+      ]
+    },
+    "level": 1,
+    "title": "Cluster 9",
+    "edges": [
+      [
+        "\"HỘI ĐỒNG DÂN TỘC\"",
+        "\"QUỐC HỘI\""
+      ],
+      [
+        "\"HÀ NỘI\"",
+        "\"QUỐC HỘI\""
+      ],
+      [
+        "\"CHÍNH PHỦ\"",
+        "\"QUỐC HỘI\""
+      ],
+      [
+        "\"QUỐC HỘI\"",
+        "\"UỶ VIÊN THƯỜNG TRỰC\""
+      ],
+      [
+        "\"QUỐC HỘI\"",
+        "\"UỶ BAN CỦA QUỐC HỘI\""
+      ],
+      [
+        "\"QUỐC HỘI\"",
+        "\"VĂN PHÒNG QUỐC HỘI\""
+      ]
+    ],
+    "nodes": [
+      "\"UỶ BAN CỦA QUỐC HỘI\"",
+      "\"QUỐC HỘI\"",
+      "\"UỶ VIÊN THƯỜNG TRỰC\"",
+      "\"VĂN PHÒNG QUỐC HỘI\"",
+      "\"HỘI ĐỒNG DÂN TỘC\""
+    ],
+    "chunk_ids": [
+      "chunk-8d1f3e818cf56b412d05f0d952399e9e"
+    ],
+    "occurrence": 0.14285714285714285,
+    "sub_communities": []
+  },
+  "8": {
+    "report_string": "# Chính phủ and Vietnamese Government Structure\n\nThe community centers around 'Chính phủ,' which is Vietnam's government, focused on macroeconomic management and administrative efficiency. It involves various ministries ('Bộ ngành') under its authority and emphasizes the reform of sectors like ethnic and religious affairs ('Dân tộc - Tôn giáo') for improving governance. The significant relationships highlight the collaboration between the national government and local governments as well as the legislative (QUỐC HỘI) and executive (CHÍNH PHỦ) functions working in synergy.\n\n## Chính phủ's central role in governance\n\nChính phủ serves as the core entity responsible for formulating and executing Vietnam's macroeconomic and administrative policies. It operates primarily from Hà Nội, coordinating multiple sectors and stakeholders to ensure effective governance. The Government's role in reforming administrative processes highlights its commitment to enhancing efficiency and effectiveness across Vietnam's government operations.\n\n## Collaborative relationship with QUỐC HỘI\n\nChính phủ and QUỐC HỘI work closely to align legislative and executive initiatives. This collaboration is essential in shaping the laws and policies that govern the nation, ensuring that legislative actions complement the executive's strategic goals. Such a relationship indicates a structured approach towards governance, promoting a unified direction in Vietnam's policy-making.\n\n## Bộ ngành's integration into governmental efficiency\n\nBộ ngành represents the various ministries and departments integral to the Government's structure. The delegation of authority from Chính phủ to these ministries is aimed at streamlining operations. The focus on reforming these bodies to reduce intermediaries and enhance operational efficiency is a pivotal move to improve public service delivery and governance effectiveness.\n\n## Reforms in Ethnic and Religious sectors\n\nThe review and restructuring of Dân tộc - Tôn giáo, or Ethnic and Religious affairs, are indicative of the Government's broader approach to improving sector management. By focusing on structural overhauls, the Government seeks to foster better governance and address specific challenges within these sectors, showcasing its dedication to inclusive and equitable policy management.\n\n## Relationship with local governments\n\nChính phủ's interaction with local governments (Chính quyền địa phương) is aimed at fostering administrative reform and improving governance efficiency at all levels. This relationship is critical for implementing national policies at the local level and addressing region-specific issues, ensuring that reforms have a tangible impact across Vietnam.",
+    "report_json": {
+      "title": "Chính phủ and Vietnamese Government Structure",
+      "summary": "The community centers around 'Chính phủ,' which is Vietnam's government, focused on macroeconomic management and administrative efficiency. It involves various ministries ('Bộ ngành') under its authority and emphasizes the reform of sectors like ethnic and religious affairs ('Dân tộc - Tôn giáo') for improving governance. The significant relationships highlight the collaboration between the national government and local governments as well as the legislative (QUỐC HỘI) and executive (CHÍNH PHỦ) functions working in synergy.",
+      "rating": 8.5,
+      "rating_explanation": "The high impact severity rating reflects the strategic importance of Chính phủ in managing Vietnam's governance and economic planning.",
+      "findings": [
+        {
+          "summary": "Chính phủ's central role in governance",
+          "explanation": "Chính phủ serves as the core entity responsible for formulating and executing Vietnam's macroeconomic and administrative policies. It operates primarily from Hà Nội, coordinating multiple sectors and stakeholders to ensure effective governance. The Government's role in reforming administrative processes highlights its commitment to enhancing efficiency and effectiveness across Vietnam's government operations."
+        },
+        {
+          "summary": "Collaborative relationship with QUỐC HỘI",
+          "explanation": "Chính phủ and QUỐC HỘI work closely to align legislative and executive initiatives. This collaboration is essential in shaping the laws and policies that govern the nation, ensuring that legislative actions complement the executive's strategic goals. Such a relationship indicates a structured approach towards governance, promoting a unified direction in Vietnam's policy-making."
+        },
+        {
+          "summary": "Bộ ngành's integration into governmental efficiency",
+          "explanation": "Bộ ngành represents the various ministries and departments integral to the Government's structure. The delegation of authority from Chính phủ to these ministries is aimed at streamlining operations. The focus on reforming these bodies to reduce intermediaries and enhance operational efficiency is a pivotal move to improve public service delivery and governance effectiveness."
+        },
+        {
+          "summary": "Reforms in Ethnic and Religious sectors",
+          "explanation": "The review and restructuring of Dân tộc - Tôn giáo, or Ethnic and Religious affairs, are indicative of the Government's broader approach to improving sector management. By focusing on structural overhauls, the Government seeks to foster better governance and address specific challenges within these sectors, showcasing its dedication to inclusive and equitable policy management."
+        },
+        {
+          "summary": "Relationship with local governments",
+          "explanation": "Chính phủ's interaction with local governments (Chính quyền địa phương) is aimed at fostering administrative reform and improving governance efficiency at all levels. This relationship is critical for implementing national policies at the local level and addressing region-specific issues, ensuring that reforms have a tangible impact across Vietnam."
+        }
+      ]
+    },
+    "level": 1,
+    "title": "Cluster 8",
+    "edges": [
+      [
+        "\"BỘ NGÀNH\"",
+        "\"DÂN TỘC - TÔN GIÁO\""
+      ],
+      [
+        "\"CHÍNH PHỦ\"",
+        "\"HÀ NỘI\""
+      ],
+      [
+        "\"CHÍNH PHỦ\"",
+        "\"QUỐC HỘI\""
+      ],
+      [
+        "\"BỘ NGÀNH\"",
+        "\"CHÍNH PHỦ\""
+      ],
+      [
+        "\"CHÍNH PHỦ\"",
+        "\"CHÍNH QUYỀN ĐỊA PHƯƠNG\""
+      ]
+    ],
+    "nodes": [
+      "\"CHÍNH PHỦ\"",
+      "\"DÂN TỘC - TÔN GIÁO\"",
+      "\"BỘ NGÀNH\""
+    ],
+    "chunk_ids": [
+      "chunk-3d0137abee3d0cc49881d0fc1866e913",
+      "chunk-8d1f3e818cf56b412d05f0d952399e9e"
+    ],
+    "occurrence": 0.2857142857142857,
+    "sub_communities": []
+  },
+  "10": {
+    "report_string": "# Local Government and Administrative Reforms\n\nThis community is centered around efforts to enhance administrative efficiency and accountability within local government authorities, known as Chính quyền địa phương. The community involves the revision of the Law on the Organization of Local Government and the restructuring of various local government departments, referred to as Sở Ngành. These efforts aim to improve governance and streamline operations.\n\n## Chính quyền địa phương's Role in Administrative Reform\n\nChính quyền địa phương, the local government authorities, play a crucial role in implementing administrative reforms aimed at enhancing efficiency and accountability. By working closely with higher government levels, such as the central government, local authorities are adapting to new standards of governance. This transformational process is critical for achieving the desired improvements in local government operations.\n\n## Revision of the Law on the Organization of Local Government\n\nThe Luật Tổ chức chính quyền địa phương, which dictates the governance framework for local authorities, is undergoing significant revisions. These revisions aim to clarify the responsibilities and authorities of local government bodies, ensuring that they align with contemporary administrative needs. Such legal updates are pivotal in providing a structured approach to governmental duties and are expected to contribute to greater efficiency and transparency.\n\n## Reorganization of Sở Ngành\n\nSở Ngành, representing the various departments within local government, is being reorganized to facilitate a more streamlined and efficient operation. This restructuring process is managed by Chính quyền địa phương, targeting the simplification of government structure to better respond to public needs. The reorganization also aims to eliminate bureaucratic redundancies, thus potentially improving the overall service delivery to the community.\n\n## Collaboration between Central and Local Government\n\nCollaboration between the central government and local authorities is a key pillar in the execution of administrative reforms. The central government's involvement underscores the significance of these reforms and provides essential support to the local authorities. This joint effort highlights a commitment to fostering efficient governance structures that are capable of meeting the demands of modern administration.",
+    "report_json": {
+      "title": "Local Government and Administrative Reforms",
+      "summary": "This community is centered around efforts to enhance administrative efficiency and accountability within local government authorities, known as Chính quyền địa phương. The community involves the revision of the Law on the Organization of Local Government and the restructuring of various local government departments, referred to as Sở Ngành. These efforts aim to improve governance and streamline operations.",
+      "rating": 7.5,
+      "rating_explanation": "The impact severity rating is high due to the significant changes in governance structure and potential implications for local administrative operations.",
+      "findings": [
+        {
+          "summary": "Chính quyền địa phương's Role in Administrative Reform",
+          "explanation": "Chính quyền địa phương, the local government authorities, play a crucial role in implementing administrative reforms aimed at enhancing efficiency and accountability. By working closely with higher government levels, such as the central government, local authorities are adapting to new standards of governance. This transformational process is critical for achieving the desired improvements in local government operations."
+        },
+        {
+          "summary": "Revision of the Law on the Organization of Local Government",
+          "explanation": "The Luật Tổ chức chính quyền địa phương, which dictates the governance framework for local authorities, is undergoing significant revisions. These revisions aim to clarify the responsibilities and authorities of local government bodies, ensuring that they align with contemporary administrative needs. Such legal updates are pivotal in providing a structured approach to governmental duties and are expected to contribute to greater efficiency and transparency."
+        },
+        {
+          "summary": "Reorganization of Sở Ngành",
+          "explanation": "Sở Ngành, representing the various departments within local government, is being reorganized to facilitate a more streamlined and efficient operation. This restructuring process is managed by Chính quyền địa phương, targeting the simplification of government structure to better respond to public needs. The reorganization also aims to eliminate bureaucratic redundancies, thus potentially improving the overall service delivery to the community."
+        },
+        {
+          "summary": "Collaboration between Central and Local Government",
+          "explanation": "Collaboration between the central government and local authorities is a key pillar in the execution of administrative reforms. The central government's involvement underscores the significance of these reforms and provides essential support to the local authorities. This joint effort highlights a commitment to fostering efficient governance structures that are capable of meeting the demands of modern administration."
+        }
+      ]
+    },
+    "level": 1,
+    "title": "Cluster 10",
+    "edges": [
+      [
+        "\"CHÍNH PHỦ\"",
+        "\"CHÍNH QUYỀN ĐỊA PHƯƠNG\""
+      ],
+      [
+        "\"CHÍNH QUYỀN ĐỊA PHƯƠNG\"",
+        "\"SỞ NGÀNH\""
+      ],
+      [
+        "\"CHÍNH QUYỀN ĐỊA PHƯƠNG\"",
+        "\"LUẬT TỔ CHỨC CHÍNH QUYỀN ĐỊA PHƯƠNG\""
+      ]
+    ],
+    "nodes": [
+      "\"CHÍNH QUYỀN ĐỊA PHƯƠNG\"",
+      "\"SỞ NGÀNH\"",
+      "\"LUẬT TỔ CHỨC CHÍNH QUYỀN ĐỊA PHƯƠNG\""
+    ],
+    "chunk_ids": [
+      "chunk-3d0137abee3d0cc49881d0fc1866e913"
+    ],
+    "occurrence": 0.14285714285714285,
+    "sub_communities": []
+  },
+  "0": {
+    "report_string": "# Vietnam Political System: Key Entities and Reforms\n\nThe community mainly comprises significant political entities of Vietnam, such as the Communist Party of Vietnam, its Central Executive Committee, and the Politburo, which are centrally coordinated in the capital, Hà Nội. The core function of this community revolves around strategic political decisions, the implementation of Party resolutions (Nghị quyết), and reform policies (Chủ trương), orchestrated through various organizational bodies. These entities form an intrinsic network dedicated to overseeing and guiding Vietnam's political and economic reforms.\n\n## Hà Nội as the Political Center\n\nHà Nội serves as the central hub for Vietnam’s major political activities. It is home to pivotal political bodies such as the Communist Party of Vietnam, the Government, and the National Assembly. Operating from this capital, these entities undertake strategic policy decisions and leadership roles in the country's governance. Hà Nội's central role underscores its significance in the political system's functionality and influence.\n\n## Role of the Communist Party of Vietnam\n\nThe Communist Party of Vietnam (Đảng Cộng Sản Việt Nam) is the ruling political party, pivotal in guiding the country’s political and economic strategies. It exerts influence over policy formulation and the political system through central bodies such as the Politburo and the Central Executive Committee. These institutions are central to implementing key resolutions and reforms that direct organizational changes.\n\n## The Politburo's Strategic Impact\n\nThe Politburo (Bộ Chính trị) functions as Vietnam's principal policymaking body, engaged in the direct leadership of the political system and policy direction. It operates closely with other central organizations and plays a significant role in strategic decision-making, which influences both the political framework and administrative management across the nation.\n\n## Nghị quyết's Role in Organizational Reform\n\nThe resolutions (Nghị quyết) of the Communist Party of Vietnam are essential for guiding organizational and administrative reforms. These resolutions are crucial for implementing strategic changes across various levels of the political system, promoting efficiency and effectiveness within governmental and party structures.\n\n## Central Executive Committee's Leadership\n\nThe Central Executive Committee (Ban Chấp Hành Trung Ương) leads political organizations in Vietnam. It plays a vital role in translating the Communist Party's resolutions into actionable strategies that are instrumental for national governance and policy implementation. Its leadership is crucial for aligning the political agenda with the country's development policies.\n\n## Nguyễn Phú Trọng's Leadership\n\nNguyễn Phú Trọng, as the General Secretary of the Communist Party, holds a central position in steering the directives and initiatives laid out in the Nghị quyết. His leadership underscores the concentrated and organized effort to implement reforms at the highest levels of the political landscape in Vietnam.",
+    "report_json": {
+      "title": "Vietnam Political System: Key Entities and Reforms",
+      "summary": "The community mainly comprises significant political entities of Vietnam, such as the Communist Party of Vietnam, its Central Executive Committee, and the Politburo, which are centrally coordinated in the capital, Hà Nội. The core function of this community revolves around strategic political decisions, the implementation of Party resolutions (Nghị quyết), and reform policies (Chủ trương), orchestrated through various organizational bodies. These entities form an intrinsic network dedicated to overseeing and guiding Vietnam's political and economic reforms.",
+      "rating": 8.5,
+      "rating_explanation": "The high impact severity rating reflects this community's integral role in shaping political and organizational reforms in Vietnam.",
+      "findings": [
+        {
+          "summary": "Hà Nội as the Political Center",
+          "explanation": "Hà Nội serves as the central hub for Vietnam’s major political activities. It is home to pivotal political bodies such as the Communist Party of Vietnam, the Government, and the National Assembly. Operating from this capital, these entities undertake strategic policy decisions and leadership roles in the country's governance. Hà Nội's central role underscores its significance in the political system's functionality and influence."
+        },
+        {
+          "summary": "Role of the Communist Party of Vietnam",
+          "explanation": "The Communist Party of Vietnam (Đảng Cộng Sản Việt Nam) is the ruling political party, pivotal in guiding the country’s political and economic strategies. It exerts influence over policy formulation and the political system through central bodies such as the Politburo and the Central Executive Committee. These institutions are central to implementing key resolutions and reforms that direct organizational changes."
+        },
+        {
+          "summary": "The Politburo's Strategic Impact",
+          "explanation": "The Politburo (Bộ Chính trị) functions as Vietnam's principal policymaking body, engaged in the direct leadership of the political system and policy direction. It operates closely with other central organizations and plays a significant role in strategic decision-making, which influences both the political framework and administrative management across the nation."
+        },
+        {
+          "summary": "Nghị quyết's Role in Organizational Reform",
+          "explanation": "The resolutions (Nghị quyết) of the Communist Party of Vietnam are essential for guiding organizational and administrative reforms. These resolutions are crucial for implementing strategic changes across various levels of the political system, promoting efficiency and effectiveness within governmental and party structures."
+        },
+        {
+          "summary": "Central Executive Committee's Leadership",
+          "explanation": "The Central Executive Committee (Ban Chấp Hành Trung Ương) leads political organizations in Vietnam. It plays a vital role in translating the Communist Party's resolutions into actionable strategies that are instrumental for national governance and policy implementation. Its leadership is crucial for aligning the political agenda with the country's development policies."
+        },
+        {
+          "summary": "Nguyễn Phú Trọng's Leadership",
+          "explanation": "Nguyễn Phú Trọng, as the General Secretary of the Communist Party, holds a central position in steering the directives and initiatives laid out in the Nghị quyết. His leadership underscores the concentrated and organized effort to implement reforms at the highest levels of the political landscape in Vietnam."
+        }
+      ]
+    },
+    "level": 0,
+    "title": "Cluster 0",
+    "edges": [
+      [
+        "\"HÀ NỘI\"",
+        "\"ĐẢNG CỘNG SẢN VIỆT NAM\""
+      ],
+      [
+        "\"HÀ NỘI\"",
+        "\"NHÀ NƯỚC\""
+      ],
+      [
+        "\"NHÀ NƯỚC\"",
+        "\"ĐẢNG CỘNG SẢN VIỆT NAM\""
+      ],
+      [
+        "\"CHÍNH PHỦ\"",
+        "\"HÀ NỘI\""
+      ],
+      [
+        "\"CÁC TỈNH UỶ, THÀNH UỶ, CÁC BAN ĐẢNG, ĐẢNG ĐOÀN, BAN CÁN SỰ ĐẢNG, ĐẢNG UỶ TRỰC THUỘC TRUNG ƯƠNG\"",
+        "\"NGHỊ QUYẾT\""
+      ],
+      [
+        "\"BỘ CHÍNH TRỊ\"",
+        "\"HỆ THỐNG CHÍNH TRỊ\""
+      ],
+      [
+        "\"BAN CHẤP HÀNH TRUNG ƯƠNG\"",
+        "\"ĐẢNG CỘNG SẢN VIỆT NAM\""
+      ],
+      [
+        "\"HÀ NỘI\"",
+        "\"QUỐC HỘI\""
+      ],
+      [
+        "\"BỘ CHÍNH TRỊ\"",
+        "\"HÀ NỘI\""
+      ],
+      [
+        "\"BAN BÍ THƯ\"",
+        "\"BAN TỔ CHỨC TRUNG ƯƠNG\""
+      ],
+      [
+        "\"BAN TỔ CHỨC TRUNG ƯƠNG\"",
+        "\"NGHỊ QUYẾT\""
+      ],
+      [
+        "\"HÀ NỘI\"",
+        "\"HỆ THỐNG CHÍNH TRỊ\""
+      ],
+      [
+        "\"BAN TỔ CHỨC TRUNG ƯƠNG\"",
+        "\"BỘ CHÍNH TRỊ\""
+      ],
+      [
+        "\"HÀ NỘI\"",
+        "\"HỘI NGHỊ LẦN THỨ SÁU BAN CHẤP HÀNH TRUNG ƯƠNG KHOÁ XII\""
+      ],
+      [
+        "\"CHỦ TRƯƠNG\"",
+        "\"ĐẢNG CỘNG SẢN VIỆT NAM\""
+      ],
+      [
+        "\"HÀ NỘI\"",
+        "\"NGUYỄN PHÚ TRỌNG\""
+      ],
+      [
+        "\"NGHỊ QUYẾT\"",
+        "\"NGUYỄN PHÚ TRỌNG\""
+      ],
+      [
+        "\"BAN CHẤP HÀNH TRUNG ƯƠNG\"",
+        "\"HÀ NỘI\""
+      ],
+      [
+        "\"NGHỊ QUYẾT\"",
+        "\"ĐẢNG\""
+      ]
+    ],
+    "nodes": [
+      "\"BAN TỔ CHỨC TRUNG ƯƠNG\"",
+      "\"BỘ CHÍNH TRỊ\"",
+      "\"HỘI NGHỊ LẦN THỨ SÁU BAN CHẤP HÀNH TRUNG ƯƠNG KHOÁ XII\"",
+      "\"ĐẢNG CỘNG SẢN VIỆT NAM\"",
+      "\"NGUYỄN PHÚ TRỌNG\"",
+      "\"NGHỊ QUYẾT\"",
+      "\"CÁC TỈNH UỶ, THÀNH UỶ, CÁC BAN ĐẢNG, ĐẢNG ĐOÀN, BAN CÁN SỰ ĐẢNG, ĐẢNG UỶ TRỰC THUỘC TRUNG ƯƠNG\"",
+      "\"BAN BÍ THƯ\"",
+      "\"CHỦ TRƯƠNG\"",
+      "\"HÀ NỘI\"",
+      "\"BAN CHẤP HÀNH TRUNG ƯƠNG\""
+    ],
+    "chunk_ids": [
+      "",
+      "chunk-4c4ae356fca013c1178e0b6f88bbbcb8",
+      "chunk-7eaa9690e60b32400760078feee0540b",
+      "chunk-7b3b52450b40227f193ac7983c66366a",
+      "chunk-fb44a4fc72400bb5a94c11cf1de4225a"
+    ],
+    "occurrence": 0.7142857142857143,
+    "sub_communities": [
+      "5",
+      "7",
+      "6"
+    ]
+  },
+  "2": {
+    "report_string": "# Mặt trận Tổ quốc and its Political-Social Ecosystem\n\nThe community centers around Mặt trận Tổ quốc, a major political and social organization in Vietnam, which collaborates with other entities like Chính quyền cấp xã, Đoàn thể chính trị - xã hội, and Hội quần chúng. The relationships are primarily aimed at improving governance and operational efficiency, despite facing challenges such as slow innovation and inadequate funding mechanisms.\n\n## Mặt trận Tổ quốc as a central entity\n\nMặt trận Tổ quốc plays a critical role in Vietnam as a major political-social organization. It coordinates various political and social entities to enhance national unity and policy adherence, operating under the Vietnamese Constitution, which outlines its fundamental roles and principles. Despite its significance, Mặt trận Tổ quốc faces challenges such as slow innovation in its organizational structure and activities.\n\n## Collaboration with Đoàn thể chính trị - xã hội\n\nMặt trận Tổ quốc collaborates closely with Đoàn thể chính trị - xã hội, which includes various political-social organizations. This partnership aims to enhance organizational structures and improve social monitoring and feedback. Both entities, however, deal with issues such as overlapping functions and the need for innovation, which can hinder their effectiveness.\n\n## Constitutional and Ideological Framework\n\nThe Vietnamese Constitution (Hiến pháp) and the Communist Party's political program (Cương lĩnh) provide the legal and ideological foundations for Mặt trận Tổ quốc's activities. These frameworks direct the organization's governance and reform strategies, ensuring alignment with national policies and objectives.\n\n## Funding Challenges\n\nCơ chế phân bổ ngân sách nhà nước, the mechanism for distributing state budget funds, poses challenges for Mặt trận Tổ quốc. The funding is described as inadequate, affecting the organization's operations and its ability to execute its mandate effectively. This financial constraint is a critical issue that impacts the organization's capability to innovate and fulfill its roles.\n\n## Role of Chính quyền cấp xã\n\nChính quyền cấp xã, the local government at the commune level, works alongside political-social organizations like Đoàn thể chính trị - xã hội. This collaboration focuses on improving governance and accountability through coordinated efforts. Chính quyền cấp xã also implements models for administrative service centers to enhance governmental service delivery.",
+    "report_json": {
+      "title": "Mặt trận Tổ quốc and its Political-Social Ecosystem",
+      "summary": "The community centers around Mặt trận Tổ quốc, a major political and social organization in Vietnam, which collaborates with other entities like Chính quyền cấp xã, Đoàn thể chính trị - xã hội, and Hội quần chúng. The relationships are primarily aimed at improving governance and operational efficiency, despite facing challenges such as slow innovation and inadequate funding mechanisms.",
+      "rating": 7.5,
+      "rating_explanation": "The impact severity rating is high due to Mặt trận Tổ quốc's pivotal role in Vietnam's political framework and its influence on governance and social policies.",
+      "findings": [
+        {
+          "summary": "Mặt trận Tổ quốc as a central entity",
+          "explanation": "Mặt trận Tổ quốc plays a critical role in Vietnam as a major political-social organization. It coordinates various political and social entities to enhance national unity and policy adherence, operating under the Vietnamese Constitution, which outlines its fundamental roles and principles. Despite its significance, Mặt trận Tổ quốc faces challenges such as slow innovation in its organizational structure and activities."
+        },
+        {
+          "summary": "Collaboration with Đoàn thể chính trị - xã hội",
+          "explanation": "Mặt trận Tổ quốc collaborates closely with Đoàn thể chính trị - xã hội, which includes various political-social organizations. This partnership aims to enhance organizational structures and improve social monitoring and feedback. Both entities, however, deal with issues such as overlapping functions and the need for innovation, which can hinder their effectiveness."
+        },
+        {
+          "summary": "Constitutional and Ideological Framework",
+          "explanation": "The Vietnamese Constitution (Hiến pháp) and the Communist Party's political program (Cương lĩnh) provide the legal and ideological foundations for Mặt trận Tổ quốc's activities. These frameworks direct the organization's governance and reform strategies, ensuring alignment with national policies and objectives."
+        },
+        {
+          "summary": "Funding Challenges",
+          "explanation": "Cơ chế phân bổ ngân sách nhà nước, the mechanism for distributing state budget funds, poses challenges for Mặt trận Tổ quốc. The funding is described as inadequate, affecting the organization's operations and its ability to execute its mandate effectively. This financial constraint is a critical issue that impacts the organization's capability to innovate and fulfill its roles."
+        },
+        {
+          "summary": "Role of Chính quyền cấp xã",
+          "explanation": "Chính quyền cấp xã, the local government at the commune level, works alongside political-social organizations like Đoàn thể chính trị - xã hội. This collaboration focuses on improving governance and accountability through coordinated efforts. Chính quyền cấp xã also implements models for administrative service centers to enhance governmental service delivery."
+        }
+      ]
+    },
+    "level": 0,
+    "title": "Cluster 2",
+    "edges": [
+      [
+        "\"CHÍNH QUYỀN CẤP XÃ\"",
+        "\"ĐOÀN THỂ CHÍNH TRỊ - XÃ HỘI\""
+      ],
+      [
+        "\"HIẾN PHÁP\"",
+        "\"MẶT TRẬN TỔ QUỐC\""
+      ],
+      [
+        "\"CƠ CHẾ PHÂN BỔ NGÂN SÁCH NHÀ NƯỚC\"",
+        "\"MẶT TRẬN TỔ QUỐC\""
+      ],
+      [
+        "\"CƯƠNG LĨNH\"",
+        "\"HIẾN PHÁP\""
+      ],
+      [
+        "\"MẶT TRẬN TỔ QUỐC\"",
+        "\"NHÀ NƯỚC\""
+      ],
+      [
+        "\"MẶT TRẬN TỔ QUỐC\"",
+        "\"ĐẢNG\""
+      ],
+      [
+        "\"HỘI QUẦN CHÚNG\"",
+        "\"MẶT TRẬN TỔ QUỐC\""
+      ],
+      [
+        "\"CHÍNH QUYỀN CẤP XÃ\"",
+        "\"MÔ HÌNH TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG\""
+      ],
+      [
+        "\"MẶT TRẬN TỔ QUỐC\"",
+        "\"ĐOÀN THỂ CHÍNH TRỊ - XÃ HỘI\""
+      ]
+    ],
+    "nodes": [
+      "\"CƠ CHẾ PHÂN BỔ NGÂN SÁCH NHÀ NƯỚC\"",
+      "\"HIẾN PHÁP\"",
+      "\"CHÍNH QUYỀN CẤP XÃ\"",
+      "\"HỘI QUẦN CHÚNG\"",
+      "\"MÔ HÌNH TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG\"",
+      "\"CƯƠNG LĨNH\"",
+      "\"MẶT TRẬN TỔ QUỐC\"",
+      "\"ĐOÀN THỂ CHÍNH TRỊ - XÃ HỘI\""
+    ],
+    "chunk_ids": [
+      "chunk-c5f5131c32d943572fd4e28eafa16c7f",
+      "chunk-8d1f3e818cf56b412d05f0d952399e9e",
+      "chunk-ff8c1fcbba5ffe49deb537743b4301ac",
+      "chunk-7eaa9690e60b32400760078feee0540b",
+      "chunk-fb44a4fc72400bb5a94c11cf1de4225a"
+    ],
+    "occurrence": 0.7142857142857143,
+    "sub_communities": []
+  },
+  "4": {
+    "report_string": "# Political and Organizational Structure of Vietnam\n\nThe community centers around an intricate network of political and organizational entities in Vietnam, with Đảng, Nhà nước, and Trung ương playing pivotal roles. These entities collaborate to implement reforms and manage various aspects of governance, reflecting a complex hierarchy of leadership and responsibility, including civil, military, and economic domains. Interactions among entities aim at enhancing leadership effectiveness, organizational efficiency, and the execution of reforms.\n\n## Đảng's leadership role\n\nĐảng, known as the Communist Party of Vietnam, is central to the country's political and organizational reforms. It leads the restructuring of the political system, indicating its significant influence in shaping Vietnam's governance structures. Đảng's leadership extends to various entities, including state-owned enterprises and the military, showcasing its overarching responsibility in ensuring political stability and efficiency.\n\n## Nhà nước's governance and administration\n\nNhà nước, or the Vietnamese State, serves as the administrative arm within the political framework. Its responsibilities include implementing laws and policies that align with Đảng's directives, aiming to enhance governance efficiency. The relationship between Nhà nước and Đảng underscores the interconnectedness of political functions, emphasizing cooperative governance.\n\n## Trung ương's central governance role\n\nTrung ương represents the central level of the political and administrative hierarchy in Vietnam, tasked with formulating and implementing policies. It ensures unified leadership across the political system, reflecting its importance in maintaining order and coherence in governance. The influence of Trung ương extends across various organizations, reinforcing its pivotal position in managing Vietnam's political affairs.\n\n## Reforming state-owned enterprises\n\nState-owned enterprises in Vietnam, referred to as Doanh nghiệp nhà nước, are undergoing significant reforms under Đảng's leadership. This restructuring aims to improve management effectiveness and align with broader economic strategies, indicating a critical focus on economic modernization and efficiency within the political agenda.\n\n## Hostile forces and security measures\n\nĐảng actively addresses the threat posed by hostile forces, demonstrating vigilance in maintaining Vietnam's political stability. Efforts focus on preventing disruptive activities that could undermine the social order, highlighting the importance of security and resilience within the political strategy.\n\n## Judicial and internal security reforms\n\nThe Central Judicial Reform Steering Committee and Đảng uỷ Công an Trung ương are key entities involved in judicial and internal security reforms. These initiatives aim to enhance the effectiveness of Vietnam's legal and law enforcement systems, reflecting a commitment to strengthening the rule of law and ensuring national security.\n\n## Communist Party's focus on innovation\n\nĐảng emphasizes Đổi mới, or innovation, as a fundamental part of its strategy for reforming political structures and processes. This focus on reform highlights the Party's intent to respond to new challenges and adapt to evolving demands, indicating a forward-looking approach in governance.",
+    "report_json": {
+      "title": "Political and Organizational Structure of Vietnam",
+      "summary": "The community centers around an intricate network of political and organizational entities in Vietnam, with Đảng, Nhà nước, and Trung ương playing pivotal roles. These entities collaborate to implement reforms and manage various aspects of governance, reflecting a complex hierarchy of leadership and responsibility, including civil, military, and economic domains. Interactions among entities aim at enhancing leadership effectiveness, organizational efficiency, and the execution of reforms.",
+      "rating": 8.5,
+      "rating_explanation": "The high impact severity rating is due to the central role these entities play in governing Vietnam, affecting the political, economic, and social landscape.",
+      "findings": [
+        {
+          "summary": "Đảng's leadership role",
+          "explanation": "Đảng, known as the Communist Party of Vietnam, is central to the country's political and organizational reforms. It leads the restructuring of the political system, indicating its significant influence in shaping Vietnam's governance structures. Đảng's leadership extends to various entities, including state-owned enterprises and the military, showcasing its overarching responsibility in ensuring political stability and efficiency."
+        },
+        {
+          "summary": "Nhà nước's governance and administration",
+          "explanation": "Nhà nước, or the Vietnamese State, serves as the administrative arm within the political framework. Its responsibilities include implementing laws and policies that align with Đảng's directives, aiming to enhance governance efficiency. The relationship between Nhà nước and Đảng underscores the interconnectedness of political functions, emphasizing cooperative governance."
+        },
+        {
+          "summary": "Trung ương's central governance role",
+          "explanation": "Trung ương represents the central level of the political and administrative hierarchy in Vietnam, tasked with formulating and implementing policies. It ensures unified leadership across the political system, reflecting its importance in maintaining order and coherence in governance. The influence of Trung ương extends across various organizations, reinforcing its pivotal position in managing Vietnam's political affairs."
+        },
+        {
+          "summary": "Reforming state-owned enterprises",
+          "explanation": "State-owned enterprises in Vietnam, referred to as Doanh nghiệp nhà nước, are undergoing significant reforms under Đảng's leadership. This restructuring aims to improve management effectiveness and align with broader economic strategies, indicating a critical focus on economic modernization and efficiency within the political agenda."
+        },
+        {
+          "summary": "Hostile forces and security measures",
+          "explanation": "Đảng actively addresses the threat posed by hostile forces, demonstrating vigilance in maintaining Vietnam's political stability. Efforts focus on preventing disruptive activities that could undermine the social order, highlighting the importance of security and resilience within the political strategy."
+        },
+        {
+          "summary": "Judicial and internal security reforms",
+          "explanation": "The Central Judicial Reform Steering Committee and Đảng uỷ Công an Trung ương are key entities involved in judicial and internal security reforms. These initiatives aim to enhance the effectiveness of Vietnam's legal and law enforcement systems, reflecting a commitment to strengthening the rule of law and ensuring national security."
+        },
+        {
+          "summary": "Communist Party's focus on innovation",
+          "explanation": "Đảng emphasizes Đổi mới, or innovation, as a fundamental part of its strategy for reforming political structures and processes. This focus on reform highlights the Party's intent to respond to new challenges and adapt to evolving demands, indicating a forward-looking approach in governance."
+        }
+      ]
+    },
+    "level": 0,
+    "title": "Cluster 4",
+    "edges": [
+      [
+        "\"HÀ NỘI\"",
+        "\"NHÀ NƯỚC\""
+      ],
+      [
+        "\"NHÀ NƯỚC\"",
+        "\"ĐẢNG CỘNG SẢN VIỆT NAM\""
+      ],
+      [
+        "\"CÁC THẾ LỰC THÙ ĐỊCH\"",
+        "\"ĐẢNG\""
+      ],
+      [
+        "\"TRUNG TÂM CHĂM SÓC SỨC KHỎE CÁN BỘ\"",
+        "\"TRUNG ƯƠNG\""
+      ],
+      [
+        "\"QUÂN UỶ TRUNG ƯƠNG\"",
+        "\"ĐẢNG UỶ CÔNG AN TRUNG ƯƠNG\""
+      ],
+      [
+        "\"NHÀ NƯỚC\"",
+        "\"TRUNG ƯƠNG\""
+      ],
+      [
+        "\"BAN CHỈ ĐẠO CẢI CÁCH TƯ PHÁP TRUNG ƯƠNG\"",
+        "\"TRUNG ƯƠNG\""
+      ],
+      [
+        "\"HỆ THỐNG CHÍNH TRỊ\"",
+        "\"NHÀ NƯỚC\""
+      ],
+      [
+        "\"ĐẢNG\"",
+        "\"ĐỔI MỚI\""
+      ],
+      [
+        "\"MẶT TRẬN TỔ QUỐC\"",
+        "\"ĐẢNG\""
+      ],
+      [
+        "\"TRUNG ƯƠNG\"",
+        "\"ĐẢNG UỶ CÔNG AN TRUNG ƯƠNG\""
+      ],
+      [
+        "\"DOANH NGHIỆP NHÀ NƯỚC\"",
+        "\"ĐẢNG\""
+      ],
+      [
+        "\"MẶT TRẬN TỔ QUỐC\"",
+        "\"NHÀ NƯỚC\""
+      ],
+      [
+        "\"NHÂN DÂN\"",
+        "\"ĐẢNG\""
+      ],
+      [
+        "\"BAN CHỈ ĐẠO TÂY BẮC, TÂY NGUYÊN, TÂY NAM BỘ\"",
+        "\"TRUNG ƯƠNG\""
+      ],
+      [
+        "\"TRUNG ƯƠNG\"",
+        "\"ĐẢNG\""
+      ],
+      [
+        "\"NGHỊ QUYẾT\"",
+        "\"ĐẢNG\""
+      ],
+      [
+        "\"NHÀ NƯỚC\"",
+        "\"ĐẢNG\""
+      ],
+      [
+        "\"HỆ THỐNG CHÍNH TRỊ\"",
+        "\"ĐẢNG\""
+      ]
+    ],
+    "nodes": [
+      "\"ĐỔI MỚI\"",
+      "\"ĐẢNG UỶ CÔNG AN TRUNG ƯƠNG\"",
+      "\"TRUNG TÂM CHĂM SÓC SỨC KHỎE CÁN BỘ\"",
+      "\"NHÂN DÂN\"",
+      "\"BAN CHỈ ĐẠO CẢI CÁCH TƯ PHÁP TRUNG ƯƠNG\"",
+      "\"DOANH NGHIỆP NHÀ NƯỚC\"",
+      "\"QUÂN UỶ TRUNG ƯƠNG\"",
+      "\"TRUNG ƯƠNG\"",
+      "\"BAN CHỈ ĐẠO TÂY BẮC, TÂY NGUYÊN, TÂY NAM BỘ\"",
+      "\"CÁC THẾ LỰC THÙ ĐỊCH\"",
+      "\"ĐẢNG\"",
+      "\"NHÀ NƯỚC\""
+    ],
+    "chunk_ids": [
+      "chunk-8d1f3e818cf56b412d05f0d952399e9e",
+      "chunk-41f282a5b7160575486035716a1bbd7f",
+      "chunk-fb44a4fc72400bb5a94c11cf1de4225a",
+      "chunk-ff8c1fcbba5ffe49deb537743b4301ac",
+      "chunk-7eaa9690e60b32400760078feee0540b",
+      "chunk-7b3b52450b40227f193ac7983c66366a",
+      "chunk-3d0137abee3d0cc49881d0fc1866e913"
+    ],
+    "occurrence": 1.0,
+    "sub_communities": [
+      "12",
+      "11"
+    ]
+  },
+  "1": {
+    "report_string": "# Vietnam's Political System and Governance Structures\n\nThis community is centered around Vietnam's comprehensive political framework named Hệ thống chính trị, which includes the Communist Party, State, and other affiliated organizations. Key entities such as Chính quyền đô thị and Nhà nước pháp quyền xã hội chủ nghĩa are part of this system. The relationships among these entities illustrate a highly integrated structure of governance aiming for socialist-oriented reforms. This system significantly impacts Vietnam’s legislative and administrative activities, balancing between efficient governance and adherence to socialist principles.\n\n## Central Role of Hệ thống chính trị\n\nHệ thống chính trị represents the overarching political framework of Vietnam. It encompasses various levels and organizations working under socialist governance. The major components of this system include the Communist Party and the State, which are critical to the nation's political activities. Hệ thống chính trị has a pivotal role in steering national directives and integrating multiple governance functions for socio-political stability. Its impact permeates virtually every aspect of Vietnamese governance, reflecting its profound influence on national policy and administration.\n\n## Urban and Island Governance Challenges\n\nThe governance systems of Chính quyền đô thị and Chính quyền hải đảo exemplify the complexity within Vietnam’s political landscape. These entities must maintain clear distinctions from rural governance structures like Chính quyền nông thôn. The challenges in delineating roles among urban, rural, and island governments signify ongoing reforms needed to ensure efficient administration across different regions. The effectiveness of governance at these levels is crucial for addressing specific local needs while adhering to the national socialist vision.\n\n## Role of the Communist Party\n\nThe Communist Party, referred to as ĐẢNG, leads the restructuring and management of the Hệ thống chính trị. It plays a crucial role in the political landscape by guiding policy direction and maintaining control over the organizational hierarchy. ĐẢNG’s influence ensures alignment with socialist principles, as it oversees administrative activities and facilitates governance reforms necessary for national coherence and unity. Its leadership underscores the fabric of Vietnam's socio-political identity and governance operations.\n\n## Legal Framework and Socialist-Oriented Rule of Law\n\nThe concept of Nhà nước pháp quyền xã hội chủ nghĩa reflects Vietnam's effort to develop a rule of law that aligns with socialist values. This framework ensures that legal systems support the principles of socialist governance, aiming to balance the enforcement of laws with ideological commitments. As an intrinsic part of Hệ thống chính trị, this concept is critical for maintaining legal consistency across different governance levels, illustrating how legal reforms are integral to sustaining the political structure.\n\n## Economic Reforms in the Socialist Context\n\nKinh tế thị trường định hướng xã hội chủ nghĩa signifies Vietnam’s attempt to integrate market mechanisms with socialist policies. This economic model, pursued within the Nhà nước pháp quyền xã hội chủ nghĩa framework, aims to foster economic development while adhering to socialist ideologies. Such reforms highlight Vietnam's adaptive approach in balancing economic growth with socio-political values. The economic strategies under this model influence both the domestic and international perception of Vietnam’s market viability and political alignment.",
+    "report_json": {
+      "title": "Vietnam's Political System and Governance Structures",
+      "summary": "This community is centered around Vietnam's comprehensive political framework named Hệ thống chính trị, which includes the Communist Party, State, and other affiliated organizations. Key entities such as Chính quyền đô thị and Nhà nước pháp quyền xã hội chủ nghĩa are part of this system. The relationships among these entities illustrate a highly integrated structure of governance aiming for socialist-oriented reforms. This system significantly impacts Vietnam’s legislative and administrative activities, balancing between efficient governance and adherence to socialist principles.",
+      "rating": 8.0,
+      "rating_explanation": "The impact severity rating is high because the community encompasses the core political structures that govern the entirety of Vietnam, affecting national and local policies.",
+      "findings": [
+        {
+          "summary": "Central Role of Hệ thống chính trị",
+          "explanation": "Hệ thống chính trị represents the overarching political framework of Vietnam. It encompasses various levels and organizations working under socialist governance. The major components of this system include the Communist Party and the State, which are critical to the nation's political activities. Hệ thống chính trị has a pivotal role in steering national directives and integrating multiple governance functions for socio-political stability. Its impact permeates virtually every aspect of Vietnamese governance, reflecting its profound influence on national policy and administration."
+        },
+        {
+          "summary": "Urban and Island Governance Challenges",
+          "explanation": "The governance systems of Chính quyền đô thị and Chính quyền hải đảo exemplify the complexity within Vietnam’s political landscape. These entities must maintain clear distinctions from rural governance structures like Chính quyền nông thôn. The challenges in delineating roles among urban, rural, and island governments signify ongoing reforms needed to ensure efficient administration across different regions. The effectiveness of governance at these levels is crucial for addressing specific local needs while adhering to the national socialist vision."
+        },
+        {
+          "summary": "Role of the Communist Party",
+          "explanation": "The Communist Party, referred to as ĐẢNG, leads the restructuring and management of the Hệ thống chính trị. It plays a crucial role in the political landscape by guiding policy direction and maintaining control over the organizational hierarchy. ĐẢNG’s influence ensures alignment with socialist principles, as it oversees administrative activities and facilitates governance reforms necessary for national coherence and unity. Its leadership underscores the fabric of Vietnam's socio-political identity and governance operations."
+        },
+        {
+          "summary": "Legal Framework and Socialist-Oriented Rule of Law",
+          "explanation": "The concept of Nhà nước pháp quyền xã hội chủ nghĩa reflects Vietnam's effort to develop a rule of law that aligns with socialist values. This framework ensures that legal systems support the principles of socialist governance, aiming to balance the enforcement of laws with ideological commitments. As an intrinsic part of Hệ thống chính trị, this concept is critical for maintaining legal consistency across different governance levels, illustrating how legal reforms are integral to sustaining the political structure."
+        },
+        {
+          "summary": "Economic Reforms in the Socialist Context",
+          "explanation": "Kinh tế thị trường định hướng xã hội chủ nghĩa signifies Vietnam’s attempt to integrate market mechanisms with socialist policies. This economic model, pursued within the Nhà nước pháp quyền xã hội chủ nghĩa framework, aims to foster economic development while adhering to socialist ideologies. Such reforms highlight Vietnam's adaptive approach in balancing economic growth with socio-political values. The economic strategies under this model influence both the domestic and international perception of Vietnam’s market viability and political alignment."
+        }
+      ]
+    },
+    "level": 0,
+    "title": "Cluster 1",
+    "edges": [
+      [
+        "\"BAN THƯỜNG VỤ CẤP UỶ CẤP TỈNH\"",
+        "\"HỆ THỐNG CHÍNH TRỊ\""
+      ],
+      [
+        "\"CHÍNH QUYỀN NÔNG THÔN\"",
+        "\"CHÍNH QUYỀN ĐÔ THỊ\""
+      ],
+      [
+        "\"KINH TẾ THỊ TRƯỜNG ĐỊNH HƯỚNG XÃ HỘI CHỦ NGHĨA\"",
+        "\"NHÀ NƯỚC PHÁP QUYỀN XÃ HỘI CHỦ NGHĨA\""
+      ],
+      [
+        "\"CÁN BỘ, ĐẢNG VIÊN\"",
+        "\"HỆ THỐNG CHÍNH TRỊ\""
+      ],
+      [
+        "\"CHÍNH QUYỀN ĐÔ THỊ\"",
+        "\"HỆ THỐNG CHÍNH TRỊ\""
+      ],
+      [
+        "\"HỆ THỐNG CHÍNH TRỊ\"",
+        "\"NHÀ NƯỚC PHÁP QUYỀN XÃ HỘI CHỦ NGHĨA\""
+      ],
+      [
+        "\"CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC\"",
+        "\"HỆ THỐNG CHÍNH TRỊ\""
+      ],
+      [
+        "\"HÀ NỘI\"",
+        "\"HỆ THỐNG CHÍNH TRỊ\""
+      ],
+      [
+        "\"HỆ THỐNG CHÍNH TRỊ\"",
+        "\"NHÀ NƯỚC\""
+      ],
+      [
+        "\"HỆ THỐNG CHÍNH TRỊ\"",
+        "\"ĐẢNG\""
+      ],
+      [
+        "\"CHÍNH QUYỀN HẢI ĐẢO\"",
+        "\"CHÍNH QUYỀN ĐÔ THỊ\""
+      ],
+      [
+        "\"BỘ CHÍNH TRỊ\"",
+        "\"HỆ THỐNG CHÍNH TRỊ\""
+      ]
+    ],
+    "nodes": [
+      "\"KINH TẾ THỊ TRƯỜNG ĐỊNH HƯỚNG XÃ HỘI CHỦ NGHĨA\"",
+      "\"BAN THƯỜNG VỤ CẤP UỶ CẤP TỈNH\"",
+      "\"CHÍNH QUYỀN NÔNG THÔN\"",
+      "\"CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC\"",
+      "\"CHÍNH QUYỀN ĐÔ THỊ\"",
+      "\"CHÍNH QUYỀN HẢI ĐẢO\"",
+      "\"CÁN BỘ, ĐẢNG VIÊN\"",
+      "\"HỆ THỐNG CHÍNH TRỊ\"",
+      "\"NHÀ NƯỚC PHÁP QUYỀN XÃ HỘI CHỦ NGHĨA\""
+    ],
+    "chunk_ids": [
+      "chunk-7b3b52450b40227f193ac7983c66366a",
+      "chunk-ff8c1fcbba5ffe49deb537743b4301ac",
+      "chunk-7eaa9690e60b32400760078feee0540b"
+    ],
+    "occurrence": 0.42857142857142855,
+    "sub_communities": []
+  },
+  "3": {
+    "report_string": "# Vietnamese Governmental Structures and Legislative Framework\n\nThis community revolves around the Vietnamese National Assembly, Chính phủ (the Government), and various local governance bodies. The entities are interlinked through policy-making, legislative actions, and an ongoing focus on reforms to enhance efficiency and accountability. The community's structural components are undergoing revisions to streamline operations, improve legislative processes, and bolster administrative reform initiatives.\n\n## Central Role of Quốc hội\n\nQuốc hội, the National Assembly of Vietnam, plays a pivotal role in the legislative framework of the country. Operating centrally from Hà Nội, it coordinates closely with Chính phủ to facilitate legislative and executive functions. This coordination underscores Quốc hội's influence in shaping national policy and governance structures, making it a crucial entity in this community.\n\n## Strategic Functioning of Chính phủ\n\nChính phủ, as the government of Vietnam, is focused on macroeconomic management and strategic planning. Based in Hà Nội, it has a mandated responsibility to enhance administrative efficiency through policy decisions and procedural reforms. Chính phủ's collaboration with Bộ ngành highlights its intent to streamline operations by reducing intermediaries and increasing efficiency, thus reinforcing its strategic importance.\n\n## Local Governance Reforms\n\nChính quyền địa phương refers to local government authorities actively involved in implementing administrative reforms. With a focus on improving efficiency and accountability, these reforms are guided by the revised Luật Tổ chức chính quyền địa phương, which clarifies the functions and responsibilities of local bodies. This effort signifies an important shift towards more structured and accountable local governance.\n\n## Ethnic and Religious Affairs Oversight\n\nHội đồng Dân tộc, functioning under Quốc hội, is tasked with managing ethnic affairs and policy development within the legislative processes. This underscores the community's commitment to addressing ethnic and religious issues through structured governance, thereby ensuring oversight and policy efficacy in these sensitive sectors.\n\n## Structural Revisions for Efficiency\n\nThe community is undergoing significant structural revisions aimed at enhancing operational efficiency. This is evident in the reorganization of Sở ngành by Chính quyền địa phương and the broad review initiated by Bộ ngành over sectors like Dân tộc - Tôn giáo. Such revisions are intended to simplify structures and promote efficient, multi-sector governance.",
+    "report_json": {
+      "title": "Vietnamese Governmental Structures and Legislative Framework",
+      "summary": "This community revolves around the Vietnamese National Assembly, Chính phủ (the Government), and various local governance bodies. The entities are interlinked through policy-making, legislative actions, and an ongoing focus on reforms to enhance efficiency and accountability. The community's structural components are undergoing revisions to streamline operations, improve legislative processes, and bolster administrative reform initiatives.",
+      "rating": 8.0,
+      "rating_explanation": "The high impact severity rating reflects the significant influence of this community's reform initiatives on national governance structures and their potential consequences on governmental efficiency.",
+      "findings": [
+        {
+          "summary": "Central Role of Quốc hội",
+          "explanation": "Quốc hội, the National Assembly of Vietnam, plays a pivotal role in the legislative framework of the country. Operating centrally from Hà Nội, it coordinates closely with Chính phủ to facilitate legislative and executive functions. This coordination underscores Quốc hội's influence in shaping national policy and governance structures, making it a crucial entity in this community."
+        },
+        {
+          "summary": "Strategic Functioning of Chính phủ",
+          "explanation": "Chính phủ, as the government of Vietnam, is focused on macroeconomic management and strategic planning. Based in Hà Nội, it has a mandated responsibility to enhance administrative efficiency through policy decisions and procedural reforms. Chính phủ's collaboration with Bộ ngành highlights its intent to streamline operations by reducing intermediaries and increasing efficiency, thus reinforcing its strategic importance."
+        },
+        {
+          "summary": "Local Governance Reforms",
+          "explanation": "Chính quyền địa phương refers to local government authorities actively involved in implementing administrative reforms. With a focus on improving efficiency and accountability, these reforms are guided by the revised Luật Tổ chức chính quyền địa phương, which clarifies the functions and responsibilities of local bodies. This effort signifies an important shift towards more structured and accountable local governance."
+        },
+        {
+          "summary": "Ethnic and Religious Affairs Oversight",
+          "explanation": "Hội đồng Dân tộc, functioning under Quốc hội, is tasked with managing ethnic affairs and policy development within the legislative processes. This underscores the community's commitment to addressing ethnic and religious issues through structured governance, thereby ensuring oversight and policy efficacy in these sensitive sectors."
+        },
+        {
+          "summary": "Structural Revisions for Efficiency",
+          "explanation": "The community is undergoing significant structural revisions aimed at enhancing operational efficiency. This is evident in the reorganization of Sở ngành by Chính quyền địa phương and the broad review initiated by Bộ ngành over sectors like Dân tộc - Tôn giáo. Such revisions are intended to simplify structures and promote efficient, multi-sector governance."
+        }
+      ]
+    },
+    "level": 0,
+    "title": "Cluster 3",
+    "edges": [
+      [
+        "\"HỘI ĐỒNG DÂN TỘC\"",
+        "\"QUỐC HỘI\""
+      ],
+      [
+        "\"CHÍNH QUYỀN ĐỊA PHƯƠNG\"",
+        "\"SỞ NGÀNH\""
+      ],
+      [
+        "\"HÀ NỘI\"",
+        "\"QUỐC HỘI\""
+      ],
+      [
+        "\"BỘ NGÀNH\"",
+        "\"DÂN TỘC - TÔN GIÁO\""
+      ],
+      [
+        "\"CHÍNH PHỦ\"",
+        "\"HÀ NỘI\""
+      ],
+      [
+        "\"CHÍNH PHỦ\"",
+        "\"QUỐC HỘI\""
+      ],
+      [
+        "\"QUỐC HỘI\"",
+        "\"UỶ VIÊN THƯỜNG TRỰC\""
+      ],
+      [
+        "\"QUỐC HỘI\"",
+        "\"UỶ BAN CỦA QUỐC HỘI\""
+      ],
+      [
+        "\"QUỐC HỘI\"",
+        "\"VĂN PHÒNG QUỐC HỘI\""
+      ],
+      [
+        "\"BỘ NGÀNH\"",
+        "\"CHÍNH PHỦ\""
+      ],
+      [
+        "\"CHÍNH PHỦ\"",
+        "\"CHÍNH QUYỀN ĐỊA PHƯƠNG\""
+      ],
+      [
+        "\"CHÍNH QUYỀN ĐỊA PHƯƠNG\"",
+        "\"LUẬT TỔ CHỨC CHÍNH QUYỀN ĐỊA PHƯƠNG\""
+      ]
+    ],
+    "nodes": [
+      "\"LUẬT TỔ CHỨC CHÍNH QUYỀN ĐỊA PHƯƠNG\"",
+      "\"QUỐC HỘI\"",
+      "\"UỶ BAN CỦA QUỐC HỘI\"",
+      "\"CHÍNH PHỦ\"",
+      "\"DÂN TỘC - TÔN GIÁO\"",
+      "\"BỘ NGÀNH\"",
+      "\"UỶ VIÊN THƯỜNG TRỰC\"",
+      "\"SỞ NGÀNH\"",
+      "\"VĂN PHÒNG QUỐC HỘI\"",
+      "\"HỘI ĐỒNG DÂN TỘC\"",
+      "\"CHÍNH QUYỀN ĐỊA PHƯƠNG\""
+    ],
+    "chunk_ids": [
+      "chunk-3d0137abee3d0cc49881d0fc1866e913",
+      "chunk-8d1f3e818cf56b412d05f0d952399e9e"
+    ],
+    "occurrence": 0.2857142857142857,
+    "sub_communities": [
+      "10",
+      "8",
+      "9"
+    ]
+  }
+}

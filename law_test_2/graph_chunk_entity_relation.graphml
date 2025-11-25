@@ -1,0 +1,949 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d7" for="edge" attr.name="order" attr.type="long"/>
+<key id="d6" for="edge" attr.name="source_id" attr.type="string"/>
+<key id="d5" for="edge" attr.name="description" attr.type="string"/>
+<key id="d4" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d3" for="node" attr.name="clusters" attr.type="string"/>
+<key id="d2" for="node" attr.name="source_id" attr.type="string"/>
+<key id="d1" for="node" attr.name="description" attr.type="string"/>
+<key id="d0" for="node" attr.name="entity_type" attr.type="string"/>
+<graph edgedefault="undirected"><node id="&quot;BAN CHẤP HÀNH TRUNG ƯƠNG&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Ban Chấp Hành Trung Ương is the Central Executive Committee, responsible for leading and guiding the political organizations in Vietnam."</data>
+  <data key="d2">chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d3">[{"level": 0, "cluster": 0}, {"level": 1, "cluster": 7}]</data>
+</node>
+<node id="&quot;ĐẢNG CỘNG SẢN VIỆT NAM&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Đảng Cộng Sản Việt Nam, or the Communist Party of Vietnam, is the ruling party in Vietnam, responsible for guiding the country’s political and economic strategies."&lt;SEP&gt;"Đảng Cộng sản Việt Nam is the ruling political party in Vietnam, responsible for guiding political and organizational reforms."</data>
+  <data key="d2">chunk-7eaa9690e60b32400760078feee0540b&lt;SEP&gt;chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d3">[{"level": 0, "cluster": 0}, {"level": 1, "cluster": 7}]</data>
+</node>
+<node id="&quot;HÀ NỘI&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"Hà Nội is the capital city of Vietnam, where significant political events and decisions take place."</data>
+  <data key="d2">&lt;SEP&gt;chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d3">[{"level": 0, "cluster": 0}, {"level": 1, "cluster": 7}]</data>
+</node>
+<node id="&quot;HỘI NGHỊ LẦN THỨ SÁU BAN CHẤP HÀNH TRUNG ƯƠNG KHOÁ XII&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Hội Nghị Lần Thứ Sáu Ban Chấp Hành Trung Ương Khoá XII is the Sixth Conference of the 12th Central Executive Committee, discussing reforms in political organization and governance in Vietnam."</data>
+  <data key="d2">chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d3">[{"level": 0, "cluster": 0}, {"level": 1, "cluster": 7}]</data>
+</node>
+<node id="&quot;MẶT TRẬN TỔ QUỐC&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Mặt trận Tổ quốc is a major political and social organization in Vietnam that has been slow to innovate in its organizational structure and activities."&lt;SEP&gt;"Mặt trận Tổ quốc is a political-social organization that focuses on coordinating with other political and social organizations to enhance supervision and social critique."&lt;SEP&gt;"Mặt trận Tổ quốc is a political-social organization that plays a role in exercising citizens' ownership and participation in governance."&lt;SEP&gt;"Mặt trận Tổ quốc, or the Vietnam Fatherland Front, is a political coalition of various organizations in Vietnam that aims to build national unity."&lt;SEP&gt;"Mặt trận Tổ quốc, or the Vietnam Fatherland Front, is a political coalition that works alongside the Communist Party in Vietnam to promote unity and policy adherence."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f&lt;SEP&gt;chunk-8d1f3e818cf56b412d05f0d952399e9e&lt;SEP&gt;chunk-7eaa9690e60b32400760078feee0540b&lt;SEP&gt;chunk-ff8c1fcbba5ffe49deb537743b4301ac&lt;SEP&gt;chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d3">[{"level": 0, "cluster": 2}]</data>
+</node>
+<node id="&quot;NHÀ NƯỚC&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Nhà nước is the state that manages governance and administration, aiming to enhance its effectiveness and efficiency through reforms."&lt;SEP&gt;"Nhà nước refers to the State of Vietnam, which is involved in managing the political and economic framework of the country."&lt;SEP&gt;"Nhà nước refers to the Vietnamese State, responsible for governance and implementing laws and policies."&lt;SEP&gt;"Nhà nước refers to the state government in Vietnam, which is working towards restructuring and improving organizational efficiency and governance."</data>
+  <data key="d2">chunk-7eaa9690e60b32400760078feee0540b&lt;SEP&gt;chunk-8d1f3e818cf56b412d05f0d952399e9e&lt;SEP&gt;chunk-ff8c1fcbba5ffe49deb537743b4301ac&lt;SEP&gt;chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 12}]</data>
+</node>
+<node id="&quot;HIẾN PHÁP&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"Hiến pháp refers to the Constitution of Vietnam, outlining the fundamental laws and principles governing the country."&lt;SEP&gt;"Hiến pháp refers to the Constitution, which provides a legal framework for political and governmental reforms."</data>
+  <data key="d2">chunk-7eaa9690e60b32400760078feee0540b&lt;SEP&gt;chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d3">[{"level": 0, "cluster": 2}]</data>
+</node>
+<node id="&quot;CƯƠNG LĨNH&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"Cương lĩnh refers to the Platform or political program of the Communist Party of Vietnam, guiding the country's governance and party activities."&lt;SEP&gt;"Cương lĩnh refers to the political program or platform, which guides the reforms and arrangement of the political system."</data>
+  <data key="d2">chunk-7eaa9690e60b32400760078feee0540b&lt;SEP&gt;chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d3">[{"level": 0, "cluster": 2}]</data>
+</node>
+<node id="&quot;CHÍNH QUYỀN ĐÔ THỊ&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Chính quyền đô thị refers to the urban governance structure that requires clear delineation from rural and island governments."</data>
+  <data key="d2">chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d3">[{"level": 0, "cluster": 1}]</data>
+</node>
+<node id="&quot;CHÍNH QUYỀN NÔNG THÔN&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Chính quyền nông thôn refers to the rural governance structure that needs distinction from urban and island governments."</data>
+  <data key="d2">chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d3">[{"level": 0, "cluster": 1}]</data>
+</node>
+<node id="&quot;CHÍNH QUYỀN HẢI ĐẢO&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Chính quyền hải đảo refers to the island governance structure requiring differentiation from urban and rural governments."</data>
+  <data key="d2">chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d3">[{"level": 0, "cluster": 1}]</data>
+</node>
+<node id="&quot;ĐẠI BIỂU QUỐC HỘI CẤP TỈNH&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Đại biểu Quốc hội cấp tỉnh is the Provincial National Assembly delegation, whose office establishment has led to some personnel management issues."</data>
+  <data key="d2">chunk-7eaa9690e60b32400760078feee0540b</data>
+</node>
+<node id="&quot;ĐẢNG&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Đảng is the ruling political party responsible for leading and managing the organization and personnel structure of the entire political system in Vietnam. It plays a central role in policy-making and implementation."&lt;SEP&gt;"Đảng refers to a political organization that provides leadership and direction for reforms and organizational management within the political system."&lt;SEP&gt;"Đảng refers to the Communist Party of Vietnam, which leads and directs various political and organizational reforms."&lt;SEP&gt;"Đảng refers to the political party overseeing various political and organizational functions within the political system, including setting guidelines and policies."&lt;SEP&gt;"Đảng, also known as the Party, refers to the Communist Party of Vietnam, which is focused on strengthening its leadership and organizational effectiveness."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e&lt;SEP&gt;chunk-41f282a5b7160575486035716a1bbd7f&lt;SEP&gt;chunk-7b3b52450b40227f193ac7983c66366a&lt;SEP&gt;chunk-ff8c1fcbba5ffe49deb537743b4301ac&lt;SEP&gt;chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 12}]</data>
+</node>
+<node id="&quot;HỆ THỐNG CHÍNH TRỊ&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Hệ thống chính trị is the political system aimed at creating a streamlined, effective structure to enhance governance."&lt;SEP&gt;"Hệ thống chính trị refers to the entire political system of Vietnam comprising various levels and organizations working under socialist governance."&lt;SEP&gt;"Hệ thống chính trị refers to the overall political system being reformed for efficiency and effectiveness."&lt;SEP&gt;"Hệ thống chính trị refers to the political system in Vietnam, which includes the Communist Party, State, and affiliated organizations."</data>
+  <data key="d2">chunk-7b3b52450b40227f193ac7983c66366a&lt;SEP&gt;chunk-ff8c1fcbba5ffe49deb537743b4301ac&lt;SEP&gt;chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d3">[{"level": 0, "cluster": 1}]</data>
+</node>
+<node id="&quot;ĐOÀN THỂ CHÍNH TRỊ - XÃ HỘI&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Đoàn thể chính trị - xã hội refers to political-social organizations working with Mặt trận Tổ quốc to enhance operational efficiency."&lt;SEP&gt;"Đoàn thể chính trị - xã hội refers to the political-social organizations in Vietnam that coordinate various community and social activities."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f&lt;SEP&gt;chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d3">[{"level": 0, "cluster": 2}]</data>
+</node>
+<node id="&quot;CƠ CHẾ PHÂN BỔ NGÂN SÁCH NHÀ NƯỚC&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"Cơ chế phân bổ ngân sách nhà nước refers to the mechanism for distributing state budget funds, particularly to organizations like Mặt trận Tổ quốc."</data>
+  <data key="d2">chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d3">[{"level": 0, "cluster": 2}]</data>
+</node>
+<node id="&quot;QUY CHẾ QUẢN LÝ TÀI CHÍNH&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"Quy chế quản lý tài chính refers to financial management regulations, which impact how organizations like labor unions manage their finances and assets."</data>
+  <data key="d2">chunk-7eaa9690e60b32400760078feee0540b</data>
+</node>
+<node id="&quot;CƠ CẤU ĐẠI BIỂU&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"Cơ cấu đại biểu refers to the structure of elected representatives in various administrative units, highlighting issues of fit and competence."</data>
+  <data key="d2">chunk-7eaa9690e60b32400760078feee0540b</data>
+</node>
+<node id="&quot;ĐỔI MỚI&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"Đổi mới refers to the reforms and innovations required in political and organizational structures to meet new era demands."</data>
+  <data key="d2">chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 12}]</data>
+</node>
+<node id="&quot;TINH GIẢN BIÊN CHẾ&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"Tinh giản biên chế refers to the streamlining of organizational staff and resources to enhance efficiency."</data>
+  <data key="d2">chunk-7eaa9690e60b32400760078feee0540b</data>
+</node>
+<node id="&quot;VĂN PHÒNG ĐOÀN ĐẠI BIỂU QUỐC HỘI&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Văn phòng đoàn đại biểu Quốc hội refers to the office of the provincial National Assembly delegation, which has caused management challenges."</data>
+  <data key="d2">chunk-7eaa9690e60b32400760078feee0540b</data>
+</node>
+<node id="&quot;BAN QUẢN LÝ DỰ ÁN&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Ban quản lý dự án refers to project management boards that have overlapping functions and low effectiveness."</data>
+  <data key="d2">chunk-7eaa9690e60b32400760078feee0540b</data>
+</node>
+<node id="&quot;CHỦ TRƯƠNG&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"Chủ trương refers to the guidelines or policies from the Party regarding organizational reform."</data>
+  <data key="d2">chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d3">[{"level": 0, "cluster": 0}, {"level": 1, "cluster": 7}]</data>
+</node>
+<node id="&quot;NGHỊ QUYẾT&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Nghị quyết refers to a resolution or agreement requiring implementation across various organizational levels."&lt;SEP&gt;"Nghị quyết refers to resolutions issued by the Party that guide political and administrative reforms."</data>
+  <data key="d2">chunk-4c4ae356fca013c1178e0b6f88bbbcb8&lt;SEP&gt;chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d3">[{"level": 0, "cluster": 0}, {"level": 1, "cluster": 6}]</data>
+</node>
+<node id="&quot;NGUYÊN TẮC ĐẢNG THỐNG NHẤT&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"Nguyên tắc Đảng thống nhất refers to the principle of Party unity leadership in organizational reforms and management."</data>
+  <data key="d2">chunk-7eaa9690e60b32400760078feee0540b</data>
+</node>
+<node id="&quot;TRUNG ƯƠNG&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"Trung ương refers to the central authority responsible for ensuring unified leadership and direction within the political system."&lt;SEP&gt;"Trung ương refers to the central level of governance in the political system, responsible for regulations and oversight related to organizational functions and responsibilities."&lt;SEP&gt;"Trung ương refers to the central level of the political and administrative system in Vietnam where key decisions and policies are formulated and implemented."&lt;SEP&gt;"Trung ương refers to the central levels of government and Party organizations in Vietnam, responsible for setting and implementing strategic directions and policies."&lt;SEP&gt;"Trung ương, or Central Government level, serves as a focal point for implementing overarching government reforms and policies."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e&lt;SEP&gt;chunk-41f282a5b7160575486035716a1bbd7f&lt;SEP&gt;chunk-7b3b52450b40227f193ac7983c66366a&lt;SEP&gt;chunk-ff8c1fcbba5ffe49deb537743b4301ac&lt;SEP&gt;chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 11}]</data>
+</node>
+<node id="&quot;TỪNG CẤP, TỪNG NGÀNH, TỪNG ĐỊA PHƯƠNG&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"This refers to various administrative levels, sectors, and localities, each with a role in the political and organizational framework."</data>
+  <data key="d2">chunk-ff8c1fcbba5ffe49deb537743b4301ac</data>
+</node>
+<node id="&quot;NHÂN DÂN&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"Nhân dân refers to the people, emphasizing their role in governance and the importance of their participation and ownership."</data>
+  <data key="d2">chunk-ff8c1fcbba5ffe49deb537743b4301ac</data>
+  <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 12}]</data>
+</node>
+<node id="&quot;CÁN BỘ, ĐẢNG VIÊN&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"Cán bộ, đảng viên are officials and party members whose awareness and responsibilities are enhanced through political education and reforms."</data>
+  <data key="d2">chunk-ff8c1fcbba5ffe49deb537743b4301ac</data>
+  <data key="d3">[{"level": 0, "cluster": 1}]</data>
+</node>
+<node id="&quot;CÁC ĐƠN VỊ HÀNH CHÍNH CẤP XÃ&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Các đơn vị hành chính cấp xã are administrative units at the commune level, subject to restructuring for efficiency."</data>
+  <data key="d2">chunk-ff8c1fcbba5ffe49deb537743b4301ac</data>
+</node>
+<node id="&quot;THÔN, TỔ DÂN PHỐ&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Thôn, tổ dân phố are village or urban ward organizations being consolidated to reduce quantity and improve governance."</data>
+  <data key="d2">chunk-ff8c1fcbba5ffe49deb537743b4301ac</data>
+</node>
+<node id="&quot;BỘ CHÍNH TRỊ&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Bộ Chính trị is the political bureau at the central level that provides direct leadership in building and managing the organizational structure in Vietnam."&lt;SEP&gt;"Bộ Chính trị, or the Politburo, is the executive committee of the Communist Party of Vietnam, responsible for strategic decision-making and oversight of the country's political system."&lt;SEP&gt;"Bộ Chính trị, or the Politburo, is the principal policymaking committee in Vietnam, involved in monitoring and guiding the implementation of resolutions."</data>
+  <data key="d2">chunk-4c4ae356fca013c1178e0b6f88bbbcb8&lt;SEP&gt;chunk-7b3b52450b40227f193ac7983c66366a</data>
+  <data key="d3">[{"level": 0, "cluster": 0}, {"level": 1, "cluster": 5}]</data>
+</node>
+<node id="&quot;NHÀ NƯỚC PHÁP QUYỀN XÃ HỘI CHỦ NGHĨA&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"Nhà nước pháp quyền xã hội chủ nghĩa refers to the socialist-oriented rule of law state being constructed in Vietnam, aiming at ensuring the legal framework aligns with socialist principles and governance."</data>
+  <data key="d2">chunk-7b3b52450b40227f193ac7983c66366a</data>
+  <data key="d3">[{"level": 0, "cluster": 1}]</data>
+</node>
+<node id="&quot;NGHỊ QUYẾT TRUNG ƯƠNG 6 KHÓA XII&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Nghị quyết Trung ương 6 khóa XII is a resolution from the 6th Plenum of the 12th Central Committee of the Communist Party of Vietnam, focusing on renewing the organization and management system, improving quality and efficiency."</data>
+  <data key="d2">chunk-7b3b52450b40227f193ac7983c66366a</data>
+</node>
+<node id="&quot;BAN THƯỜNG VỤ CẤP UỶ CẤP TỈNH&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Ban Thường vụ cấp uỷ cấp tỉnh is the standing committee at the provincial level that directs political and organizational activities, following central policies."</data>
+  <data key="d2">chunk-7b3b52450b40227f193ac7983c66366a</data>
+  <data key="d3">[{"level": 0, "cluster": 1}]</data>
+</node>
+<node id="&quot;KINH TẾ THỊ TRƯỜNG ĐỊNH HƯỚNG XÃ HỘI CHỦ NGHĨA&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"Kinh tế thị trường định hướng xã hội chủ nghĩa means the socialist-oriented market economy pursued by Vietnam to integrate market mechanisms with socialist policies."</data>
+  <data key="d2">chunk-7b3b52450b40227f193ac7983c66366a</data>
+  <data key="d3">[{"level": 0, "cluster": 1}]</data>
+</node>
+<node id="&quot;ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Đơn vị sự nghiệp công lập refers to public service units in Vietnam tasked with providing essential services and following government regulations for operation and management."</data>
+  <data key="d2">chunk-7b3b52450b40227f193ac7983c66366a</data>
+</node>
+<node id="&quot;CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC&quot;">
+  <data key="d0">"ROLE"</data>
+  <data key="d1">"Cán bộ, công chức, viên chức are government and public service officials responsible for executing policies and managing administrative functions in Vietnam."</data>
+  <data key="d2">chunk-7b3b52450b40227f193ac7983c66366a</data>
+  <data key="d3">[{"level": 0, "cluster": 1}]</data>
+</node>
+<node id="&quot;CHÍNH PHỦ ĐIỆN TỬ&quot;">
+  <data key="d0">"TECHNOLOGY"</data>
+  <data key="d1">"Chính phủ điện tử, or e-government, involves the use of information technology to improve the efficiency and effectiveness of government services."</data>
+  <data key="d2">chunk-41f282a5b7160575486035716a1bbd7f</data>
+</node>
+<node id="&quot;ĐÔ THỊ THÔNG MINH&quot;">
+  <data key="d0">"TECHNOLOGY"</data>
+  <data key="d1">"Đô thị thông minh, or smart city, involves the implementation of technology to enhance the infrastructure and services within urban areas."</data>
+  <data key="d2">chunk-41f282a5b7160575486035716a1bbd7f</data>
+</node>
+<node id="&quot;BAN CHỈ ĐẠO CẢI CÁCH TƯ PHÁP TRUNG ƯƠNG&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The Central Judicial Reform Steering Committee is tasked with overseeing judicial reform efforts and has been reorganized within the Central Internal Affairs Commission."</data>
+  <data key="d2">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 11}]</data>
+</node>
+<node id="&quot;BAN NỘI CHÍNH TRUNG ƯƠNG&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Ban Nội chính Trung ương is an organization in charge of internal affairs within the political system, assuming the responsibilities of the reorganized judicial reform committee."</data>
+  <data key="d2">chunk-41f282a5b7160575486035716a1bbd7f</data>
+</node>
+<node id="&quot;BAN CHỈ ĐẠO TÂY BẮC, TÂY NGUYÊN, TÂY NAM BỘ&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"These are regional steering committees focused on coordinating development efforts within specific geographical areas, which are being reorganized."</data>
+  <data key="d2">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 11}]</data>
+</node>
+<node id="&quot;ĐẢNG BỘ NGOÀI NƯỚC&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Đảng bộ Ngoài nước is the overseas branch of the political party, responsible for coordinating party activities outside the country."</data>
+  <data key="d2">chunk-41f282a5b7160575486035716a1bbd7f</data>
+</node>
+<node id="&quot;ĐẢNG BỘ BỘ NGOẠI GIAO&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Đảng bộ Bộ Ngoại giao refers to the political party's branch within the Ministry of Foreign Affairs, involved in enhancing party-building work and leadership."</data>
+  <data key="d2">chunk-41f282a5b7160575486035716a1bbd7f</data>
+</node>
+<node id="&quot;TRUNG TÂM CHĂM SÓC SỨC KHỎE CÁN BỘ&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"These centers focus on protecting and providing healthcare to government officials, with functions potentially merging with medical facilities."</data>
+  <data key="d2">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 11}]</data>
+</node>
+<node id="&quot;KHOA HỌC - CÔNG NGHỆ&quot;">
+  <data key="d0">"TECHNOLOGY"</data>
+  <data key="d1">"Khoa học - Công nghệ refers to the application and integration of science and technology to improve various administrative and operational processes."</data>
+  <data key="d2">chunk-41f282a5b7160575486035716a1bbd7f</data>
+</node>
+<node id="&quot;CÁC THẾ LỰC THÙ ĐỊCH&quot;">
+  <data key="d0">"SOCIAL SCIENCES"</data>
+  <data key="d1">"Các thế lực thù địch translates to 'hostile forces,' referring to groups or entities perceived as threats to the existing political or social order."</data>
+  <data key="d2">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 12}]</data>
+</node>
+<node id="&quot;QUỐC HỘI&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Quốc hội, known as the National Assembly of Vietnam, aims to improve its structure and function, including increasing the proportion of specialized deputies."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 3}, {"level": 1, "cluster": 9}]</data>
+</node>
+<node id="&quot;CHÍNH PHỦ&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Chính phủ is the government of Vietnam, focused on macroeconomic management, strategic planning, and improving administrative efficiency and oversight."&lt;SEP&gt;"Chính phủ, or the Government, is responsible for making policy decisions and reforming administrative procedures to enhance effectiveness and efficiency."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913&lt;SEP&gt;chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 3}, {"level": 1, "cluster": 8}]</data>
+</node>
+<node id="&quot;HỘI ĐỒNG NHÂN DÂN&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Hội đồng nhân dân is the People's Council at various levels in Vietnam, responsible for legislative functions in local governance."&lt;SEP&gt;"Hội đồng nhân dân is the people's council, involved in planning the merger of various offices for improved administrative efficiency."&lt;SEP&gt;"Hội đồng nhân dân refers to the People's Council responsible for legislative functions, where reforms are being discussed to reduce members and adjust their structure."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f&lt;SEP&gt;chunk-3d0137abee3d0cc49881d0fc1866e913&lt;SEP&gt;chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+</node>
+<node id="&quot;UỶ BAN NHÂN DÂN&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Uỷ ban nhân dân is the People's Committee involved in local governance, with efforts directed toward restructuring its organization to fit new frameworks."&lt;SEP&gt;"Uỷ ban nhân dân, or the People's Committee, serves as the executive arm of local government in Vietnam, implementing policies and decisions."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913&lt;SEP&gt;chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+</node>
+<node id="&quot;DOANH NGHIỆP NHÀ NƯỚC&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Doanh nghiệp nhà nước refers to state-owned enterprises in Vietnam, which are being reorganized for improved management and leadership under the Communist Party."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 12}]</data>
+</node>
+<node id="&quot;VĂN PHÒNG QUỐC HỘI&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Văn phòng Quốc hội is the administrative office of the National Assembly, focusing on streamlining operations to enhance effectiveness."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 3}, {"level": 1, "cluster": 9}]</data>
+</node>
+<node id="&quot;ỦY BAN CỦA QUỐC HỘI&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Ủy ban của Quốc hội refers to the various committees within the National Assembly of Vietnam, tasked with legislative functions and oversight."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+</node>
+<node id="&quot;HỘI ĐỒNG DÂN TỘC&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Hội đồng Dân tộc is a committee within the National Assembly of Vietnam that focuses on ethnic affairs and policy development."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 3}, {"level": 1, "cluster": 9}]</data>
+</node>
+<node id="&quot;TRUNG TÂM BỒI DƯỠNG CHÍNH TRỊ&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Trung tâm bồi dưỡng chính trị refers to the Political Education Center at the district level in Vietnam, responsible for political education and training."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+</node>
+<node id="&quot;UỶ VIÊN THƯỜNG TRỰC&quot;">
+  <data key="d0">"ROLE"</data>
+  <data key="d1">"Uỷ viên thường trực refers to standing members of various committees or councils in Vietnam, focusing on consistent participation and oversight."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 3}, {"level": 1, "cluster": 9}]</data>
+</node>
+<node id="&quot;TRƯỞNG BAN TUYÊN GIÁO&quot;">
+  <data key="d0">"ROLE"</data>
+  <data key="d1">"Trưởng ban tuyên giáo refers to the head of the propaganda department, responsible for political education and information dissemination."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+</node>
+<node id="&quot;BỘ NGÀNH&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Bộ ngành refers to various ministries and departments within the government structure that are being reformed to reduce intermediaries and improve operational efficiency."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d3">[{"level": 0, "cluster": 3}, {"level": 1, "cluster": 8}]</data>
+</node>
+<node id="&quot;QUÂN UỶ TRUNG ƯƠNG&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Quân uỷ Trung ương is a central military commission responsible for building and modernizing the armed forces with a focus on revolution, regularity, and excellence."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 11}]</data>
+</node>
+<node id="&quot;ĐẢNG UỶ CÔNG AN TRUNG ƯƠNG&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Đảng uỷ Công an Trung ương is the central police party committee involved in reorganizing the police force according to political and military missions."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 11}]</data>
+</node>
+<node id="&quot;KIỂM TOÁN NHÀ NƯỚC&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Kiểm toán Nhà nước, or the State Audit Office, is involved in revising regulations to eliminate overlaps in tasks with auditing and inspection agencies."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;KHO BẠC NHÀ NƯỚC&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Kho bạc Nhà nước, or the State Treasury, is undergoing organizational restructuring to streamline its operations across multiple regions."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;BẢO HIỂM XÃ HỘI&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Bảo hiểm xã hội, or Social Insurance, is part of government services being reorganized to improve efficiency and service delivery."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;VIỆN KIỂM SÁT NHÂN DÂN&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Viện kiểm sát nhân dân, or the People's Procuracy, involves the judiciary in reforms aligning with judicial reform efforts."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;TOÀ ÁN NHÂN DÂN&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Toà án nhân dân, or People's Court, is undergoing structural changes to streamline operations and improve judicial processes."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;GIAO THÔNG - XÂY DỰNG&quot;">
+  <data key="d0">"INDUSTRY"</data>
+  <data key="d1">"Giao thông - Xây dựng, or the Transportation and Construction sector, is under review for overlapping functions to streamline organization."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;TÀI CHÍNH - KẾ HOẠCH ĐẦU TƯ&quot;">
+  <data key="d0">"INDUSTRY"</data>
+  <data key="d1">"Tài chính - Kế hoạch đầu tư, or Finance and Investment Planning sector, is being reorganized to optimize its functional structure."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;DÂN TỘC - TÔN GIÁO&quot;">
+  <data key="d0">"INDUSTRY"</data>
+  <data key="d1">"Dân tộc - Tôn giáo refers to Ethnic and Religious affairs, sectors being reviewed for structural overhauls to improve governance."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d3">[{"level": 0, "cluster": 3}, {"level": 1, "cluster": 8}]</data>
+</node>
+<node id="&quot;CHÍNH QUYỀN ĐỊA PHƯƠNG&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Chính quyền địa phương refers to local government authorities involved in the implementation of administrative reforms to increase efficiency and accountability."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d3">[{"level": 0, "cluster": 3}, {"level": 1, "cluster": 10}]</data>
+</node>
+<node id="&quot;LUẬT TỔ CHỨC CHÍNH QUYỀN ĐỊA PHƯƠNG&quot;">
+  <data key="d0">"PRODUCT"</data>
+  <data key="d1">"Luật Tổ chức chính quyền địa phương, or the Law on the Organization of Local Government, specifies the functions, duties, and rights of local government bodies."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d3">[{"level": 0, "cluster": 3}, {"level": 1, "cluster": 10}]</data>
+</node>
+<node id="&quot;SỞ NGÀNH&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Sở Ngành refers to the various departments and sectors within local government that are subject to organizational restructuring efforts."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d3">[{"level": 0, "cluster": 3}, {"level": 1, "cluster": 10}]</data>
+</node>
+<node id="&quot;ĐẢNG ĐOÀN QUỐC HỘI&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Đảng đoàn Quốc hội is responsible for leading and directing functional agencies to institutionalize the contents of resolutions, focusing particularly on urgent matters."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+</node>
+<node id="&quot;BAN CÁN SỰ ĐẢNG CHÍNH PHỦ&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Ban cán sự đảng Chính phủ is tasked with leading and directing agencies to rapidly institutionalize and implement the contents of resolutions."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+</node>
+<node id="&quot;ỦY BAN NHÂN DÂN TỈNH&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The 'Ủy ban nhân dân tỉnh' refers to the provincial people's committee that may be amalgamated to optimize administrative functions."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+</node>
+<node id="&quot;CHÍNH QUYỀN CẤP XÃ&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Chính quyền cấp xã refers to the local government at the commune level, which is subject to structural and functional efficiencies."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d3">[{"level": 0, "cluster": 2}]</data>
+</node>
+<node id="&quot;TỈNH ỦY, THÀNH ỦY&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Tỉnh ủy and thành ủy are the provincial and city party committees responsible for learning resolutions and developing plans for implementation."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+</node>
+<node id="&quot;CHỦ TỊCH ỦY BAN MẶT TRẬN TỔ QUỐC&quot;">
+  <data key="d0">"ROLE"</data>
+  <data key="d1">"The role involves overseeing the coordination of political-social organizations and possibly holding dual positions for efficiency."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+</node>
+<node id="&quot;BAN TỔ CHỨC TRUNG&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Ban Tổ chức Trung is responsible for the organization of mid-level administrative structures that support Mặt trận Tổ quốc and other entities."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+</node>
+<node id="&quot;CÔNG ĐOÀN&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Công đoàn refers to labor unions focusing on organizing and managing resources effectively under new conditions."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+</node>
+<node id="&quot;HỘI QUẦN CHÚNG&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Hội quần chúng involves community-based organizations that operate on principles of voluntariness, autonomy, and financial independence."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d3">[{"level": 0, "cluster": 2}]</data>
+</node>
+<node id="&quot;MÔ HÌNH TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG&quot;">
+  <data key="d0">"TECHNOLOGY"</data>
+  <data key="d1">"A public administrative service center model aimed at enhancing governmental service delivery through integrated operations."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d3">[{"level": 0, "cluster": 2}]</data>
+</node>
+<node id="&quot;VĂN PHÒNG ĐOÀN ĐẠI BIỂU QUỐC HỘI VÀ VĂN PHÒNG UỶ BAN NHÂN DÂN CẤP TỈNH&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Combined offices of the provincial National Assembly delegation and the People's Committee intended to streamline advisory and administrative processes."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+</node>
+<node id="&quot;THÍ ĐIỂM TRƯỞNG BAN DÂN VẬN&quot;">
+  <data key="d0">"ROLE"</data>
+  <data key="d1">"The role involves piloting the dual function of heads of mass mobilization concurrently serving as chairpersons of the Mặt trận Tổ quốc at the provincial and district levels."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+</node>
+<node id="&quot;CÁC TỈNH UỶ, THÀNH UỶ, CÁC BAN ĐẢNG, ĐẢNG ĐOÀN, BAN CÁN SỰ ĐẢNG, ĐẢNG UỶ TRỰC THUỘC TRUNG ƯƠNG&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"These are various levels and bodies of the Communist Party of Vietnam involved in implementing the Nghị quyết."</data>
+  <data key="d2">chunk-4c4ae356fca013c1178e0b6f88bbbcb8</data>
+  <data key="d3">[{"level": 0, "cluster": 0}, {"level": 1, "cluster": 6}]</data>
+</node>
+<node id="&quot;BAN TỔ CHỨC TRUNG ƯƠNG&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Ban Tổ chức Trung ương is a central organization responsible for coordinating and overseeing the implementation of resolutions."</data>
+  <data key="d2">chunk-4c4ae356fca013c1178e0b6f88bbbcb8</data>
+  <data key="d3">[{"level": 0, "cluster": 0}, {"level": 1, "cluster": 5}]</data>
+</node>
+<node id="&quot;BAN BÍ THƯ&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Ban Bí thư is the Secretariat of the Communist Party of Vietnam, responsible for the daily operations and coordination of activities."</data>
+  <data key="d2">chunk-4c4ae356fca013c1178e0b6f88bbbcb8</data>
+  <data key="d3">[{"level": 0, "cluster": 0}, {"level": 1, "cluster": 5}]</data>
+</node>
+<node id="&quot;NGUYỄN PHÚ TRỌNG&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"Nguyễn Phú Trọng is the General Secretary of the Communist Party of Vietnam, leading the party's central committee."</data>
+  <data key="d2">chunk-4c4ae356fca013c1178e0b6f88bbbcb8</data>
+  <data key="d3">[{"level": 0, "cluster": 0}, {"level": 1, "cluster": 6}]</data>
+</node>
+<node id="&quot;UỶ BAN CỦA QUỐC HỘI&quot;">
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d1">"QUỐC HỘI oversees UỶ BAN CỦA QUỐC HỘI in performing legislative functions."</data>
+  <data key="d0">"UNKNOWN"</data>
+  <data key="d3">[{"level": 0, "cluster": 3}, {"level": 1, "cluster": 9}]</data>
+</node>
+<edge source="&quot;BAN CHẤP HÀNH TRUNG ƯƠNG&quot;" target="&quot;ĐẢNG CỘNG SẢN VIỆT NAM&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"BAN CHẤP HÀNH TRUNG ƯƠNG is a key part of ĐẢNG CỘNG SẢN VIỆT NAM, responsible for implementing resolutions and directions."</data>
+  <data key="d6">chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;BAN CHẤP HÀNH TRUNG ƯƠNG&quot;" target="&quot;HÀ NỘI&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"The Central Executive Committee, guiding political organizations in Vietnam, likely operates from Hà Nội, the political hub."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG CỘNG SẢN VIỆT NAM&quot;" target="&quot;NHÀ NƯỚC&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"ĐẢNG CỘNG SẢN VIỆT NAM provides leadership while NHÀ NƯỚC handles administration and management, as per the party-state structure."</data>
+  <data key="d6">chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG CỘNG SẢN VIỆT NAM&quot;" target="&quot;CHỦ TRƯƠNG&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"The Party's guidelines influence reorganizational and reform efforts, highlighting leadership principles."</data>
+  <data key="d6">chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG CỘNG SẢN VIỆT NAM&quot;" target="&quot;HÀ NỘI&quot;">
+  <data key="d4">8.5</data>
+  <data key="d5">"As the ruling political party, Đảng Cộng sản Việt Nam conducts significant political activities in the capital, Hà Nội."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;HÀ NỘI&quot;" target="&quot;HỘI NGHỊ LẦN THỨ SÁU BAN CHẤP HÀNH TRUNG ƯƠNG KHOÁ XII&quot;">
+  <data key="d4">16.0</data>
+  <data key="d5">"Hội Nghị Lần Thứ Sáu Ban Chấp Hành Trung Ương Khoá XII is likely held in Hà Nội, where significant political events typically occur."&lt;SEP&gt;"The conference was held in Hà Nội, indicating its significance as a central location for political activities."</data>
+  <data key="d6">&lt;SEP&gt;chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;HÀ NỘI&quot;" target="&quot;NHÀ NƯỚC&quot;">
+  <data key="d4">7.5</data>
+  <data key="d5">"The state government, involved in organizational efficiency, conducts major activities in Hà Nội, Vietnam's capital."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;HÀ NỘI&quot;" target="&quot;HỆ THỐNG CHÍNH TRỊ&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"Vietnam's political system, comprising various organizations, has central operations in Hà Nội."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;HÀ NỘI&quot;" target="&quot;BỘ CHÍNH TRỊ&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"The Politburo, a key policymaking committee, conducts operations in Hà Nội, the political center of Vietnam."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;HÀ NỘI&quot;" target="&quot;QUỐC HỘI&quot;">
+  <data key="d4">8.5</data>
+  <data key="d5">"The National Assembly of Vietnam, tasked with legislative duties, operates centrally within Hà Nội."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;HÀ NỘI&quot;" target="&quot;CHÍNH PHỦ&quot;">
+  <data key="d4">8.5</data>
+  <data key="d5">"The Government of Vietnam, responsible for policy decisions, operates primarily from Hà Nội."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;HÀ NỘI&quot;" target="&quot;NGUYỄN PHÚ TRỌNG&quot;">
+  <data key="d4">9.5</data>
+  <data key="d5">"Nguyễn Phú Trọng, as the General Secretary, leads many activities in Hà Nội, the political capital."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;MẶT TRẬN TỔ QUỐC&quot;" target="&quot;HIẾN PHÁP&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"MẶT TRẬN TỔ QUỐC operates under the framework and principles outlined in the HIẾN PHÁP."</data>
+  <data key="d6">chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;MẶT TRẬN TỔ QUỐC&quot;" target="&quot;ĐOÀN THỂ CHÍNH TRỊ - XÃ HỘI&quot;">
+  <data key="d4">14.0</data>
+  <data key="d5">"Both entities are involved in political and social activities and face challenges like overlapping functions and slow innovation."&lt;SEP&gt;"They collaborate to enhance organizational structures and improve social monitoring and feedback."</data>
+  <data key="d6">chunk-c5f5131c32d943572fd4e28eafa16c7f&lt;SEP&gt;chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;MẶT TRẬN TỔ QUỐC&quot;" target="&quot;CƠ CHẾ PHÂN BỔ NGÂN SÁCH NHÀ NƯỚC&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"The funding mechanism for the Fatherland Front is described as inadequate, affecting its operations."</data>
+  <data key="d6">chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;MẶT TRẬN TỔ QUỐC&quot;" target="&quot;NHÀ NƯỚC&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"NHÀ NƯỚC aims to enhance the effectiveness and quality of activities by MẶT TRẬN TỔ QUỐC."</data>
+  <data key="d6">chunk-ff8c1fcbba5ffe49deb537743b4301ac</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;MẶT TRẬN TỔ QUỐC&quot;" target="&quot;ĐẢNG&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"MẶT TRẬN TỔ QUỐC engages with ĐẢNG in activities with overlapping functions and roles."</data>
+  <data key="d6">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;MẶT TRẬN TỔ QUỐC&quot;" target="&quot;HỘI QUẦN CHÚNG&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"The coordination between popular associations and the National Front enhances social integration and support."</data>
+  <data key="d6">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;NHÀ NƯỚC&quot;" target="&quot;ĐẢNG&quot;">
+  <data key="d4">25.0</data>
+  <data key="d5">"The Party and the State are both emphasized for their leadership and management roles, guiding reforms and restructuring efforts."&lt;SEP&gt;"The ĐẢNG leads and organizes management in conjunction with NHÀ NƯỚC, maintaining principles and discipline."&lt;SEP&gt;"ĐẢNG and NHÀ NƯỚC have intertwined functions and responsibilities."</data>
+  <data key="d6">chunk-8d1f3e818cf56b412d05f0d952399e9e&lt;SEP&gt;chunk-ff8c1fcbba5ffe49deb537743b4301ac&lt;SEP&gt;chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;NHÀ NƯỚC&quot;" target="&quot;TRUNG ƯƠNG&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"NHÀ NƯỚC ensures the centralized and unified leadership of the TRUNG ƯƠNG."</data>
+  <data key="d6">chunk-ff8c1fcbba5ffe49deb537743b4301ac</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;NHÀ NƯỚC&quot;" target="&quot;HỆ THỐNG CHÍNH TRỊ&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"NHÀ NƯỚC enforces compliance with laws to ensure effective functioning of the HỆ THỐNG CHÍNH TRỊ."</data>
+  <data key="d6">chunk-ff8c1fcbba5ffe49deb537743b4301ac</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;HIẾN PHÁP&quot;" target="&quot;CƯƠNG LĨNH&quot;">
+  <data key="d4">16.0</data>
+  <data key="d5">"Both play a foundational role in directing political and governmental operations and changes."&lt;SEP&gt;"HIẾN PHÁP and CƯƠNG LĨNH provide the constitutional and ideological basis for political organization and activities."</data>
+  <data key="d6">chunk-7eaa9690e60b32400760078feee0540b&lt;SEP&gt;chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;CHÍNH QUYỀN ĐÔ THỊ&quot;" target="&quot;CHÍNH QUYỀN NÔNG THÔN&quot;">
+  <data key="d4">5.0</data>
+  <data key="d5">"Both entities are mentioned in the context of unclear distinctions in local government structure."</data>
+  <data key="d6">chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;CHÍNH QUYỀN ĐÔ THỊ&quot;" target="&quot;CHÍNH QUYỀN HẢI ĐẢO&quot;">
+  <data key="d4">5.0</data>
+  <data key="d5">"Both entities are mentioned as part of the unclear governance structure that impacts administrative organization."</data>
+  <data key="d6">chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;CHÍNH QUYỀN ĐÔ THỊ&quot;" target="&quot;HỆ THỐNG CHÍNH TRỊ&quot;">
+  <data key="d4">6.0</data>
+  <data key="d5">"The urban government is part of the broader political system under discussion for reforms."</data>
+  <data key="d6">chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG&quot;" target="&quot;NGHỊ QUYẾT&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"The Party's resolutions play a crucial role in guiding organizational changes and reforms."</data>
+  <data key="d6">chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG&quot;" target="&quot;ĐỔI MỚI&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"The Party is emphasized as a key driver of innovation and reform, particularly in political structure changes."</data>
+  <data key="d6">chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG&quot;" target="&quot;HỆ THỐNG CHÍNH TRỊ&quot;">
+  <data key="d4">18.0</data>
+  <data key="d5">"The ĐẢNG is responsible for the leadership of the restructuring and management of the HỆ THỐNG CHÍNH TRỊ."&lt;SEP&gt;"ĐẢNG lãnh đạo việc xây dựng và quản lý tổ chức bộ máy của toàn hệ thống chính trị."</data>
+  <data key="d6">chunk-7b3b52450b40227f193ac7983c66366a&lt;SEP&gt;chunk-ff8c1fcbba5ffe49deb537743b4301ac</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG&quot;" target="&quot;NHÂN DÂN&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"The ĐẢNG promotes unity and consensus with NHÂN DÂN."</data>
+  <data key="d6">chunk-ff8c1fcbba5ffe49deb537743b4301ac</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG&quot;" target="&quot;TRUNG ƯƠNG&quot;">
+  <data key="d4">16.0</data>
+  <data key="d5">"TRUNG ƯƠNG defines the functions, tasks, powers, responsibilities, and work relationships within the Party organization."&lt;SEP&gt;"TRUNG ƯƠNG works on building ĐẢNG's effectiveness and operational efficiency."</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f&lt;SEP&gt;chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG&quot;" target="&quot;CÁC THẾ LỰC THÙ ĐỊCH&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"The Party is actively working to prevent disruptive activities by hostile forces and negative elements."</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG&quot;" target="&quot;DOANH NGHIỆP NHÀ NƯỚC&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"ĐẢNG enhances its leadership within DOANH NGHIỆP NHÀ NƯỚC to improve effectiveness."</data>
+  <data key="d6">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;HỆ THỐNG CHÍNH TRỊ&quot;" target="&quot;CÁN BỘ, ĐẢNG VIÊN&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"CÁN BỘ, ĐẢNG VIÊN are educated to understand changes in the HỆ THỐNG CHÍNH TRỊ."</data>
+  <data key="d6">chunk-ff8c1fcbba5ffe49deb537743b4301ac</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;HỆ THỐNG CHÍNH TRỊ&quot;" target="&quot;BỘ CHÍNH TRỊ&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"BỘ CHÍNH TRỊ trực tiếp lãnh đạo hoạt động của hệ thống chính trị ở Trung ương và định hướng chính sách."</data>
+  <data key="d6">chunk-7b3b52450b40227f193ac7983c66366a</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;HỆ THỐNG CHÍNH TRỊ&quot;" target="&quot;NHÀ NƯỚC PHÁP QUYỀN XÃ HỘI CHỦ NGHĨA&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"Nhà nước pháp quyền xã hội chủ nghĩa là một phần của hệ thống chính trị được xây dựng và hoàn thiện trong giai đoạn mới."</data>
+  <data key="d6">chunk-7b3b52450b40227f193ac7983c66366a</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;HỆ THỐNG CHÍNH TRỊ&quot;" target="&quot;BAN THƯỜNG VỤ CẤP UỶ CẤP TỈNH&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"Ban Thường vụ lãnh đạo các hoạt động của hệ thống chính trị ở cấp địa phương."</data>
+  <data key="d6">chunk-7b3b52450b40227f193ac7983c66366a</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;HỆ THỐNG CHÍNH TRỊ&quot;" target="&quot;CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"Cán bộ, công chức, viên chức là đối tượng quản lý và bổ nhiệm trong hệ thống chính trị."</data>
+  <data key="d6">chunk-7b3b52450b40227f193ac7983c66366a</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐOÀN THỂ CHÍNH TRỊ - XÃ HỘI&quot;" target="&quot;CHÍNH QUYỀN CẤP XÃ&quot;">
+  <data key="d4">6.0</data>
+  <data key="d5">"Local government and political-social groups aim to coordinate efforts to improve governance and accountability."</data>
+  <data key="d6">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;NGHỊ QUYẾT&quot;" target="&quot;CÁC TỈNH UỶ, THÀNH UỶ, CÁC BAN ĐẢNG, ĐẢNG ĐOÀN, BAN CÁN SỰ ĐẢNG, ĐẢNG UỶ TRỰC THUỘC TRUNG ƯƠNG&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"These entities are responsible for organizing learning and specific planning to implement the Nghị quyết at their respective levels."</data>
+  <data key="d6">chunk-4c4ae356fca013c1178e0b6f88bbbcb8</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;NGHỊ QUYẾT&quot;" target="&quot;BAN TỔ CHỨC TRUNG ƯƠNG&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"Ban Tổ chức Trung ương is involved in coordinating efforts to track, evaluate, and propose summaries regarding the implementation of the Nghị quyết."</data>
+  <data key="d6">chunk-4c4ae356fca013c1178e0b6f88bbbcb8</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;NGHỊ QUYẾT&quot;" target="&quot;NGUYỄN PHÚ TRỌNG&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"Nguyễn Phú Trọng, as the general secretary, is signatory on behalf of the Central Committee that endorses the implementation of the Nghị quyết."</data>
+  <data key="d6">chunk-4c4ae356fca013c1178e0b6f88bbbcb8</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;TRUNG ƯƠNG&quot;" target="&quot;BAN CHỈ ĐẠO CẢI CÁCH TƯ PHÁP TRUNG ƯƠNG&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"The office of BAN CHỈ ĐẠO CẢI CÁCH TƯ PHÁP TRUNG ƯƠNG is being transferred to BAN NỘI CHÍNH TRUNG ƯƠNG by TRUNG ƯƠNG."</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;TRUNG ƯƠNG&quot;" target="&quot;TRUNG TÂM CHĂM SÓC SỨC KHỎE CÁN BỘ&quot;">
+  <data key="d4">6.0</data>
+  <data key="d5">"The restructuring and allocation of resources and staff for TRUNG TÂM CHĂM SÓC SỨC KHỎE CÁN BỘ is led by TRUNG ƯƠNG to improve efficiency."</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;TRUNG ƯƠNG&quot;" target="&quot;BAN CHỈ ĐẠO TÂY BẮC, TÂY NGUYÊN, TÂY NAM BỘ&quot;">
+  <data key="d4">5.0</data>
+  <data key="d5">"TRUNG ƯƠNG ends the activities of BAN CHỈ ĐẠO TÂY BẮC, TÂY NGUYÊN, TÂY NAM BỘ as part of organizational restructuring."</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;TRUNG ƯƠNG&quot;" target="&quot;ĐẢNG UỶ CÔNG AN TRUNG ƯƠNG&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"The Đảng uỷ Công an Trung ương operates under the broad framework set by Trung ương for national security."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;CÁC ĐƠN VỊ HÀNH CHÍNH CẤP XÃ&quot;" target="&quot;THÔN, TỔ DÂN PHỐ&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"There is a restructuring process to reduce and organize CÁC ĐƠN VỊ HÀNH CHÍNH CẤP XÃ along with THÔN, TỔ DÂN PHỐ."</data>
+  <data key="d6">chunk-ff8c1fcbba5ffe49deb537743b4301ac</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;BỘ CHÍNH TRỊ&quot;" target="&quot;BAN TỔ CHỨC TRUNG ƯƠNG&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"Ban Tổ chức Trung ương assists Bộ Chính trị in overseeing and implementing the Nghị quyết."</data>
+  <data key="d6">chunk-4c4ae356fca013c1178e0b6f88bbbcb8</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;NHÀ NƯỚC PHÁP QUYỀN XÃ HỘI CHỦ NGHĨA&quot;" target="&quot;KINH TẾ THỊ TRƯỜNG ĐỊNH HƯỚNG XÃ HỘI CHỦ NGHĨA&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"Phát triển kinh tế thị trường định hướng xã hội chủ nghĩa là một mục tiêu trong hoạt động của nhà nước pháp quyền xã hội chủ nghĩa."</data>
+  <data key="d6">chunk-7b3b52450b40227f193ac7983c66366a</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;NGHỊ QUYẾT TRUNG ƯƠNG 6 KHÓA XII&quot;" target="&quot;ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"Nghị quyết này hướng dẫn việc đổi mới tổ chức và quản lý các đơn vị sự nghiệp công lập."</data>
+  <data key="d6">chunk-7b3b52450b40227f193ac7983c66366a</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;CHÍNH PHỦ ĐIỆN TỬ&quot;" target="&quot;KHOA HỌC - CÔNG NGHỆ&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"The development of the electronic government (CHÍNH PHỦ ĐIỆN TỬ) relies heavily on the application of science and technology, especially information technology."</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;CHÍNH PHỦ ĐIỆN TỬ&quot;" target="&quot;ĐÔ THỊ THÔNG MINH&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"Building smart cities (ĐÔ THỊ THÔNG MINH) is part of the initiative to establish an electronic government (CHÍNH PHỦ ĐIỆN TỬ)."</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG BỘ NGOÀI NƯỚC&quot;" target="&quot;ĐẢNG BỘ BỘ NGOẠI GIAO&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"ĐẢNG BỘ NGOÀI NƯỚC and ĐẢNG BỘ BỘ NGOẠI GIAO are both being reorganized to ensure compliance with general regulations and to enhance the Party's work abroad."</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;QUỐC HỘI&quot;" target="&quot;CHÍNH PHỦ&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"QUỐC HỘI and CHÍNH PHỦ coordinate on legislative and executive functions."</data>
+  <data key="d6">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;QUỐC HỘI&quot;" target="&quot;UỶ BAN CỦA QUỐC HỘI&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"QUỐC HỘI oversees UỶ BAN CỦA QUỐC HỘI in performing legislative functions."</data>
+  <data key="d6">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;QUỐC HỘI&quot;" target="&quot;VĂN PHÒNG QUỐC HỘI&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"VĂN PHÒNG QUỐC HỘI is part of QUỐC HỘI and is involved in its structural reorganization for efficiency."</data>
+  <data key="d6">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;QUỐC HỘI&quot;" target="&quot;HỘI ĐỒNG DÂN TỘC&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"HỘI ĐỒNG DÂN TỘC operates under QUỐC HỘI to manage ethnic council affairs within legislative processes."</data>
+  <data key="d6">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;QUỐC HỘI&quot;" target="&quot;UỶ VIÊN THƯỜNG TRỰC&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"UỶ VIÊN THƯỜNG TRỰC serves as a permanent member contributing to QUỐC HỘI's legislative activities."</data>
+  <data key="d6">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;CHÍNH PHỦ&quot;" target="&quot;BỘ NGÀNH&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"There is a strong relationship of delegation and authority between Chính phủ and Bộ ngành to streamline operations and increase efficiency."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;CHÍNH PHỦ&quot;" target="&quot;CHÍNH QUYỀN ĐỊA PHƯƠNG&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"Chính phủ works with Chính quyền địa phương to enhance administrative reform and improve governance efficiency."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;HỘI ĐỒNG NHÂN DÂN&quot;" target="&quot;UỶ BAN NHÂN DÂN&quot;">
+  <data key="d4">15.0</data>
+  <data key="d5">"Both Hội đồng nhân dân and Uỷ ban nhân dân are organized at the provincial and district level for streamlined governance."&lt;SEP&gt;"HỘI ĐỒNG NHÂN DÂN and UỶ BAN NHÂN DÂN work together at local government levels."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913&lt;SEP&gt;chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;HỘI ĐỒNG NHÂN DÂN&quot;" target="&quot;VĂN PHÒNG ĐOÀN ĐẠI BIỂU QUỐC HỘI VÀ VĂN PHÒNG UỶ BAN NHÂN DÂN CẤP TỈNH&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"There's an initiative to integrate their offices for improved efficiency and coordination."</data>
+  <data key="d6">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;TRUNG TÂM BỒI DƯỠNG CHÍNH TRỊ&quot;" target="&quot;TRƯỞNG BAN TUYÊN GIÁO&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"TRƯỞNG BAN TUYÊN GIÁO is the director of TRUNG TÂM BỒI DƯỠNG CHÍNH TRỊ at local levels."</data>
+  <data key="d6">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;BỘ NGÀNH&quot;" target="&quot;DÂN TỘC - TÔN GIÁO&quot;">
+  <data key="d4">5.0</data>
+  <data key="d5">"These fields are part of the broader review for multi-sector management."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;QUÂN UỶ TRUNG ƯƠNG&quot;" target="&quot;ĐẢNG UỶ CÔNG AN TRUNG ƯƠNG&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"Both entities are working to strengthen and modernize military and police forces under the direct leadership of the ruling party."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;KIỂM TOÁN NHÀ NƯỚC&quot;" target="&quot;VIỆN KIỂM SÁT NHÂN DÂN&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"There is an effort to clearly define functions and prevent overlapping in duties between Kiểm toán Nhà nước and Viện kiểm sát nhân dân."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;GIAO THÔNG - XÂY DỰNG&quot;" target="&quot;TÀI CHÍNH - KẾ HOẠCH ĐẦU TƯ&quot;">
+  <data key="d4">6.0</data>
+  <data key="d5">"Both sectors are being reviewed for overlapping functions to streamline the organizational structure."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;CHÍNH QUYỀN ĐỊA PHƯƠNG&quot;" target="&quot;SỞ NGÀNH&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"Sở ngành is reorganized by Chính quyền địa phương to simplify structure and improve operational efficiency."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;CHÍNH QUYỀN ĐỊA PHƯƠNG&quot;" target="&quot;LUẬT TỔ CHỨC CHÍNH QUYỀN ĐỊA PHƯƠNG&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"The Luật Tổ chức chính quyền địa phương is being revised to define the responsibilities and authorities of Chính quyền địa phương more clearly."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG ĐOÀN QUỐC HỘI&quot;" target="&quot;BAN CÁN SỰ ĐẢNG CHÍNH PHỦ&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"They lead and direct efforts to institutionalize and action the resolutions effectively."</data>
+  <data key="d6">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;CHÍNH QUYỀN CẤP XÃ&quot;" target="&quot;MÔ HÌNH TRUNG TÂM PHỤC VỤ HÀNH CHÍNH CÔNG&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"The implementation model for administrative service centers aims to enhance the effectiveness of local government operations."</data>
+  <data key="d6">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;TỈNH ỦY, THÀNH ỦY&quot;" target="&quot;CÔNG ĐOÀN&quot;">
+  <data key="d4">6.0</data>
+  <data key="d5">"The union activities are reviewed and adjusted in accordance with the provincial and city committees' guidelines to ensure compliance and effectiveness."</data>
+  <data key="d6">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;CHỦ TỊCH ỦY BAN MẶT TRẬN TỔ QUỐC&quot;" target="&quot;THÍ ĐIỂM TRƯỞNG BAN DÂN VẬN&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"The pilot program aims to have the same person hold the positions of head of mass mobilization and chairman of the National Front Committee in certain regions to streamline efforts."</data>
+  <data key="d6">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;BAN TỔ CHỨC TRUNG ƯƠNG&quot;" target="&quot;BAN BÍ THƯ&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"Ban Tổ chức Trung ương collaborates with Ban Bí thư for regular monitoring and urging the implementation of the Nghị quyết."</data>
+  <data key="d6">chunk-4c4ae356fca013c1178e0b6f88bbbcb8</data>
+  <data key="d7">1</data>
+</edge>
+</graph></graphml>

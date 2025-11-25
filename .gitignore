@@ -197,3 +197,5 @@ pyrightconfig.json
 data/
 
 key_gemini.json
+
+config.yaml
