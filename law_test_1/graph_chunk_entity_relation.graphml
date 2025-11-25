@@ -1,0 +1,1122 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d7" for="edge" attr.name="order" attr.type="long"/>
+<key id="d6" for="edge" attr.name="source_id" attr.type="string"/>
+<key id="d5" for="edge" attr.name="description" attr.type="string"/>
+<key id="d4" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d3" for="node" attr.name="clusters" attr.type="string"/>
+<key id="d2" for="node" attr.name="source_id" attr.type="string"/>
+<key id="d1" for="node" attr.name="description" attr.type="string"/>
+<key id="d0" for="node" attr.name="entity_type" attr.type="string"/>
+<graph edgedefault="undirected"><node id="&quot;ĐẢNG CỘNG SẢN VIỆT NAM&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The Communist Party of Vietnam is the ruling political party in Vietnam, leading and directing the political system and state governance; it mobilizes the political apparatus and sets strategic policy directions, with organizational structures such as the Central Committee and its executive bodies."&lt;SEP&gt;"The Communist Party of Vietnam, the ruling political party in Vietnam, leads and directs the political system and state governance, organizing the political apparatus and setting strategic policy directions, including structures such as the Central Committee and its executive bodies."&lt;SEP&gt;"The Communist Party of Vietnam, the ruling political party in Vietnam, which leads and directs the political system and state governance, organizing the political apparatus and setting strategic policy directions, including structures such as the Central Committee and its executive bodies."</data>
+  <data key="d2">&lt;SEP&gt;chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d3">[{"level": 0, "cluster": 1}, {"level": 1, "cluster": 8}]</data>
+</node>
+<node id="&quot;BAN CHẤP HÀNH TRUNG ƯƠNG&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The Central Committee's Executive, the top leadership body of the Communist Party between plenary sessions, responsible for implementing party decisions, guiding organizational reform, and managing party and state affairs."</data>
+  <data key="d2">chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d3">[{"level": 0, "cluster": 1}, {"level": 1, "cluster": 8}]</data>
+</node>
+<node id="&quot;HÀ NỘI&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"Hanoi, the capital city of Vietnam, serves as the central location for political administration and governance; it is cited as the place of the document's date and the primary seat of national government and political activity."&lt;SEP&gt;"Hà Nội (Hanoi), the capital city of Vietnam, cited as the place of the document's date and a central location for political administration and governance in the text."</data>
+  <data key="d2">&lt;SEP&gt;chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d3">[{"level": 0, "cluster": 1}, {"level": 1, "cluster": 7}]</data>
+</node>
+<node id="&quot;HỘI NGHỊ LẦN THỨ SÁU BAN CHẤP HÀNH TRUNG ƯƠNG KHÓA XII&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The Sixth Plenum of the Twelfth Central Committee of the Communist Party of Vietnam, a high-level meeting addressing organizational and governance issues and reforms as described in the document."</data>
+  <data key="d2">&lt;SEP&gt;chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d3">[{"level": 0, "cluster": 1}, {"level": 1, "cluster": 7}]</data>
+</node>
+<node id="&quot;MẶT TRẬN TỔ QUỐC&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Mặt trận Tổ quốc, the Fatherland Front, is a mass political-social organization representing broad social groups and serving under the leadership of the Party and state to strengthen unity and support for reform and governance efforts."&lt;SEP&gt;"Mặt trận Tổ quốc, the Vietnamese Fatherland Front, an umbrella organization integrating mass organizations within the political system.&lt;SEP&gt;"The Vietnamese Fatherland Front (Mặt trận Tổ quốc) is a mass umbrella organization coordinating socio-political groups and representing citizens within the political system; it liaises with government bodies, the Communist Party, and various socio-political organizations to shape policy and mobilize support."</data>
+  <data key="d2">chunk-ff8c1fcbba5ffe49deb537743b4301ac&lt;SEP&gt;chunk-7eaa9690e60b32400760078feee0540b&lt;SEP&gt;chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d3">[{"level": 0, "cluster": 6}, {"level": 1, "cluster": 12}]</data>
+</node>
+<node id="&quot;VĂN PHÒNG ĐOÀN ĐẠI BIỂU QUỐC HỘI CẤP TỈNH&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Office of the Provincial Delegation of the National Assembly, a provincial-level administrative body associated with the National Assembly delegation.&lt;SEP&gt;"Provincial Office of National Assembly Delegates, an office established to support the provincial delegation to the National Assembly; the text notes that its establishment has caused some personnel-management and governance challenges."</data>
+  <data key="d2">chunk-7eaa9690e60b32400760078feee0540b&lt;SEP&gt;chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d3">[{"level": 0, "cluster": 5}, {"level": 1, "cluster": 9}]</data>
+</node>
+<node id="&quot;QUỐC HỘI&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The National Assembly is the legislative body of the state, drafting and enacting laws, overseeing government activities, and coordinating with other organs within the political system."&lt;SEP&gt;"The National Assembly of Vietnam, the country’s legislative body.</data>
+  <data key="d2">&lt;SEP&gt;chunk-7eaa9690e60b32400760078feee0540b&lt;SEP&gt;chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d3">[{"level": 0, "cluster": 5}, {"level": 1, "cluster": 9}]</data>
+</node>
+<node id="&quot;CÔNG NGHỆ THÔNG TIN&quot;">
+  <data key="d0">"TECHNOLOGY"</data>
+  <data key="d1">"Công nghệ thông tin (information technology) is a key technology sector enabling digital government, data processing, and modernization of public administration and services."&lt;SEP&gt;"Information technology as mentioned in the context of infrastructure supporting administrative management.</data>
+  <data key="d2">chunk-41f282a5b7160575486035716a1bbd7f&lt;SEP&gt;chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d3">[{"level": 0, "cluster": 3}]</data>
+</node>
+<node id="&quot;BAN QUẢN LÝ DỰ ÁN&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"A project management board responsible for coordinating and overseeing public projects; the text suggests there is overlap of functions and inefficiencies in its work."&lt;SEP&gt;"Project Management Boards; state or government bodies responsible for overseeing and delivering public investment and development projects, with reforms aiming to reduce duplication and improve governance."</data>
+  <data key="d2">chunk-7eaa9690e60b32400760078feee0540b&lt;SEP&gt;chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+</node>
+<node id="&quot;HỘI QUẦN CHÚNG&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Mass civil society organizations at multiple levels that mobilize social participation; their activities are largely funded by the state budget, and resources at local levels may be insufficient."</data>
+  <data key="d2">chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d3">[{"level": 0, "cluster": 6}, {"level": 1, "cluster": 12}]</data>
+</node>
+<node id="&quot;ĐẢNG&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The Party (Đảng) is the ruling political party linked to leadership of the state and its reform efforts, centralizing authority and guiding policy and organizational changes."&lt;SEP&gt;"Đảng is the Communist Party of Vietnam, providing centralized leadership over the political system, guiding reform, reorganizing and managing the organizational structure and staffing of the political apparatus, and upholding discipline and unity in leadership across central to local levels."&lt;SEP&gt;"Đảng is the Communist Party, the ruling political organization in Vietnam that guides governance, policy formation, and reform efforts across the political system."&lt;SEP&gt;"Đảng refers to the Communist Party, the ruling political party in Vietnam; it provides ideological leadership, sets major policies and strategic directions, and coordinates leadership of the entire political system as indicated by the text."</data>
+  <data key="d2">chunk-ff8c1fcbba5ffe49deb537743b4301ac&lt;SEP&gt;chunk-7eaa9690e60b32400760078feee0540b&lt;SEP&gt;chunk-7b3b52450b40227f193ac7983c66366a&lt;SEP&gt;chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d3">[{"level": 0, "cluster": 6}, {"level": 1, "cluster": 12}]</data>
+</node>
+<node id="&quot;CHÍNH QUYỀN ĐÔ THỊ&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Urban government, part of local administration; the text discusses a lack of clear distinction between urban, rural, and island governance and calls for clearer delineation of responsibilities."</data>
+  <data key="d2">chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d3">[{"level": 0, "cluster": 6}, {"level": 1, "cluster": 12}]</data>
+</node>
+<node id="&quot;NHÀ NƯỚC&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Nhà nước is the socialist rule-of-law state referenced in the text, operating under the law; it seeks to build and maintain a cohesive, reform-driven state apparatus and participates in leading and directing the political system alongside the Party and other state bodies."&lt;SEP&gt;"Nhà nước means the socialist Vietnamese state apparatus, comprising the legal and administrative framework through which laws are implemented and governance is exercised, in alignment with Party guidance."&lt;SEP&gt;"Nhà nước represents the State and its legal framework; it governs public administration under laws and regulations and ensures accountability of officials."</data>
+  <data key="d2">chunk-ff8c1fcbba5ffe49deb537743b4301ac&lt;SEP&gt;chunk-7b3b52450b40227f193ac7983c66366a&lt;SEP&gt;chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d3">[{"level": 0, "cluster": 6}, {"level": 1, "cluster": 12}]</data>
+</node>
+<node id="&quot;TRUNG ƯƠNG&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Trung ương is the Central Committee, the central leadership body of the Party, responsible for centralized, unified leadership and for directing policy and reforms across levels of government and administration."&lt;SEP&gt;"Trung ương refers to the Central Committee of the Communist Party, the central authority that defines functions, duties, powers, responsibilities, and relationships within the party and directs subordinate organs."</data>
+  <data key="d2">chunk-ff8c1fcbba5ffe49deb537743b4301ac&lt;SEP&gt;chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d3">[{"level": 0, "cluster": 6}, {"level": 1, "cluster": 13}]</data>
+</node>
+<node id="&quot;ĐOÀN THỂ CHÍNH TRỊ - XÃ HỘI&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Đoàn Thể Chính Trị - Xã Hội are political-social mass organizations within the system, mobilizing and coordinating various social groups to align with reform goals and the overarching leadership."</data>
+  <data key="d2">chunk-ff8c1fcbba5ffe49deb537743b4301ac</data>
+</node>
+<node id="&quot;HỆ THỐNG CHÍNH TRỊ&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Hệ Thống Chính Trị is the political system comprising the Party, the State, and mass organizations; the text discusses reforming and streamlining this system, refining leadership, and coordinating functions across central and local levels."</data>
+  <data key="d2">chunk-ff8c1fcbba5ffe49deb537743b4301ac</data>
+  <data key="d3">[{"level": 0, "cluster": 4}]</data>
+</node>
+<node id="&quot;BỘ CHÍNH TRỊ&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The Politburo, the top decision-making body within the Communist Party, directly leads and governs at the central level as noted in the text."</data>
+  <data key="d2">chunk-7b3b52450b40227f193ac7983c66366a</data>
+  <data key="d3">[{"level": 0, "cluster": 0}]</data>
+</node>
+<node id="&quot;NGHỊ QUYẾT TRUNG ƯƠNG 6 KHOÁ XII&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A central Party resolution (Nghị quyết Trung ương 6 khoá XII) on continuing reform of the system of organization and management and on improving the quality and effectiveness of the activities of public service units; serves as guidance for reform up to 2030."</data>
+  <data key="d2">chunk-7b3b52450b40227f193ac7983c66366a</data>
+  <data key="d3">[{"level": 0, "cluster": 4}]</data>
+</node>
+<node id="&quot;BAN CHỈ ĐẠO TÂY BẮC&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Ban Chỉ đạo Tây Bắc is a regional steering committee for the Northwest region tasked with coordinating policy implementation and organizational reforms at the regional level."</data>
+  <data key="d2">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d3">[{"level": 0, "cluster": 1}, {"level": 1, "cluster": 8}]</data>
+</node>
+<node id="&quot;BAN CHỈ ĐẠO TÂY NGUYÊN&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Ban Chỉ đạo Tây Nguyên is a regional steering committee for the Central Highlands region overseeing regional policy coordination and reform efforts."</data>
+  <data key="d2">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d3">[{"level": 0, "cluster": 6}, {"level": 1, "cluster": 12}]</data>
+</node>
+<node id="&quot;BAN CHỈ ĐẠO TÂY NAM BỘ&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Ban Chỉ đạo Tây Nam Bộ is a regional steering committee for the Mekong Delta region responsible for coordinating reforms and strategic actions in that area."</data>
+  <data key="d2">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d3">[{"level": 0, "cluster": 6}, {"level": 1, "cluster": 12}]</data>
+</node>
+<node id="&quot;ĐẢNG BỘ NGOÀI NƯỚC&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Đảng bộ Ngoài nước is the Overseas Party Organization, a branch of the Communist Party that maintains leadership and organizational integrity for party activities abroad."</data>
+  <data key="d2">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d3">[{"level": 0, "cluster": 6}, {"level": 1, "cluster": 14}]</data>
+</node>
+<node id="&quot;ĐẢNG BỘ BỘ NGOẠI GIAO&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Đảng bộ Bộ Ngoại giao is the Party Organization within the Ministry of Foreign Affairs, aligning foreign service actions with party directives."</data>
+  <data key="d2">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d3">[{"level": 0, "cluster": 6}, {"level": 1, "cluster": 14}]</data>
+</node>
+<node id="&quot;VĂN PHÒNG BAN CHỈ ĐẠO CẢI CÁCH TƯ PHÁP TRUNG ƯƠNG&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Văn phòng Ban Chỉ đạo Cải cách tư pháp Trung ương is the Office of the Central Judicial Reform Steering Committee, supporting oversight and administrative functions for judicial reform at the central level."</data>
+  <data key="d2">chunk-41f282a5b7160575486035716a1bbd7f</data>
+</node>
+<node id="&quot;BAN NỘI CHÍNH TRUNG ƯƠNG&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Ban Nội chính Trung ương is the Central Internal Affairs Commission/office responsible for internal governance, law and order, and reform within the central apparatus."</data>
+  <data key="d2">chunk-41f282a5b7160575486035716a1bbd7f</data>
+</node>
+<node id="&quot;ĐẢNG UỶ KHỐI CƠ QUAN&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Đảng uỷ khối cơ quan is the Party Committee bloc for government agencies, coordinating party work and organizational effectiveness across the public sector."</data>
+  <data key="d2">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d3">[{"level": 0, "cluster": 6}, {"level": 1, "cluster": 13}]</data>
+</node>
+<node id="&quot;ĐẢNG UỶ KHỐI DOANH NGHIỆP&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Đảng uỷ khối doanh nghiệp is the Party Committee bloc for enterprises, organizing party activities and leadership within the business/enterprise sector."</data>
+  <data key="d2">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d3">[{"level": 0, "cluster": 6}, {"level": 1, "cluster": 13}]</data>
+</node>
+<node id="&quot;CHÍNH PHỦ ĐIỆN TỬ&quot;">
+  <data key="d0">"TECHNOLOGY"</data>
+  <data key="d1">"Chính phủ điện tử refers to the e-government systems and digital public administration infrastructure aimed at delivering government services efficiently and transparently via information technology."</data>
+  <data key="d2">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d3">[{"level": 0, "cluster": 3}]</data>
+</node>
+<node id="&quot;ĐÔ THỊ THÔNG MINH&quot;">
+  <data key="d0">"TECHNOLOGY"</data>
+  <data key="d1">"Đô thị thông minh (smart cities) denotes integrated urban systems and technologies designed to enhance city management, service delivery, and resident quality of life through data and connectivity."</data>
+  <data key="d2">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d3">[{"level": 0, "cluster": 3}]</data>
+</node>
+<node id="&quot;THE COMMUNIST PARTY&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The ruling political party responsible for guiding national policy, organizing the party apparatus, and leading efforts to improve the effectiveness and leadership at both central and local levels."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 4}]</data>
+</node>
+<node id="&quot;PARTY COMMITTEE OF THE ENTERPRISE BLOC&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"A Party organization covering the bloc of enterprises; tasked with researching and reorganizing to fit new conditions at both central and local levels to enhance substance and effectiveness of Party activities."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 4}]</data>
+</node>
+<node id="&quot;CENTRAL COMMITTEE&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The central-level leadership body of the Communist Party that oversees national strategy, reform, and coordination with local levels."</data>
+  <data key="d2">&lt;SEP&gt;chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 2}]</data>
+</node>
+<node id="&quot;LOCALITIES&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"Local areas where Party leadership and state administration reforms are implemented, providing a local counterpart to central leadership."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 2}]</data>
+</node>
+<node id="&quot;GRASSROOTS PARTY ORGANIZATIONS&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The basic Party organizations at the local level; they are reviewed and improved to strengthen leadership at the grassroots level and ensure cohesive Party governance."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 1}, {"level": 1, "cluster": 8}]</data>
+</node>
+<node id="&quot;OFFICE OF THE PARTY COMMITTEE&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"A unified office serving Party leadership to support provincial-level organs; coordinates advisory and assisting units to implement directives."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 4}]</data>
+</node>
+<node id="&quot;OFFICE OF THE PEOPLE'S COUNCIL&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Shared or merged office arrangement for the People's Council and related bodies; aims to streamline functions at the district level."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+</node>
+<node id="&quot;DISTRICT PEOPLE'S COMMITTEE&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"District-level local government body responsible for administration and public services; targeted for restructuring to improve efficiency."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+</node>
+<node id="&quot;VIETNAM FATHERLAND FRONT&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"A mass political organization that coordinates with the Party and State to promote national unity and support policy implementation."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 1}, {"level": 1, "cluster": 8}]</data>
+</node>
+<node id="&quot;THE GOVERNMENT&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Central executive body responsible for policy-making, planning, regulation, and management; undergoing reforms to streamline its structure, reduce duplication, and enhance macro-level leadership."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 5}, {"level": 1, "cluster": 11}]</data>
+</node>
+<node id="&quot;MINISTRIES&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The government ministries; central departments responsible for policy areas; targeted for consolidation, streamlining, and clearer assignment of responsibilities."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 5}, {"level": 1, "cluster": 11}]</data>
+</node>
+<node id="&quot;SECTORS&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The sector-level government bodies and agencies; part of the state apparatus to be reorganized to avoid overlap and improve coordination."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 5}, {"level": 1, "cluster": 11}]</data>
+</node>
+<node id="&quot;OFFICE OF THE NATIONAL ASSEMBLY&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Administrative arm supporting the National Assembly's legislative work; aimed at tightening organization and improving efficiency."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 5}, {"level": 1, "cluster": 9}]</data>
+</node>
+<node id="&quot;NATIONAL ASSEMBLY&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The country's legislative body responsible for lawmaking, oversight, and guiding reforms; considering changes such as increasing full-time deputies and reorganizing internal offices for efficiency."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 5}, {"level": 1, "cluster": 9}]</data>
+</node>
+<node id="&quot;COUNCIL FOR ETHNIC MINORITY AFFAIRS&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"A council within the National Assembly addressing ethnic minority issues; part of the assembly's governance and policy discussion."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+</node>
+<node id="&quot;THE STATE&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The state apparatus and governing institutions; responsible for delivering public services and implementing policy; reforms propose outsourcing certain administrative tasks to enterprises and civil society to improve efficiency."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 5}, {"level": 1, "cluster": 11}]</data>
+</node>
+<node id="&quot;ENTERPRISES&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Businesses including state-owned and non-state enterprises; subject to organizational reforms to strengthen leadership, governance, and integration with Party and Government.</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 4}]</data>
+</node>
+<node id="&quot;CIVIL SOCIETY ORGANIZATIONS&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Non-governmental organizations that may assume some administrative tasks and service delivery from the state to improve efficiency and reduce public sector burden."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+</node>
+<node id="&quot;DOANH NGHIỆP NHÀ NƯỚC&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"State-owned enterprises; government-owned businesses; subject to organizational reforms to strengthen the Communist Party's leadership and tighten the governance of the party members within these enterprises as part of broader institutional reform."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 4}]</data>
+</node>
+<node id="&quot;ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Public service units funded and operated by the state; targeted for consolidation, streamlining, and clearer assignment of responsibilities to improve efficiency while maintaining public service delivery."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 4}]</data>
+</node>
+<node id="&quot;TRUNG TÂM BỒI DƯỠNG CHÍNH TRỊ CẤP HUYỆN&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"District-level political training center; provides political education and training to party members at the district level, led by the head of the district-level Propaganda and Education Board (ban tuyên giáo)."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+</node>
+<node id="&quot;ỦY BAN NHÂN DÂN CẤP TỈNH&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Provincial People's Committee; the provincial-level executive body responsible for policy implementation and administration, referenced in reform plans for structural streamlining and clarified responsibilities."</data>
+  <data key="d2">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d3">[{"level": 0, "cluster": 4}]</data>
+</node>
+<node id="&quot;GOVERNMENT&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The Government of Vietnam functions as the central executive authority coordinating nationwide administration through ministries, agencies, and local authorities, with aims to decentralize power, streamline the government machinery, reduce headcount, enhance effectiveness and efficiency, and promote initiative and accountability through mechanisms to balance and control power."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;MINISTRIES AND AGENCIES&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The core administrative bodies of the government (ministries and agencies) responsible for policy implementation, coordination with local authorities, and ongoing reform to reduce redundancies and improve performance."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;LOCAL GOVERNMENT&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Local provincial, district, and commune authorities empowered to implement central policies, exercise delegated powers, manage budgets, and deliver public services with accountable governance."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;LOCAL GOVERNMENT ORGANIZATION LAW&quot;">
+  <data key="d0">"PRODUCT"</data>
+  <data key="d1">"A law defining the structure, duties, powers, and responsibilities of local authorities, establishing decentralization and delegation mechanisms between central and local levels to govern local administration."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;CENTRAL MILITARY COMMISSION&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The central body commanding the armed forces, tasked with modernizing the military and ensuring the Party's absolute leadership over the armed forces."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;CENTRAL PUBLIC SECURITY PARTY COMMITTEE&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The party committee overseeing the internal security forces, guiding reforms to strengthen Party leadership and professionalization of security services."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;PEOPLE'S COUNCIL&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"A legislative body at provincial, district, and local levels responsible for local lawmaking, oversight, and representation of constituents."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;PEOPLE'S COMMITTEE&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The executive arm at provincial and local levels responsible for implementing laws, governing public administration, and delivering services."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;STATE AUDIT OFFICE&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The national audit authority responsible for examining government agencies and programs, ensuring financial accountability, and coordinating with inspection bodies."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;PEOPLE'S PROCURACY&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The public prosecution service responsible for investigating and prosecuting crimes and overseeing legal enforcement to ensure accountability."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;PEOPLE'S COURT&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The judicial body handling civil, criminal, and administrative cases as part of the judiciary system."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;TAX DEPARTMENT&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Tax administration and collection, enforcement, and policy support to secure revenue for budgets and public services."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;CUSTOMS DEPARTMENT&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Border control and tariff collection authority responsible for enforcing trade regulations and revenue collection."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;STATE TREASURY&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The government’s treasury authority that manages budget execution, cash flow, and financial resources across agencies."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;SOCIAL INSURANCE&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Agency responsible for administering social security contributions and benefits for workers and eligible populations."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;TRANSPORT AND CONSTRUCTION INDUSTRY&quot;">
+  <data key="d0">"INDUSTRY"</data>
+  <data key="d1">"A sector combining transportation and construction activities; cited as an example of sectoral organization within administrative reform efforts."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;FINANCE AND PLANNING INVESTMENT INDUSTRY&quot;">
+  <data key="d0">"INDUSTRY"</data>
+  <data key="d1">"A policy area merging finance and investment planning responsibilities, highlighted in discussions of budget and local-central financial arrangements."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;ETHNIC AND RELIGIOUS AFFAIRS&quot;">
+  <data key="d0">"SOCIAL SCIENCES"</data>
+  <data key="d1">"Policy domain focusing on ethnic minority and religious matters within governance, treated as a field aligning with social sciences and public administration."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;ADMINISTRATIVE REFORM&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A policy initiative to reform public administration, streamline organizational structures, reduce inefficiencies, and improve transparency, governance, and service delivery at both central and local levels."</data>
+  <data key="d2">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+</node>
+<node id="&quot;MAT TRAN TO QUOC&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The Vietnamese Fatherland Front, an umbrella organization for mass political-social groups, coordinating with state authorities to reform the administrative apparatus, streamline governance from commune to provincial levels, and promote public oversight and participation."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+</node>
+<node id="&quot;UY BAN MAT TRAN TO QUOC&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The Fatherland Front's Committee at provincial and district levels, responsible for guiding and organizing Front activities in those areas, including leadership roles and coordination with government agencies.</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+</node>
+<node id="&quot;BAN DAN VAN&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The People's Mobilization Commission, a Front body tasked with mobilizing participation and engagement in political-social tasks to support governance and reform efforts.</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+</node>
+<node id="&quot;VAN PHONG HOI DONG NHAN DAN&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The Office of the People's Council; proposed to be merged with other offices to form a unified, advisory support office for governance and legislative activities.</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d3">[{"level": 0, "cluster": 5}, {"level": 1, "cluster": 10}]</data>
+</node>
+<node id="&quot;VAN PHONG DOAN DAI BIEU QUOC HOI&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The Office of the National Assembly Delegation; part of a plan to consolidate offices into a single joint advisory unit for legislative work.</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d3">[{"level": 0, "cluster": 5}, {"level": 1, "cluster": 10}]</data>
+</node>
+<node id="&quot;VAN PHONG UY BAN NHAN DAN CAP TINH&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The Office of the Provincial People's Committee; designated to be part of a merged, joint advisory office to support provincial governance."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d3">[{"level": 0, "cluster": 5}, {"level": 1, "cluster": 10}]</data>
+</node>
+<node id="&quot;BO CHINH TRI&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The Politburo, the highest decision-making body of the Communist Party, responsible for outlining plans and ensuring urgent implementation of resolutions and policy directives."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d3">[{"level": 0, "cluster": 2}]</data>
+</node>
+<node id="&quot;DANG DOAN QUOC HOI&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The Parliamentary Party Group; the party faction within the National Assembly that leads and coordinates party affairs in Parliament."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d3">[{"level": 0, "cluster": 2}]</data>
+</node>
+<node id="&quot;BAN CAN SU DANG CHINH PHU&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The Government's Party Affairs Committee; organizes and supervises party leadership within the government, coordinating tasks, reducing overlaps, and guiding financial management and reforms."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d3">[{"level": 0, "cluster": 2}]</data>
+</node>
+<node id="&quot;DANG UY TRUC THUOC TRUNG UONG&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Central-affiliated Party Committees that operate under the central leadership to direct party activities across subordinate levels and ensure alignment with central directives."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d3">[{"level": 0, "cluster": 2}]</data>
+</node>
+<node id="&quot;NGHI QUYET&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Nghi Quyet (Resolution) referenced in the plan, detailing immediate actions and a phased roadmap to implement the Nghị quyết and associated reforms."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d3">[{"level": 0, "cluster": 2}]</data>
+</node>
+<node id="&quot;HOI DONG NHAN DAN&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The People's Council; a legislative body referenced in the reform plan, involved in governance at local/provincial levels and targeted for organizational consolidation with other offices."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+</node>
+<node id="&quot;BAN TO CHUC TRUNG&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Central Organizing Commission; a central-level party body mentioned in the plan, responsible for organizing and coordinating organizational work within the party framework."</data>
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d3">[{"level": 0, "cluster": 2}]</data>
+</node>
+<node id="&quot;BAN THƯỜNG VỤ CẤP UỶ CẤP TỈNH&quot;">
+  <data key="d2">chunk-7b3b52450b40227f193ac7983c66366a</data>
+  <data key="d1">"Bộ Chính trị directly oversees at the local level through the provincial party standing committee, illustrating central-local governance linkage."</data>
+  <data key="d0">"UNKNOWN"</data>
+  <data key="d3">[{"level": 0, "cluster": 0}]</data>
+</node>
+<node id="&quot;DANG UY TRUC THUOC TRUNG&quot;">
+  <data key="d2">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d1">"Đảng ủy trực thuộc Trung ương organizes study and planning to implement the Nghị Quyết at its level."</data>
+  <data key="d0">"UNKNOWN"</data>
+  <data key="d3">[{"level": 0, "cluster": 2}]</data>
+</node>
+<node id="&quot;CÁC TỈNH UỶ, THÀNH UỶ, CÁC BAN ĐẢNG, ĐẢNG ĐOÀN, BAN CÁN SỰ ĐẢNG, ĐẢNG UỶ TRỰC THUỘC TRUNG ƯƠNG&quot;">
+  <data key="d2">chunk-4c4ae356fca013c1178e0b6f88bbbcb8</data>
+  <data key="d1">"The resolution is to be studied and concretely implemented at their level by these provincial/municipal party committees and affiliated organs."</data>
+  <data key="d0">"UNKNOWN"</data>
+  <data key="d3">[{"level": 0, "cluster": 0}]</data>
+</node>
+<node id="&quot;NGHỊ QUYẾT&quot;">
+  <data key="d2">chunk-4c4ae356fca013c1178e0b6f88bbbcb8</data>
+  <data key="d1">"The resolution is to be studied and concretely implemented at their level by these provincial/municipal party committees and affiliated organs."</data>
+  <data key="d0">"UNKNOWN"</data>
+  <data key="d3">[{"level": 0, "cluster": 0}]</data>
+</node>
+<node id="&quot;BAN TỔ CHỨC TRUNG ƯƠNG&quot;">
+  <data key="d2">chunk-4c4ae356fca013c1178e0b6f88bbbcb8</data>
+  <data key="d1">"Ban Tổ chức Trung ương chairs and coordinates with relevant agencies to aid the Politburo in monitoring, inspecting, and urging the implementation of the resolution."</data>
+  <data key="d0">"UNKNOWN"</data>
+  <data key="d3">[{"level": 0, "cluster": 0}]</data>
+</node>
+<node id="&quot;BAN BÍ THƯ&quot;">
+  <data key="d2">chunk-4c4ae356fca013c1178e0b6f88bbbcb8</data>
+  <data key="d1">"The Central Organization Commission chairs and coordinates with the Secretariat to monitor and push forward the implementation of the resolution."</data>
+  <data key="d0">"UNKNOWN"</data>
+  <data key="d3">[{"level": 0, "cluster": 0}]</data>
+</node>
+<node id="&quot;NGUYỄN PHÚ TRỌNG&quot;">
+  <data key="d2">chunk-4c4ae356fca013c1178e0b6f88bbbcb8</data>
+  <data key="d1">"Nguyễn Phú Trọng is the Tổng Bí thư."</data>
+  <data key="d0">"UNKNOWN"</data>
+</node>
+<node id="&quot;TỔNG BÍ THƯ&quot;">
+  <data key="d2">chunk-4c4ae356fca013c1178e0b6f88bbbcb8</data>
+  <data key="d1">"Nguyễn Phú Trọng is the Tổng Bí thư."</data>
+  <data key="d0">"UNKNOWN"</data>
+</node>
+<node id="&quot;CENTRAL MILITARY COMMITTEE&quot;">
+  <data key="d2"></data>
+  <data key="d1">"The Central Military Commission commands the armed forces and ensures the Party's absolute leadership over the military."</data>
+  <data key="d0">"UNKNOWN"</data>
+  <data key="d3">[{"level": 0, "cluster": 1}, {"level": 1, "cluster": 8}]</data>
+</node>
+<node id="&quot;DANG UY KHỐI DOANH NGHIỆP&quot;">
+  <data key="d2"></data>
+  <data key="d1">"Party committees for the enterprise bloc coordinate party activities within the business sector."</data>
+  <data key="d0">"UNKNOWN"</data>
+  <data key="d3">[{"level": 0, "cluster": 1}, {"level": 1, "cluster": 8}]</data>
+</node>
+<node id="&quot;DANG&quot;">
+  <data key="d2"></data>
+  <data key="d1">"The term Dang refers to the Communist Party; it denotes the same political organization."</data>
+  <data key="d0">"UNKNOWN"</data>
+  <data key="d3">[{"level": 0, "cluster": 1}, {"level": 1, "cluster": 8}]</data>
+</node>
+<edge source="&quot;ĐẢNG CỘNG SẢN VIỆT NAM&quot;" target="&quot;BAN CHẤP HÀNH TRUNG ƯƠNG&quot;">
+  <data key="d4">18.2</data>
+  <data key="d5">"The Central Committee's Executive is the top leadership body of the Communist Party."&lt;SEP&gt;"The Central Executive Committee is the core governing body of the Communist Party of Vietnam, as presented in the document."'</data>
+  <data key="d6">&lt;SEP&gt;chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG CỘNG SẢN VIỆT NAM&quot;" target="&quot;HÀ NỘI&quot;">
+  <data key="d4">8.5</data>
+  <data key="d5">"Hanoi serves as the capital and central hub for political administration under the Party's governance."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG CỘNG SẢN VIỆT NAM&quot;" target="&quot;HỘI NGHỊ LẦN THỨ SÁU BAN CHẤP HÀNH TRUNG ƯƠNG KHÓA XII&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"The Sixth Plenum is a high-level party meeting used to steer organizational and governance reforms within the Party."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG CỘNG SẢN VIỆT NAM&quot;" target="&quot;MẶT TRẬN TỔ QUỐC&quot;">
+  <data key="d4">8.6</data>
+  <data key="d5">"The Fatherland Front is a mass political-social organization that operates under the leadership of the Party."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG CỘNG SẢN VIỆT NAM&quot;" target="&quot;DANG DOAN QUOC HOI&quot;">
+  <data key="d4">8.9</data>
+  <data key="d5">"Parliamentary Party Group is the party faction within the National Assembly that leads and coordinates party affairs."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG CỘNG SẢN VIỆT NAM&quot;" target="&quot;CENTRAL MILITARY COMMITTEE&quot;">
+  <data key="d4">9.1</data>
+  <data key="d5">"The Central Military Commission commands the armed forces and ensures the Party's absolute leadership over the military."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG CỘNG SẢN VIỆT NAM&quot;" target="&quot;VIETNAM FATHERLAND FRONT&quot;">
+  <data key="d4">8.6</data>
+  <data key="d5">"The Vietnam Fatherland Front is a mass political organization that coordinates with the Party to promote policy and reform."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG CỘNG SẢN VIỆT NAM&quot;" target="&quot;LOCALITIES&quot;">
+  <data key="d4">8.4</data>
+  <data key="d5">"Localities implement Party leadership reforms and coordinate with central leadership."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG CỘNG SẢN VIỆT NAM&quot;" target="&quot;GRASSROOTS PARTY ORGANIZATIONS&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"Grassroots Party Organizations are the basic local-level units of the Party."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG CỘNG SẢN VIỆT NAM&quot;" target="&quot;DANG UY KHỐI DOANH NGHIỆP&quot;">
+  <data key="d4">8.7</data>
+  <data key="d5">"Party committees for the enterprise bloc coordinate party activities within the business sector."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG CỘNG SẢN VIỆT NAM&quot;" target="&quot;DANG&quot;">
+  <data key="d4">8.3</data>
+  <data key="d5">"The term Dang refers to the Communist Party; it denotes the same political organization."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG CỘNG SẢN VIỆT NAM&quot;" target="&quot;BAN CHỈ ĐẠO TÂY BẮC&quot;">
+  <data key="d4">8.4</data>
+  <data key="d5">"Regional steering committee working under Party leadership."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG CỘNG SẢN VIỆT NAM&quot;" target="&quot;BAN TO CHUC TRUNG&quot;">
+  <data key="d4">8.2</data>
+  <data key="d5">"Central Organizing Commission coordinates organizational work under the Party."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG CỘNG SẢN VIỆT NAM&quot;" target="&quot;QUỐC HỘI&quot;">
+  <data key="d4">8.5</data>
+  <data key="d5">"The National Assembly operates as the state's legislative body within a political system that is led and directed by the Communist Party of Vietnam, coordinating with other organs under party policy to draft and enact laws and oversee government activities."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;BAN CHẤP HÀNH TRUNG ƯƠNG&quot;" target="&quot;HỘI NGHỊ LẦN THỨ SÁU BAN CHẤP HÀNH TRUNG ƯƠNG KHÓA XII&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"The Sixth Plenum is a formal meeting of the Central Executive Committee (Ban Chấp hành Trung ương)."</data>
+  <data key="d6">chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;BAN CHẤP HÀNH TRUNG ƯƠNG&quot;" target="&quot;CÔNG NGHỆ THÔNG TIN&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"The document mentions investing in information technology infrastructure to improve governance and efficiency, indicating a link between IT and central governance.""</data>
+  <data key="d6">chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;HÀ NỘI&quot;" target="&quot;HỘI NGHỊ LẦN THỨ SÁU BAN CHẤP HÀNH TRUNG ƯƠNG KHÓA XII&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"The Sixth Plenum took place in Hanoi.""</data>
+  <data key="d6">chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;MẶT TRẬN TỔ QUỐC&quot;" target="&quot;ĐẢNG&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"The text places the Party as the leading authority in the political system, guiding the Mặt trận Tổ quốc and other mass organizations."</data>
+  <data key="d6">chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;MẶT TRẬN TỔ QUỐC&quot;" target="&quot;HỘI QUẦN CHÚNG&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"Mặt trận Tổ quốc collaborates with mass organizations (such as HỘI QUẦN CHÚNG) within the political system."</data>
+  <data key="d6">chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;VĂN PHÒNG ĐOÀN ĐẠI BIỂU QUỐC HỘI CẤP TỈNH&quot;" target="&quot;QUỐC HỘI&quot;">
+  <data key="d4">36.0</data>
+  <data key="d5">"Provincial Office of National Assembly Delegates supports and coordinates the provincial delegation to the National Assembly, linking provincial governance with the central legislative body."&lt;SEP&gt;"Provincial offices support and serve the National Assembly's functions.""&lt;SEP&gt;"The Provincial Office of National Assembly Delegates is part of or subordinate to the National Assembly’s organizational structure.""&lt;SEP&gt;"The provincial office of the National Assembly delegation represents the National Assembly at the provincial level, and its establishment has led to some personnel-management issues within the National Assembly."</data>
+  <data key="d6">&lt;SEP&gt;chunk-7eaa9690e60b32400760078feee0540b&lt;SEP&gt;chunk-fb44a4fc72400bb5a94c11cf1de4225a</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;QUỐC HỘI&quot;" target="&quot;OFFICE OF THE NATIONAL ASSEMBLY&quot;">
+  <data key="d4">9.2</data>
+  <data key="d5">"Administrative arm supporting the National Assembly's legislative work; part of the assembly's operations."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;QUỐC HỘI&quot;" target="&quot;VAN PHONG DOAN DAI BIEU QUOC HOI&quot;">
+  <data key="d4">8.5</data>
+  <data key="d5">"Office of the National Assembly Delegation; part of the organizational structure around the National Assembly."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;QUỐC HỘI&quot;" target="&quot;VAN PHONG HOI DONG NHAN DAN&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"Office of the People's Council; merged with other offices to form a unified advisory support office for governance and legislative activities tied to the National Assembly."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;QUỐC HỘI&quot;" target="&quot;VAN PHONG UY BAN NHAN DAN CAP TINH&quot;">
+  <data key="d4">7.5</data>
+  <data key="d5">"Office of the Provincial People's Committee; intended to be part of a merged advisory office supporting provincial governance and legislative coordination with the National Assembly."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;QUỐC HỘI&quot;" target="&quot;NATIONAL ASSEMBLY&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"The English name for QUỐC HỘI; represents the same legislative body in a bilingual context."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;QUỐC HỘI&quot;" target="&quot;THE GOVERNMENT&quot;">
+  <data key="d4">8.8</data>
+  <data key="d5">"The Government is overseen by the National Assembly and coordinates with it for policy-making and oversight."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;QUỐC HỘI&quot;" target="&quot;MINISTRIES&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"National Assembly legislation shapes and oversees ministries; ministries interact with the Assembly in policy formulation and accountability."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;CÔNG NGHỆ THÔNG TIN&quot;" target="&quot;CHÍNH PHỦ ĐIỆN TỬ&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"The Electronic Government promotes IT applications and digital government."</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;CÔNG NGHỆ THÔNG TIN&quot;" target="&quot;ĐÔ THỊ THÔNG MINH&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"Smart cities rely on information technology."</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;HỘI QUẦN CHÚNG&quot;" target="&quot;ĐẢNG&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"The Party leads mass political-social associations (including HỘI QUẦN CHÚNG) as part of its overarching leadership of the political system."</data>
+  <data key="d6">chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG&quot;" target="&quot;CHÍNH QUYỀN ĐÔ THỊ&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"The Party provides leadership over urban government, as the text emphasizes the Party's unified leadership in reorganizing and managing the organizational structure, including urban governance."</data>
+  <data key="d6">chunk-7eaa9690e60b32400760078feee0540b</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG&quot;" target="&quot;NHÀ NƯỚC&quot;">
+  <data key="d4">25.0</data>
+  <data key="d5">"The Party's regulations and directives operate within the laws of the State and align with the state legal framework."&lt;SEP&gt;"The State operates under the leadership of Đảng; its governance is directed by the Party."(&lt;SEP&gt;"Đảng leads and provides overarching guidance to the State; the Party's leadership shapes the state system."</data>
+  <data key="d6">chunk-7b3b52450b40227f193ac7983c66366a&lt;SEP&gt;chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG&quot;" target="&quot;TRUNG ƯƠNG&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"Trung ương defines the functions, duties, powers, and working relationships of provincial and district party committees, and specifies the framework for their operations."</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG&quot;" target="&quot;BAN CHỈ ĐẠO TÂY BẮC&quot;">
+  <data key="d4">6.0</data>
+  <data key="d5">"The Party terminates the operations of the Northwest Steering Committee (Ban Chỉ đạo Tây Bắc)."&amp;</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG&quot;" target="&quot;BAN CHỈ ĐẠO TÂY NGUYÊN&quot;">
+  <data key="d4">6.0</data>
+  <data key="d5">"The Party terminates the operations of the Northwest Highlands Steering Committee."</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG&quot;" target="&quot;BAN CHỈ ĐẠO TÂY NAM BỘ&quot;">
+  <data key="d4">6.0</data>
+  <data key="d5">"The Party terminates the operations of the Southwest Steering Committee."</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG&quot;" target="&quot;ĐẢNG BỘ NGOÀI NƯỚC&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"The Party reorganizes the Overseas Party Committee to strengthen leadership and effectiveness."</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG&quot;" target="&quot;ĐẢNG BỘ BỘ NGOẠI GIAO&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"The Party reorganizes the Overseas Affairs Party Branch to enhance leadership and capacity."</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG&quot;" target="&quot;ĐẢNG UỶ KHỐI CƠ QUAN&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"The Party adjusts and refines the functions, duties, powers, and working relationships of the party committees within the state agency bloc."</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG&quot;" target="&quot;ĐẢNG UỶ KHỐI DOANH NGHIỆP&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"The Party adjusts and refines the functions, duties, powers, and working relationships of the party committees within the corporate bloc."</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;NHÀ NƯỚC&quot;" target="&quot;NGHỊ QUYẾT TRUNG ƯƠNG 6 KHOÁ XII&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"Nghị quyết provides the framework for ongoing comprehensive reforms of the state and government organs."</data>
+  <data key="d6">chunk-7b3b52450b40227f193ac7983c66366a</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;NHÀ NƯỚC&quot;" target="&quot;BAN THƯỜNG VỤ CẤP UỶ CẤP TỈNH&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"Local party body interacts with and implements national directives at the provincial level within the state system."</data>
+  <data key="d6">chunk-7b3b52450b40227f193ac7983c66366a</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;TRUNG ƯƠNG&quot;" target="&quot;ĐẢNG UỶ KHỐI CƠ QUAN&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"The Central Committee defines and refines the functions, duties, powers, and working relationships of party committees in the Khối Cơ Quan."</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;TRUNG ƯƠNG&quot;" target="&quot;ĐẢNG UỶ KHỐI DOANH NGHIỆP&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"The Central Committee defines and refines the functions, duties, powers, and working relationships of party committees within the corporate bloc."</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;HỆ THỐNG CHÍNH TRỊ&quot;" target="&quot;ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"Public service units operate within the political system and are subject to the reform and management changes under the policy."</data>
+  <data key="d6">chunk-7b3b52450b40227f193ac7983c66366a</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;BỘ CHÍNH TRỊ&quot;" target="&quot;BAN THƯỜNG VỤ CẤP UỶ CẤP TỈNH&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"Bộ Chính trị directly oversees at the local level through the provincial party standing committee, illustrating central-local governance linkage."</data>
+  <data key="d6">chunk-7b3b52450b40227f193ac7983c66366a</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;BỘ CHÍNH TRỊ&quot;" target="&quot;BAN TỔ CHỨC TRUNG ƯƠNG&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"Ban Tổ chức Trung ương chairs and coordinates with relevant agencies to aid the Politburo in monitoring, inspecting, and urging the implementation of the resolution."</data>
+  <data key="d6">chunk-4c4ae356fca013c1178e0b6f88bbbcb8</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;NGHỊ QUYẾT TRUNG ƯƠNG 6 KHOÁ XII&quot;" target="&quot;ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"Nghị quyết outlines reforms for public service units, directing their reform efforts up to 2030."</data>
+  <data key="d6">chunk-7b3b52450b40227f193ac7983c66366a</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ĐẢNG BỘ NGOÀI NƯỚC&quot;" target="&quot;ĐẢNG BỘ BỘ NGOẠI GIAO&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"The Overseas Party Committee and the Party Committee for Foreign Affairs are reorganized to strengthen leadership and capacity."</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;VĂN PHÒNG BAN CHỈ ĐẠO CẢI CÁCH TƯ PHÁP TRUNG ƯƠNG&quot;" target="&quot;BAN NỘI CHÍNH TRUNG ƯƠNG&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"The Office of the Central Judicial Reform Steering Committee is moved to the Central Internal Affairs Commission Office (Ban Nội chính Trung ương)."</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;CHÍNH PHỦ ĐIỆN TỬ&quot;" target="&quot;ĐÔ THỊ THÔNG MINH&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"The Electronic Government drives the development of smart cities."</data>
+  <data key="d6">chunk-41f282a5b7160575486035716a1bbd7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;THE COMMUNIST PARTY&quot;" target="&quot;PARTY COMMITTEE OF THE ENTERPRISE BLOC&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"The Party Committee of the Enterprise Bloc is an organizational arm of the Communist Party overseeing party leadership in enterprises, with the text signaling reorganization to fit central and local conditions."</data>
+  <data key="d6">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;THE COMMUNIST PARTY&quot;" target="&quot;OFFICE OF THE PARTY COMMITTEE&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"The Office of the Party Committee is part of the Party's organizational apparatus, serving provincial-level party work and coordinating leadership functions."</data>
+  <data key="d6">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;THE COMMUNIST PARTY&quot;" target="&quot;VIETNAM FATHERLAND FRONT&quot;">
+  <data key="d4">6.0</data>
+  <data key="d5">"The Party and the Vietnam Fatherland Front have similar functions and duties in governance at certain levels."</data>
+  <data key="d6">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;PARTY COMMITTEE OF THE ENTERPRISE BLOC&quot;" target="&quot;ENTERPRISES&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"The party committee in the enterprise bloc oversees party leadership within enterprises."</data>
+  <data key="d6">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;CENTRAL COMMITTEE&quot;" target="&quot;LOCALITIES&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"Central Committee's reforms apply to central and local levels, guiding organizational changes across the party structure."</data>
+  <data key="d6">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;CENTRAL COMMITTEE&quot;" target="&quot;BO CHINH TRI&quot;">
+  <data key="d4">8.9</data>
+  <data key="d5">"The Politburo is the top decision-making body within the Communist Party, operating under the party's central leadership."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;CENTRAL COMMITTEE&quot;" target="&quot;DANG UY TRUC THUOC TRUNG UONG&quot;">
+  <data key="d4">8.8</data>
+  <data key="d5">"Central-affiliated Party Committees operate under central leadership to coordinate party activities."</data>
+  <data key="d6"></data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;OFFICE OF THE PARTY COMMITTEE&quot;" target="&quot;ỦY BAN NHÂN DÂN CẤP TỈNH&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"The Office of the Party Committee serves provincial-level agencies, including the Provincial People's Committee, as part of unified provincial administration."</data>
+  <data key="d6">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;THE GOVERNMENT&quot;" target="&quot;MINISTRIES&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"Ministries are components of the Government responsible for macro management and policy delivery."</data>
+  <data key="d6">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;THE GOVERNMENT&quot;" target="&quot;SECTORS&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"Sectors are part of the government's administrative structure alongside ministries."</data>
+  <data key="d6">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;THE GOVERNMENT&quot;" target="&quot;THE STATE&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"The Government operates within the State as its executive arm, implementing reforms and policy."</data>
+  <data key="d6">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;OFFICE OF THE NATIONAL ASSEMBLY&quot;" target="&quot;NATIONAL ASSEMBLY&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"The Office of the National Assembly supports the National Assembly in its legislative and administrative functions."</data>
+  <data key="d6">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;NATIONAL ASSEMBLY&quot;" target="&quot;THE STATE&quot;">
+  <data key="d4">6.0</data>
+  <data key="d5">"The National Assembly is a national legislative body operating within the State."</data>
+  <data key="d6">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;ENTERPRISES&quot;" target="&quot;DOANH NGHIỆP NHÀ NƯỚC&quot;">
+  <data key="d4">6.0</data>
+  <data key="d5">"State-owned enterprises are a type of enterprise, i.e., DOANH NGHIỆP NHÀ NƯỚC are a subset of ENTERPRISES."</data>
+  <data key="d6">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;DOANH NGHIỆP NHÀ NƯỚC&quot;" target="&quot;ĐƠN VỊ SỰ NGHIỆP CÔNG LẬP&quot;">
+  <data key="d4">6.0</data>
+  <data key="d5">"The document references state-owned enterprises and public sector units as target areas for reform, linking these two types of organizations."</data>
+  <data key="d6">chunk-8d1f3e818cf56b412d05f0d952399e9e</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;GOVERNMENT&quot;" target="&quot;LOCAL GOVERNMENT&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"The government decentralizes authority to local government, defining powers and responsibilities across levels."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;GOVERNMENT&quot;" target="&quot;MINISTRIES AND AGENCIES&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"The government delegates authority to ministries and agencies as part of administrative decentralization and reform."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;GOVERNMENT&quot;" target="&quot;STATE AUDIT OFFICE&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"State Audit Office conducts audits of the government's administrative framework as part of oversight and reform."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;GOVERNMENT&quot;" target="&quot;ADMINISTRATIVE REFORM&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"Administrative Reform is an overarching objective pursued by the government to improve efficiency and accountability."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;GOVERNMENT&quot;" target="&quot;PEOPLE'S PROCURACY&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"Reform plans to streamline the investigative agencies align with the People’s Procuracy."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;GOVERNMENT&quot;" target="&quot;PEOPLE'S COURT&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"Reform plans to streamline the People's Court as part of judicial reform."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;GOVERNMENT&quot;" target="&quot;STATE TREASURY&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"The government sets budget policy and the State Treasury implements budgetary management."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;GOVERNMENT&quot;" target="&quot;CENTRAL MILITARY COMMISSION&quot;">
+  <data key="d4">6.0</data>
+  <data key="d5">"Central Military Commission plans and reorganizes the armed forces under government leadership."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;GOVERNMENT&quot;" target="&quot;CENTRAL PUBLIC SECURITY PARTY COMMITTEE&quot;">
+  <data key="d4">6.0</data>
+  <data key="d5">"Central Public Security Party Committee directs security policy and reform under government leadership."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;LOCAL GOVERNMENT&quot;" target="&quot;LOCAL GOVERNMENT ORGANIZATION LAW&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"LOCAL GOVERNMENT ORGANIZATION LAW defines the tasks, powers, and responsibilities of local government."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;LOCAL GOVERNMENT&quot;" target="&quot;ETHNIC AND RELIGIOUS AFFAIRS&quot;">
+  <data key="d4">6.0</data>
+  <data key="d5">"Ethnic and Religious Affairs is one of the sectors addressed in local governance reform."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;PEOPLE'S COUNCIL&quot;" target="&quot;PEOPLE'S COMMITTEE&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"The People’s Council regulates the structure and staffing of the People’s Committee at higher administrative levels."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;TAX DEPARTMENT&quot;" target="&quot;STATE TREASURY&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"Budgetary coordination occurs between the State Treasury and the Tax Department for fiscal management."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;TAX DEPARTMENT&quot;" target="&quot;CUSTOMS DEPARTMENT&quot;">
+  <data key="d4">6.0</data>
+  <data key="d5">"Tax and customs are major fiscal sectors subject to organizational reform and streamlining."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;TAX DEPARTMENT&quot;" target="&quot;SOCIAL INSURANCE&quot;">
+  <data key="d4">6.0</data>
+  <data key="d5">"Tax Department and Social Insurance are both listed as vertically organized sectors to be reorganized; they are related through the shared reform context of sectoral restructuring in government."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;STATE TREASURY&quot;" target="&quot;FINANCE AND PLANNING INVESTMENT INDUSTRY&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"The Finance and Planning Investment Industry coordinates budgeting and investment planning with the State Treasury."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;STATE TREASURY&quot;" target="&quot;SOCIAL INSURANCE&quot;">
+  <data key="d4">6.0</data>
+  <data key="d5">"State Treasury and Social Insurance are both listed among sectors to be reorganized as part of administrative reform."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;TRANSPORT AND CONSTRUCTION INDUSTRY&quot;" target="&quot;FINANCE AND PLANNING INVESTMENT INDUSTRY&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"The Finance and Planning Investment Industry coordinates funding and planning with the transport and construction sector."</data>
+  <data key="d6">chunk-3d0137abee3d0cc49881d0fc1866e913</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;UY BAN MAT TRAN TO QUOC&quot;" target="&quot;BAN DAN VAN&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"The head of Ban Dân vận also serves as the chair of the Uỷ ban Mặt trận Tổ quốc at provincial and district levels, indicating a direct leadership link between Ban Dân vận and the Mặt trận Tổ quốc."</data>
+  <data key="d6">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;VAN PHONG HOI DONG NHAN DAN&quot;" target="&quot;VAN PHONG DOAN DAI BIEU QUOC HOI&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"They are planned to be merged into a single common advisory office as part of a plan to merge the three offices into one."</data>
+  <data key="d6">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;VAN PHONG HOI DONG NHAN DAN&quot;" target="&quot;VAN PHONG UY BAN NHAN DAN CAP TINH&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"They are planned to be merged into a single common advisory office as part of a plan to merge the three offices into one."</data>
+  <data key="d6">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;VAN PHONG DOAN DAI BIEU QUOC HOI&quot;" target="&quot;VAN PHONG UY BAN NHAN DAN CAP TINH&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"They are planned to be merged into a single common advisory office as part of a plan to merge the three offices into one."</data>
+  <data key="d6">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;BO CHINH TRI&quot;" target="&quot;NGHI QUYET&quot;">
+  <data key="d4">7.0</data>
+  <data key="d5">"The Politburo issues a plan to implement and disseminate the Nghị Quyết."</data>
+  <data key="d6">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;DANG DOAN QUOC HOI&quot;" target="&quot;NGHI QUYET&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"Đảng đoàn Quốc hội leads and directs the implementation of the Nghị Quyết, coordinating with authorities to implement its contents."</data>
+  <data key="d6">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;BAN CAN SU DANG CHINH PHU&quot;" target="&quot;NGHI QUYET&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"Ban cán sự Đảng Chính phủ leads and directs the implementing agencies to study and concretize the contents of the Nghị Quyết."</data>
+  <data key="d6">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;NGHI QUYET&quot;" target="&quot;BAN TO CHUC TRUNG&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"The Central Organization Commission is tasked with implementing the Nghị Quyết under the plan."</data>
+  <data key="d6">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;NGHI QUYET&quot;" target="&quot;DANG UY TRUC THUOC TRUNG&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"Đảng ủy trực thuộc Trung ương organizes study and planning to implement the Nghị Quyết at its level."</data>
+  <data key="d6">chunk-c5f5131c32d943572fd4e28eafa16c7f</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;CÁC TỈNH UỶ, THÀNH UỶ, CÁC BAN ĐẢNG, ĐẢNG ĐOÀN, BAN CÁN SỰ ĐẢNG, ĐẢNG UỶ TRỰC THUỘC TRUNG ƯƠNG&quot;" target="&quot;NGHỊ QUYẾT&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"The resolution is to be studied and concretely implemented at their level by these provincial/municipal party committees and affiliated organs."</data>
+  <data key="d6">chunk-4c4ae356fca013c1178e0b6f88bbbcb8</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;NGHỊ QUYẾT&quot;" target="&quot;BAN TỔ CHỨC TRUNG ƯƠNG&quot;">
+  <data key="d4">8.0</data>
+  <data key="d5">"The Central Organization Commission oversees, checks, urges implementation, and proposes periodic evaluations of the resolution's execution."</data>
+  <data key="d6">chunk-4c4ae356fca013c1178e0b6f88bbbcb8</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;BAN TỔ CHỨC TRUNG ƯƠNG&quot;" target="&quot;BAN BÍ THƯ&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"The Central Organization Commission chairs and coordinates with the Secretariat to monitor and push forward the implementation of the resolution."</data>
+  <data key="d6">chunk-4c4ae356fca013c1178e0b6f88bbbcb8</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="&quot;NGUYỄN PHÚ TRỌNG&quot;" target="&quot;TỔNG BÍ THƯ&quot;">
+  <data key="d4">9.0</data>
+  <data key="d5">"Nguyễn Phú Trọng is the Tổng Bí thư."</data>
+  <data key="d6">chunk-4c4ae356fca013c1178e0b6f88bbbcb8</data>
+  <data key="d7">1</data>
+</edge>
+</graph></graphml>
